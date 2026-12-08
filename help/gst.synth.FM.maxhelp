@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -23,13 +23,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 34.0, 119.0, 467.0, 750.0 ],
+                        "rect": [ 0.0, 26.0, 467.0, 750.0 ],
                         "default_fontsize": 13.0,
                         "gridsize": [ 5.0, 5.0 ],
                         "showontab": 1,
@@ -195,8 +195,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -428,14 +428,14 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 21.0, 233.0, 281.0, 23.0 ],
+                                    "patching_rect": [ 21.0, 233.0, 288.0, 23.0 ],
                                     "saved_object_attributes": {
                                         "client_rect": [ 784, 266, 1575, 479 ],
                                         "parameter_enable": 0,
                                         "parameter_mappable": 0,
                                         "storage_rect": [ 200, 200, 604, 628 ]
                                     },
-                                    "text": "pattrstorage gst.synth.FM-help @outputmode 1",
+                                    "text": "pattrstorage gst.synth.FM-help @changemode 1",
                                     "varname": "gst.synth.FM-help"
                                 }
                             },
@@ -475,8 +475,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -790,7 +790,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ 10.0, 117.0, 50.0, 22.0 ],
                     "saved_object_attributes": {
@@ -825,13 +825,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 467.0, 750.0 ],
+                        "rect": [ 34.0, 119.0, 467.0, 750.0 ],
                         "default_fontsize": 13.0,
                         "gridsize": [ 5.0, 5.0 ],
                         "showontab": 1,
@@ -1002,19 +1002,19 @@
                             {
                                 "box": {
                                     "id": "obj-23",
-                                    "linecount": 3,
+                                    "linecount": 2,
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 190.66666666666663, 255.0, 128.0, 52.0 ],
+                                    "patching_rect": [ 190.66666666666663, 255.0, 191.0, 38.0 ],
                                     "saved_object_attributes": {
                                         "client_rect": [ 784, 266, 1575, 479 ],
                                         "parameter_enable": 0,
                                         "parameter_mappable": 0,
                                         "storage_rect": [ 200, 200, 604, 628 ]
                                     },
-                                    "text": "pattrstorage gst.synth.FM-help @outputmode 1",
+                                    "text": "pattrstorage gst.synth.FM-help @changemode 1",
                                     "varname": "gst.synth.FM-help"
                                 }
                             },
@@ -1302,8 +1302,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1601,7 +1601,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ 10.0, 85.0, 50.0, 22.0 ],
                     "saved_object_attributes": {
@@ -1636,8 +1636,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1646,7 +1646,7 @@
                         "showontab": 1,
                         "boxes": [],
                         "lines": [],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ 205.0, 205.0, 50.0, 22.0 ],
                     "text": "p ?",
@@ -1757,6 +1757,6 @@
             "inherited_shortname": 1
         },
         "autosave": 0,
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }
