@@ -3,14 +3,55 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
         "rect": [ 34.0, 93.0, 1040.0, 729.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-19",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 621.5, 431.0, 190.0, 20.0 ],
+                    "text": "<bpatcher gst.regression.xmm>"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-17",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 296.0, 431.0, 190.0, 20.0 ],
+                    "text": "<bpatcher gst.regression.gmr>"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-16",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 619.7471923828125, 152.0, 197.0, 20.0 ],
+                    "presentation_linecount": 2,
+                    "text": "<bpatcher gst.classification.hhmm>"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-15",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 296.0, 152.0, 190.0, 20.0 ],
+                    "text": "<bpatcher gst.classification.gmm>"
+                }
+            },
             {
                 "box": {
                     "fontname": "Helvetica Neue Medium",
@@ -83,7 +124,7 @@
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
                     "name": "gst.classification.hhmm.maxpat",
-                    "numinlets": 8,
+                    "numinlets": 9,
                     "numoutlets": 3,
                     "offset": [ 0.0, -3.0 ],
                     "outlettype": [ "", "", "" ],
@@ -146,7 +187,7 @@
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
                     "name": "gst.classification.gmm.maxpat",
-                    "numinlets": 8,
+                    "numinlets": 9,
                     "numoutlets": 2,
                     "offset": [ 0.0, -3.0 ],
                     "outlettype": [ "", "" ],
@@ -160,6 +201,7 @@
         "parameters": {
             "obj-14::obj-11": [ "total", "total", 0 ],
             "obj-14::obj-59": [ "live.text[6]", "live.text", 0 ],
+            "obj-14::obj-63": [ "enable", "enable", 0 ],
             "obj-14::obj-64": [ "live.text[5]", "live.text", 0 ],
             "obj-14::obj-66": [ "live.text[8]", "live.text", 0 ],
             "obj-14::obj-69": [ "regularization", "regularization", 0 ],
@@ -185,6 +227,7 @@
             "obj-2::obj-7": [ "auto+[3]", "auto+", 0 ],
             "obj-2::obj-70": [ "live.text[19]", "live.text", 0 ],
             "obj-2::obj-73": [ "live.toggle[3]", "live.toggle", 0 ],
+            "obj-2::obj-90": [ "enable[1]", "enable", 0 ],
             "obj-8::obj-11": [ "total[1]", "total", 0 ],
             "obj-8::obj-29": [ "regularization[1]", "regularization", 0 ],
             "obj-8::obj-59": [ "live.text[12]", "live.text", 0 ],
@@ -257,6 +300,9 @@
                 "obj-2::obj-73": {
                     "parameter_longname": "live.toggle[3]"
                 },
+                "obj-2::obj-90": {
+                    "parameter_longname": "enable[1]"
+                },
                 "obj-8::obj-11": {
                     "parameter_longname": "total[1]"
                 },
@@ -288,6 +334,6 @@
             "inherited_shortname": 1
         },
         "autosave": 0,
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }
