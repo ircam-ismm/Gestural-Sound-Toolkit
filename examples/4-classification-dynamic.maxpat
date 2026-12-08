@@ -478,13 +478,13 @@
                     "lockeddragscroll": 0,
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
-                    "name": "drawing.maxpat",
+                    "name": "gst.drawing.maxpat",
                     "numinlets": 3,
                     "numoutlets": 2,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "", "int" ],
                     "patching_rect": [ 777.0, 48.54269452539063, 321.06452310085297, 247.58708569299006 ],
-                    "varname": "drawing",
+                    "varname": "_gst.drawing",
                     "viewvisibility": 1
                 }
             }
