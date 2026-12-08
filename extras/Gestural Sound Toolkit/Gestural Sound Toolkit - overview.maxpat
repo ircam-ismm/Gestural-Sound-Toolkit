@@ -4,7 +4,7 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 0,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -13,6 +13,3323 @@
         "showrootpatcherontab": 0,
         "showontab": 0,
         "boxes": [
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.69588,
+                    "id": "obj-9",
+                    "maxclass": "newobj",
+                    "numinlets": 0,
+                    "numoutlets": 0,
+                    "patcher": {
+                        "fileversion": 1,
+                        "appversion": {
+                            "major": 9,
+                            "minor": 2,
+                            "revision": 1,
+                            "architecture": "x64",
+                            "modernui": 1
+                        },
+                        "classnamespace": "box",
+                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
+                        "showontab": 1,
+                        "boxes": [
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-35",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.FM.maxpat",
+                                    "numinlets": 7,
+                                    "numoutlets": 5,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal", "", "", "" ],
+                                    "patching_rect": [ 956.0, 560.0, 262.0, 149.0 ],
+                                    "varname": "_gst.synth.FM",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-31",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.mc.output.maxpat",
+                                    "numinlets": 2,
+                                    "numoutlets": 0,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "patching_rect": [ 956.0, 771.0, 184.0, 85.0 ],
+                                    "varname": "_gstmcoutput",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-30",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 199.0, 296.0, 100.0, 20.0 ],
+                                    "text": "scale -1. 1. 0. 1."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-25",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "bang", "bang", "int" ],
+                                    "patching_rect": [ 397.0, 408.0, 40.0, 22.0 ],
+                                    "text": "uzi 2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-2",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.riot-comote.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 6,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
+                                    "patching_rect": [ 200.0, 13.0, 339.0, 144.0 ],
+                                    "varname": "in.comote",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-19",
+                                    "maxclass": "live.slider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "orientation": 1,
+                                    "outlettype": [ "", "float" ],
+                                    "parameter_enable": 1,
+                                    "patching_rect": [ 353.0, 500.0, 102.0, 41.0 ],
+                                    "saved_attribute_attributes": {
+                                        "valueof": {
+                                            "parameter_exponent": 2.0,
+                                            "parameter_longname": "regularization[5]",
+                                            "parameter_mmax": 1.0,
+                                            "parameter_modmode": 3,
+                                            "parameter_shortname": "regularization",
+                                            "parameter_type": 0,
+                                            "parameter_unitstyle": 1
+                                        }
+                                    },
+                                    "varname": "regularization"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-17",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1207.0, 488.0, 94.0, 22.0 ],
+                                    "text": "scale 0. 1. 1 10"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-16",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1083.0, 488.0, 97.0, 22.0 ],
+                                    "text": "scale 0. 1. 1. 10"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-14",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 956.0, 488.0, 114.0, 22.0 ],
+                                    "text": "scale 0. 1. 40. 500."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-11",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "float", "float", "float" ],
+                                    "patching_rect": [ 956.0, 440.0, 272.5897216796875, 22.0 ],
+                                    "text": "unpack f f f"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-1",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 468.0, 500.0, 77.0, 22.0 ],
+                                    "text": "loadmess 3"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "bubbleside": 2,
+                                    "fontsize": 18.0,
+                                    "id": "obj-3",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 664.0, 329.0, 142.0, 46.0 ],
+                                    "text": "trained output"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "contdata": 1,
+                                    "id": "obj-5",
+                                    "maxclass": "multislider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 684.0, 377.0, 92.0, 84.0 ],
+                                    "setminmax": [ 0.0, 1.0 ],
+                                    "setstyle": 1,
+                                    "size": 3
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-34",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 247.0, 514.0, 70.0, 22.0 ],
+                                    "text": "loadmess 0"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "bubbleside": 2,
+                                    "fontsize": 18.0,
+                                    "id": "obj-33",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 305.0, 309.0, 225.0, 46.0 ],
+                                    "text": "select examples (min 2)"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-32",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 397.0, 362.0, 40.0, 40.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-29",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "patching_rect": [ 141.0, 352.0, 33.0, 22.0 ],
+                                    "text": "+ 1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-28",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 141.0, 390.0, 76.0, 22.0 ],
+                                    "text": "gate 2 1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "bubbleside": 2,
+                                    "fontsize": 18.0,
+                                    "id": "obj-26",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 676.0, 707.0, 142.0, 46.0 ],
+                                    "text": "inferred output"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "bubbleside": 2,
+                                    "fontsize": 18.0,
+                                    "id": "obj-24",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 653.0, 128.0, 142.0, 46.0 ],
+                                    "text": "trained input"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-22",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 176.0, 439.0, 41.0, 22.0 ],
+                                    "text": "zl reg"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "contdata": 1,
+                                    "id": "obj-21",
+                                    "maxclass": "multislider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 694.0, 767.0, 92.0, 84.0 ],
+                                    "setminmax": [ 0.0, 1.0 ],
+                                    "setstyle": 1,
+                                    "size": 3
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-37",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "bang", "" ],
+                                    "patching_rect": [ 176.0, 465.0, 29.5, 22.0 ],
+                                    "text": "t b l"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-27",
+                                    "maxclass": "number",
+                                    "minimum": 1,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 468.0, 532.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-23",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 468.0, 560.0, 109.0, 22.0 ],
+                                    "text": "gaussians $1, train"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "contdata": 1,
+                                    "id": "obj-7",
+                                    "maxclass": "multislider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 664.0, 183.0, 131.0, 96.0 ],
+                                    "setminmax": [ 0.0, 1.0 ],
+                                    "setstyle": 1,
+                                    "size": 10
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "fontsize": 18.0,
+                                    "id": "obj-4",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 35.0, 174.0, 142.0, 71.0 ],
+                                    "text": "space bar to start/stop recording"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-18",
+                                    "maxclass": "toggle",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 9.0, 230.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-9",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 9.0, 197.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-13",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "bang", "" ],
+                                    "patching_rect": [ 9.0, 139.0, 100.0, 22.0 ],
+                                    "text": "sel 32"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-10",
+                                    "maxclass": "number",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 9.0, 108.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-12",
+                                    "maxclass": "newobj",
+                                    "numinlets": 0,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "int", "int", "int", "int" ],
+                                    "patching_rect": [ 9.0, 74.0, 100.0, 22.0 ],
+                                    "text": "key"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-20",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 176.0, 510.0, 41.0, 20.0 ],
+                                    "text": "zl reg"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-6",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.orientation.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 200.0, 169.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.orientation",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-8",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.regression.gmr.maxpat",
+                                    "numinlets": 9,
+                                    "numoutlets": 3,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "" ],
+                                    "patching_rect": [ 141.0, 547.0, 302.0, 181.0 ],
+                                    "varname": "gst.regression.gmr",
+                                    "viewvisibility": 1
+                                }
+                            }
+                        ],
+                        "lines": [
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-27", 0 ],
+                                    "source": [ "obj-1", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-13", 0 ],
+                                    "source": [ "obj-10", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-14", 0 ],
+                                    "source": [ "obj-11", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-16", 0 ],
+                                    "source": [ "obj-11", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-17", 0 ],
+                                    "source": [ "obj-11", 2 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-10", 0 ],
+                                    "source": [ "obj-12", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-9", 0 ],
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-35", 2 ],
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-35", 3 ],
+                                    "source": [ "obj-16", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-35", 4 ],
+                                    "source": [ "obj-17", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-29", 0 ],
+                                    "midpoints": [ 18.5, 297.4878537666016, 150.5, 297.4878537666016 ],
+                                    "order": 0,
+                                    "source": [ "obj-18", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 2 ],
+                                    "midpoints": [ 18.5, 297.1753537666016, 221.25, 297.1753537666016 ],
+                                    "order": 1,
+                                    "source": [ "obj-18", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 6 ],
+                                    "source": [ "obj-19", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-6", 1 ],
+                                    "source": [ "obj-2", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-6", 0 ],
+                                    "source": [ "obj-2", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 1 ],
+                                    "source": [ "obj-20", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-11", 0 ],
+                                    "source": [ "obj-21", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-37", 0 ],
+                                    "source": [ "obj-22", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 7 ],
+                                    "source": [ "obj-23", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-22", 0 ],
+                                    "midpoints": [ 406.5, 435.53515625, 185.5, 435.53515625 ],
+                                    "source": [ "obj-25", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 0 ],
+                                    "source": [ "obj-27", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-22", 1 ],
+                                    "source": [ "obj-28", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 0 ],
+                                    "source": [ "obj-28", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-28", 0 ],
+                                    "source": [ "obj-29", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-28", 1 ],
+                                    "source": [ "obj-30", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 0 ],
+                                    "source": [ "obj-32", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 3 ],
+                                    "source": [ "obj-34", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "source": [ "obj-35", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-20", 0 ],
+                                    "source": [ "obj-37", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 0 ],
+                                    "source": [ "obj-37", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-11", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-5", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-20", 1 ],
+                                    "midpoints": [ 693.5, 484.2734375, 207.5, 484.2734375 ],
+                                    "order": 1,
+                                    "source": [ "obj-5", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-30", 0 ],
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-28", 1 ],
+                                    "midpoints": [ 673.5, 311.26171875, 207.5, 311.26171875 ],
+                                    "order": 1,
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-3", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-21", 0 ],
+                                    "source": [ "obj-8", 2 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-18", 0 ],
+                                    "source": [ "obj-9", 0 ]
+                                }
+                            }
+                        ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
+                    },
+                    "patching_rect": [ 10.0, 235.0, 217.0, 22.0 ],
+                    "text": "p \"example 5: regression nXm mapping\"",
+                    "varname": "example 5: regression nXm mapping"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.69588,
+                    "id": "obj-8",
+                    "maxclass": "newobj",
+                    "numinlets": 0,
+                    "numoutlets": 0,
+                    "patcher": {
+                        "fileversion": 1,
+                        "appversion": {
+                            "major": 9,
+                            "minor": 2,
+                            "revision": 1,
+                            "architecture": "x64",
+                            "modernui": 1
+                        },
+                        "classnamespace": "box",
+                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
+                        "showontab": 1,
+                        "boxes": [
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-33",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.mc.output.maxpat",
+                                    "numinlets": 2,
+                                    "numoutlets": 0,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "patching_rect": [ 128.5, 800.0, 184.0, 85.0 ],
+                                    "varname": "_gstmcoutput",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-32",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.scratch.samples.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal" ],
+                                    "patching_rect": [ 128.5, 666.0, 245.0, 114.0 ],
+                                    "varname": "_gst.synth.scratch.samples",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-35",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 569.0, 325.0, 100.0, 20.0 ],
+                                    "text": "scale -1. 1. 0. 1."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-30",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 281.0, 325.0, 100.0, 20.0 ],
+                                    "text": "scale -1. 1. 0. 1."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-29",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 569.0, 179.0, 100.0, 20.0 ],
+                                    "text": "scale -20. 20. 0. 1."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-27",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 425.0, 179.0, 100.0, 20.0 ],
+                                    "text": "scale 0. 10. 0. 1."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-10",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.riot-comote.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 6,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
+                                    "patching_rect": [ 281.0, 15.0, 339.0, 144.0 ],
+                                    "varname": "in.comote",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-25",
+                                    "maxclass": "live.slider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "orientation": 1,
+                                    "outlettype": [ "", "float" ],
+                                    "parameter_enable": 1,
+                                    "patching_rect": [ 441.0, 444.0, 102.0, 41.0 ],
+                                    "saved_attribute_attributes": {
+                                        "valueof": {
+                                            "parameter_exponent": 2.0,
+                                            "parameter_invisible": 2,
+                                            "parameter_longname": "regularization[3]",
+                                            "parameter_mmax": 1.0,
+                                            "parameter_modmode": 3,
+                                            "parameter_shortname": "regularization",
+                                            "parameter_type": 0,
+                                            "parameter_unitstyle": 1
+                                        }
+                                    },
+                                    "varname": "regularization"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-28",
+                                    "maxclass": "toggle",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 128.5, 631.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-24",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 376.5, 666.0, 151.0, 22.0 ],
+                                    "text": "loadmess C74:/media/msp"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "contdata": 1,
+                                    "id": "obj-22",
+                                    "maxclass": "multislider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "orientation": 0,
+                                    "outlettype": [ "", "" ],
+                                    "parameter_enable": 0,
+                                    "parameter_mappable": 0,
+                                    "patching_rect": [ 396.0, 630.0, 158.0, 14.0 ],
+                                    "setminmax": [ 0.0, 1.0 ],
+                                    "setstyle": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-17",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1063.0, 301.0, 32.0, 22.0 ],
+                                    "text": "gate"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-21",
+                                    "maxclass": "toggle",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1076.0, 257.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-14",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 988.0, 18.0, 100.0, 22.0 ],
+                                    "text": "loadmess 1.5"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "fontsize": 18.0,
+                                    "id": "obj-4",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 85.0, 123.0, 142.0, 71.0 ],
+                                    "text": "space bar to start/stop recording"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 24.0,
+                                    "id": "obj-3",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 396.5, 716.0, 421.0, 33.0 ],
+                                    "text": "mapping likeliest index to sound index"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-18",
+                                    "maxclass": "toggle",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 48.0, 180.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-15",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 48.0, 147.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-13",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "bang", "" ],
+                                    "patching_rect": [ 48.0, 88.0, 100.0, 22.0 ],
+                                    "text": "sel 32"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-11",
+                                    "maxclass": "number",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 48.0, 57.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-9",
+                                    "maxclass": "newobj",
+                                    "numinlets": 0,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "int", "int", "int", "int" ],
+                                    "patching_rect": [ 48.0, 23.0, 100.0, 22.0 ],
+                                    "text": "key"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-8",
+                                    "maxclass": "newobj",
+                                    "numinlets": 3,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 282.0, 352.0, 306.0, 22.0 ],
+                                    "text": "join 3"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-5",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.bandpass.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 569.0, 207.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.bandpass",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-6",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.derivative.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 774.0, 257.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.derivative",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-7",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.acc.intensity.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 4,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "float", "float", "float", "float" ],
+                                    "patching_rect": [ 425.0, 207.0, 133.73121643066406, 116.34757995605469 ],
+                                    "varname": "gst.acc.intensity",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-2",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.classification.hhmm.maxpat",
+                                    "numinlets": 9,
+                                    "numoutlets": 3,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "" ],
+                                    "patching_rect": [ 110.0, 441.0, 305.0, 184.0 ],
+                                    "varname": "gst.classification.hhmm",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 11.0,
+                                    "id": "obj-23",
+                                    "maxclass": "number",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 185.0, 637.0, 50.0, 21.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 11.0,
+                                    "id": "obj-20",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 110.0, 280.0, 71.0, 21.0 ],
+                                    "text": "loadmess 1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 11.0,
+                                    "id": "obj-19",
+                                    "items": [ "stop", ",", "IMU", ",", "Drawing" ],
+                                    "maxclass": "umenu",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "int", "", "" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 110.0, 305.0, 76.0, 21.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 11.0,
+                                    "id": "obj-16",
+                                    "maxclass": "newobj",
+                                    "numinlets": 3,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 110.0, 388.0, 683.6025695800781, 21.0 ],
+                                    "text": "switch"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-31",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.orientation.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 281.0, 207.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.orientation",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-1",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.drawing.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "int" ],
+                                    "patching_rect": [ 774.0, 44.0, 233.0, 189.0 ],
+                                    "varname": "_gst.drawing",
+                                    "viewvisibility": 1
+                                }
+                            }
+                        ],
+                        "lines": [
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-21", 0 ],
+                                    "source": [ "obj-1", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-6", 0 ],
+                                    "source": [ "obj-1", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-27", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-10", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-29", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-10", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 1 ],
+                                    "source": [ "obj-10", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "order": 2,
+                                    "source": [ "obj-10", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-13", 0 ],
+                                    "source": [ "obj-11", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-15", 0 ],
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-1", 2 ],
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-18", 0 ],
+                                    "source": [ "obj-15", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-2", 0 ],
+                                    "source": [ "obj-16", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-2", 1 ],
+                                    "midpoints": [ 1072.5, 425.8249768614769, 155.25, 425.8249768614769 ],
+                                    "source": [ "obj-17", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-17", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-18", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-2", 1 ],
+                                    "midpoints": [ 57.5, 425.06312704197694, 155.25, 425.06312704197694 ],
+                                    "order": 1,
+                                    "source": [ "obj-18", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-16", 0 ],
+                                    "source": [ "obj-19", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-22", 0 ],
+                                    "source": [ "obj-2", 2 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 0 ],
+                                    "midpoints": [ 262.5, 630.5483912229538, 194.5, 630.5483912229538 ],
+                                    "source": [ "obj-2", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-19", 0 ],
+                                    "source": [ "obj-20", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-17", 1 ],
+                                    "source": [ "obj-21", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-32", 1 ],
+                                    "source": [ "obj-23", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-32", 4 ],
+                                    "source": [ "obj-24", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-2", 5 ],
+                                    "source": [ "obj-25", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-7", 0 ],
+                                    "source": [ "obj-27", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-32", 0 ],
+                                    "source": [ "obj-28", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-5", 0 ],
+                                    "source": [ "obj-29", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 0 ],
+                                    "source": [ "obj-30", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-30", 0 ],
+                                    "source": [ "obj-31", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-33", 0 ],
+                                    "source": [ "obj-32", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 2 ],
+                                    "source": [ "obj-35", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-35", 0 ],
+                                    "source": [ "obj-5", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-16", 2 ],
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 1 ],
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-16", 1 ],
+                                    "source": [ "obj-8", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-11", 0 ],
+                                    "source": [ "obj-9", 0 ]
+                                }
+                            }
+                        ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
+                    },
+                    "patching_rect": [ 10.0, 204.0, 200.0, 22.0 ],
+                    "text": "p \"example 4: classification dynamic\"",
+                    "varname": "example 4: classification dynamic"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.69588,
+                    "id": "obj-6",
+                    "maxclass": "newobj",
+                    "numinlets": 0,
+                    "numoutlets": 0,
+                    "patcher": {
+                        "fileversion": 1,
+                        "appversion": {
+                            "major": 9,
+                            "minor": 2,
+                            "revision": 1,
+                            "architecture": "x64",
+                            "modernui": 1
+                        },
+                        "classnamespace": "box",
+                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
+                        "showontab": 1,
+                        "boxes": [
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-27",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.scratch.samples.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal" ],
+                                    "patching_rect": [ 1052.0, 672.0, 245.0, 114.0 ],
+                                    "varname": "_gst.synth.scratch.samples[3]",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-25",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.scratch.samples.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal" ],
+                                    "patching_rect": [ 802.0, 672.0, 245.0, 114.0 ],
+                                    "varname": "_gst.synth.scratch.samples[2]",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-23",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.scratch.samples.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal" ],
+                                    "patching_rect": [ 551.0, 672.0, 245.0, 114.0 ],
+                                    "varname": "_gst.synth.scratch.samples[1]",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-22",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.scratch.samples.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal" ],
+                                    "patching_rect": [ 49.0, 667.0, 245.0, 114.0 ],
+                                    "varname": "_gst.synth.scratch.samples",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-30",
+                                    "maxclass": "newobj",
+                                    "numinlets": 6,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 219.0, 290.0, 100.0, 20.0 ],
+                                    "text": "scale -1. 1. 0. 1."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-10",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.riot-comote.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 6,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
+                                    "patching_rect": [ 219.0, 8.0, 339.0, 144.0 ],
+                                    "varname": "in.comote",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-21",
+                                    "local": 1,
+                                    "maxclass": "ezdac~",
+                                    "numinlets": 2,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 421.0, 728.0, 45.0, 45.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-19",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 49.0, 807.0, 74.0, 22.0 ],
+                                    "text": "mc.dac~ 1 2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-16",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 275.0, 617.0, 151.0, 22.0 ],
+                                    "text": "loadmess C74:/media/msp"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-20",
+                                    "maxclass": "number",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 512.0, 519.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-7",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1109.0, 622.0, 70.0, 22.0 ],
+                                    "text": "loadmess 8"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-6",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 858.0, 622.0, 70.0, 22.0 ],
+                                    "text": "loadmess 5"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-1",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 608.0, 622.0, 70.0, 22.0 ],
+                                    "text": "loadmess 2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-17",
+                                    "maxclass": "live.slider",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "orientation": 1,
+                                    "outlettype": [ "", "float" ],
+                                    "parameter_enable": 1,
+                                    "patching_rect": [ 645.0, 242.319091796875, 102.0, 41.0 ],
+                                    "saved_attribute_attributes": {
+                                        "valueof": {
+                                            "parameter_exponent": 2.0,
+                                            "parameter_longname": "regularization[1]",
+                                            "parameter_mmax": 1.0,
+                                            "parameter_modmode": 3,
+                                            "parameter_shortname": "regularization",
+                                            "parameter_type": 0,
+                                            "parameter_unitstyle": 1
+                                        }
+                                    },
+                                    "varname": "regularization"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-24",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1278.0, 622.0, 151.0, 22.0 ],
+                                    "text": "loadmess C74:/media/msp"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bubble": 1,
+                                    "fontsize": 18.0,
+                                    "id": "obj-4",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 684.0, 120.0, 142.0, 71.0 ],
+                                    "text": "space bar to start/stop recording"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-18",
+                                    "maxclass": "toggle",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 646.0, 176.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-15",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 646.0, 143.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-13",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "bang", "" ],
+                                    "patching_rect": [ 646.0, 83.0, 100.0, 22.0 ],
+                                    "text": "sel 32"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-11",
+                                    "maxclass": "number",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 646.0, 52.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-9",
+                                    "maxclass": "newobj",
+                                    "numinlets": 0,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "int", "int", "int", "int" ],
+                                    "patching_rect": [ 646.0, 18.0, 100.0, 22.0 ],
+                                    "text": "key"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 24.0,
+                                    "id": "obj-29",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 49.0, 577.0, 535.0, 33.0 ],
+                                    "text": "1 - selecting soundfile using the likeliest gestures"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-28",
+                                    "maxclass": "number",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 105.0, 617.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-31",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.orientation.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 219.0, 167.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.orientation",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 24.0,
+                                    "id": "obj-5",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 733.0, 577.0, 514.0, 33.0 ],
+                                    "text": "2- mapping likelihood values to the volume"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 10.0,
+                                    "id": "obj-8",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "float", "float", "float" ],
+                                    "patching_rect": [ 223.0, 529.0, 74.0, 20.0 ],
+                                    "text": "unpack 0. 0. 0."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-14",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.classification.gmm.maxpat",
+                                    "numinlets": 9,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, -4.0 ],
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 223.0, 318.0, 308.0, 194.0 ],
+                                    "varname": "gst.classification.gmm",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-26",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 802.0, 813.0, 74.0, 22.0 ],
+                                    "text": "mc.dac~ 1 2"
+                                }
+                            }
+                        ],
+                        "lines": [
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 1 ],
+                                    "source": [ "obj-1", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 1 ],
+                                    "source": [ "obj-10", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "source": [ "obj-10", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-13", 0 ],
+                                    "source": [ "obj-11", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-15", 0 ],
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-20", 0 ],
+                                    "source": [ "obj-14", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 0 ],
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-18", 0 ],
+                                    "source": [ "obj-15", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-22", 4 ],
+                                    "source": [ "obj-16", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-14", 5 ],
+                                    "source": [ "obj-17", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-14", 1 ],
+                                    "source": [ "obj-18", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-28", 0 ],
+                                    "source": [ "obj-20", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-19", 0 ],
+                                    "source": [ "obj-22", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-26", 0 ],
+                                    "source": [ "obj-23", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 4 ],
+                                    "midpoints": [ 1287.5, 663.0, 786.5, 663.0 ],
+                                    "order": 2,
+                                    "source": [ "obj-24", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 4 ],
+                                    "midpoints": [ 1287.5, 663.0, 1037.5, 663.0 ],
+                                    "order": 1,
+                                    "source": [ "obj-24", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-27", 4 ],
+                                    "order": 0,
+                                    "source": [ "obj-24", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-26", 0 ],
+                                    "source": [ "obj-25", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-26", 0 ],
+                                    "source": [ "obj-27", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-22", 1 ],
+                                    "source": [ "obj-28", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-14", 0 ],
+                                    "source": [ "obj-30", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-30", 0 ],
+                                    "source": [ "obj-31", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 1 ],
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-27", 1 ],
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 3 ],
+                                    "midpoints": [ 232.5, 556.4453125, 730.0, 556.4453125 ],
+                                    "source": [ "obj-8", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-11", 0 ],
+                                    "source": [ "obj-9", 0 ]
+                                }
+                            }
+                        ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
+                    },
+                    "patching_rect": [ 10.0, 176.0, 184.0, 22.0 ],
+                    "text": "p \"example 3: classification static\"",
+                    "varname": "example 3: classification static"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.69588,
+                    "id": "obj-5",
+                    "maxclass": "newobj",
+                    "numinlets": 0,
+                    "numoutlets": 0,
+                    "patcher": {
+                        "fileversion": 1,
+                        "appversion": {
+                            "major": 9,
+                            "minor": 2,
+                            "revision": 1,
+                            "architecture": "x64",
+                            "modernui": 1
+                        },
+                        "classnamespace": "box",
+                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
+                        "showontab": 1,
+                        "boxes": [
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-34",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.FM.maxpat",
+                                    "numinlets": 7,
+                                    "numoutlets": 5,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal", "", "", "" ],
+                                    "patching_rect": [ 914.0, 612.0, 262.0, 149.0 ],
+                                    "varname": "_gst.synth.FM[1]",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-33",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.FM.maxpat",
+                                    "numinlets": 7,
+                                    "numoutlets": 5,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal", "", "", "" ],
+                                    "patching_rect": [ 627.0, 612.0, 262.0, 149.0 ],
+                                    "varname": "_gst.synth.FM",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-31",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.mc.output.maxpat",
+                                    "numinlets": 2,
+                                    "numoutlets": 0,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "patching_rect": [ 627.0, 781.0, 184.0, 85.0 ],
+                                    "varname": "_gstmcoutput",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-23",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.scratch.samples.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "multichannelsignal" ],
+                                    "patching_rect": [ 271.0, 635.0, 245.0, 114.0 ],
+                                    "varname": "_gst.synth.scratch.samples",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-9",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.riot-comote.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 6,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
+                                    "patching_rect": [ 984.0, 69.0, 339.0, 144.0 ],
+                                    "varname": "in.comote[1]",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-32",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "int", "int" ],
+                                    "patching_rect": [ 271.0, 598.0, 48.0, 22.0 ],
+                                    "text": "change"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-30",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 365.0, 598.0, 151.0, 22.0 ],
+                                    "text": "loadmess C74:/media/msp"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-4",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 735.0, 581.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 23.865383,
+                                    "id": "obj-15",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 819.0, 328.0, 86.0, 35.0 ],
+                                    "text": "Onset"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 23.865383,
+                                    "id": "obj-11",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 565.0, 328.0, 86.0, 35.0 ],
+                                    "text": "Gate"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "format": 6,
+                                    "id": "obj-8",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 598.0, 544.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "format": 6,
+                                    "id": "obj-19",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 245.0, 446.0, 43.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "format": 6,
+                                    "id": "obj-27",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 164.0, 446.0, 43.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "id": "obj-29",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "float", "float" ],
+                                    "patching_rect": [ 164.0, 419.0, 100.0, 22.0 ],
+                                    "text": "unpack f f"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-18",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 627.0, 581.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "id": "obj-16",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "bang", "bang" ],
+                                    "patching_rect": [ 656.0, 582.0, 71.0, 22.0 ],
+                                    "text": "togedge"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 18.0,
+                                    "id": "obj-1",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 164.0, 28.0, 243.0, 28.0 ],
+                                    "text": " drawing / position tracking"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 18.0,
+                                    "id": "obj-24",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 984.0, 28.0, 214.0, 28.0 ],
+                                    "text": "Inertial measurement units"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "format": 6,
+                                    "id": "obj-2",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1115.0, 386.0, 43.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "format": 6,
+                                    "id": "obj-20",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1034.0, 386.0, 43.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "id": "obj-17",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "float", "float" ],
+                                    "patching_rect": [ 1034.0, 359.0, 100.0, 22.0 ],
+                                    "text": "unpack f f"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-7",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.vtof.maxpat",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 302.0, 272.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.norm",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "id": "obj-5",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 429.0, 31.0, 80.0, 22.0 ],
+                                    "text": "loadmess 1.5"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-21",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.drawing.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "int" ],
+                                    "patching_rect": [ 164.0, 65.0, 236.0, 192.0 ],
+                                    "varname": "_gst.drawing",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 23.9,
+                                    "id": "obj-10",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 7.0, 10.0, 149.0, 35.0 ],
+                                    "text": "Gate / Trigger"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-6",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.derivative.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 164.0, 272.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.derivative",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-14",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.acc.intensity.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 4,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "float", "float", "float", "float" ],
+                                    "patching_rect": [ 984.0, 223.0, 133.73121643066406, 116.34757995605469 ],
+                                    "varname": "gst.acc.intensity",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-22",
+                                    "maxclass": "button",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 914.0, 545.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-13",
+                                    "maxclass": "toggle",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 656.0, 543.0, 24.0, 24.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-25",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.gate.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "int" ],
+                                    "patching_rect": [ 541.0, 419.0, 133.73121643066406, 116.34757995605469 ],
+                                    "varname": "gst.gate.float",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-3",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.kick.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 3,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "float", "bang", "" ],
+                                    "patching_rect": [ 800.0, 419.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.kick",
+                                    "viewvisibility": 1
+                                }
+                            }
+                        ],
+                        "lines": [
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-16", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-32", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-17", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 1 ],
+                                    "midpoints": [ 993.5, 387.6580810546875, 579.182804107666, 387.6580810546875 ],
+                                    "order": 1,
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 0 ],
+                                    "midpoints": [ 993.5, 387.6580810546875, 550.5, 387.6580810546875 ],
+                                    "order": 3,
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-3", 0 ],
+                                    "midpoints": [ 993.5, 404.09576416015625, 809.5, 404.09576416015625 ],
+                                    "order": 2,
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-18", 0 ],
+                                    "source": [ "obj-16", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-4", 0 ],
+                                    "source": [ "obj-16", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-2", 0 ],
+                                    "source": [ "obj-17", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-20", 0 ],
+                                    "source": [ "obj-17", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-33", 0 ],
+                                    "source": [ "obj-18", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-6", 0 ],
+                                    "source": [ "obj-21", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-34", 0 ],
+                                    "source": [ "obj-22", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "source": [ "obj-23", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-13", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-25", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-25", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-19", 0 ],
+                                    "source": [ "obj-29", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-27", 0 ],
+                                    "source": [ "obj-29", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-22", 0 ],
+                                    "source": [ "obj-3", 2 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 4 ],
+                                    "source": [ "obj-30", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 0 ],
+                                    "source": [ "obj-32", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "source": [ "obj-33", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "source": [ "obj-34", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-21", 2 ],
+                                    "source": [ "obj-5", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-29", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-7", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 1 ],
+                                    "midpoints": [ 311.5, 398.546630859375, 579.182804107666, 398.546630859375 ],
+                                    "order": 0,
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-25", 0 ],
+                                    "midpoints": [ 311.5, 405.816162109375, 550.5, 405.816162109375 ],
+                                    "order": 2,
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-3", 0 ],
+                                    "midpoints": [ 311.5, 397.816162109375, 809.5, 397.816162109375 ],
+                                    "order": 1,
+                                    "source": [ "obj-7", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-14", 0 ],
+                                    "source": [ "obj-9", 0 ]
+                                }
+                            }
+                        ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
+                    },
+                    "patching_rect": [ 10.0, 146.0, 136.0, 22.0 ],
+                    "text": "p \"example 2: triggering\"",
+                    "varname": "example 2: triggering"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.69588,
+                    "id": "obj-4",
+                    "maxclass": "newobj",
+                    "numinlets": 0,
+                    "numoutlets": 0,
+                    "patcher": {
+                        "fileversion": 1,
+                        "appversion": {
+                            "major": 9,
+                            "minor": 2,
+                            "revision": 1,
+                            "architecture": "x64",
+                            "modernui": 1
+                        },
+                        "classnamespace": "box",
+                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
+                        "showontab": 1,
+                        "boxes": [
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-12",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.mc.output.maxpat",
+                                    "numinlets": 2,
+                                    "numoutlets": 0,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "patching_rect": [ 523.0, 770.0, 184.0, 85.0 ],
+                                    "varname": "_gstmcoutput",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-3",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.synth.filter.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "multichannelsignal", "signal" ],
+                                    "patching_rect": [ 523.0, 611.0, 242.0, 146.0 ],
+                                    "varname": "_gst.synth.filter",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-6",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.riot-comote.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 6,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
+                                    "patching_rect": [ 514.0, 108.0, 339.0, 144.0 ],
+                                    "varname": "in.comote[1]",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-32",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 188.0, 598.0, 80.0, 20.0 ],
+                                    "text": "velocity norm"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-30",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 188.0, 437.65876388549805, 66.0, 20.0 ],
+                                    "text": "velocities"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-14",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1236.365608215332, 312.49921798706055, 19.0, 22.0 ],
+                                    "text": "t l"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-13",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 1007.0, 312.49921798706055, 19.0, 22.0 ],
+                                    "text": "t l"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-5",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 634.0, 582.0, 47.0, 22.0 ],
+                                    "text": "zl nth 1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "format": 6,
+                                    "id": "obj-19",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1316.0, 667.4992179870605, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "format": 6,
+                                    "id": "obj-18",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1262.731216430664, 667.4992179870605, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "format": 6,
+                                    "id": "obj-15",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1210.731216430664, 667.4992179870605, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 23.9,
+                                    "id": "obj-25",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 41.0, 59.0, 318.0, 35.0 ],
+                                    "text": " drawing / position tracking"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue Light",
+                                    "fontsize": 23.9,
+                                    "id": "obj-24",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 505.5, 59.0, 298.0, 35.0 ],
+                                    "text": "Inertial measurement units"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "format": 6,
+                                    "id": "obj-20",
+                                    "maxclass": "flonum",
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 1045.2437388102214, 524.0, 50.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-8",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.bandpass.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 819.0, 389.49921798706055, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.bandpass",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-9",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.lowpass.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 514.0, 389.49921798706055, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.lowpass",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-11",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.highpass.maxpat",
+                                    "numinlets": 5,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 662.0, 389.49921798706055, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.highpass",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-7",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.vtof.maxpat",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 45.0, 549.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.norm",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-2",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 347.0, 88.49921798706055, 75.0, 22.0 ],
+                                    "text": "loadmess 2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-63",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.angles.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 4,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "float", "float", "float" ],
+                                    "patching_rect": [ 1179.0, 527.4992179870605, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.angles",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-31",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.orientation.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "" ],
+                                    "patching_rect": [ 1179.0, 389.49921798706055, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.orientation",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgmode": 0,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-21",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.drawing.maxpat",
+                                    "numinlets": 3,
+                                    "numoutlets": 2,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "", "int" ],
+                                    "patching_rect": [ 45.26878356933594, 116.0, 320.73121643066406, 243.1808853149414 ],
+                                    "varname": "_gst.drawing",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "fontname": "Helvetica Neue",
+                                    "fontsize": 23.899999618530273,
+                                    "id": "obj-10",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 41.0, 9.0, 285.0, 34.0 ],
+                                    "text": "Motion descriptors"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-4",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.derivative.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 1,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 45.0, 370.0, 133.73121643066406, 116.319091796875 ],
+                                    "varname": "gst.derivative",
+                                    "viewvisibility": 1
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
+                                    "bgmode": 2,
+                                    "border": 1,
+                                    "clickthrough": 0,
+                                    "enablehscroll": 0,
+                                    "enablevscroll": 0,
+                                    "id": "obj-1",
+                                    "lockeddragscroll": 0,
+                                    "lockedsize": 0,
+                                    "maxclass": "bpatcher",
+                                    "name": "gst.acc.intensity.maxpat",
+                                    "numinlets": 4,
+                                    "numoutlets": 4,
+                                    "offset": [ 0.0, 0.0 ],
+                                    "outlettype": [ "float", "float", "float", "float" ],
+                                    "patching_rect": [ 1007.0, 389.49921798706055, 133.73121643066406, 116.34757995605469 ],
+                                    "varname": "gst.acc.intensity",
+                                    "viewvisibility": 1
+                                }
+                            }
+                        ],
+                        "lines": [
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-20", 0 ],
+                                    "source": [ "obj-1", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-1", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-13", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-31", 1 ],
+                                    "source": [ "obj-14", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-21", 2 ],
+                                    "source": [ "obj-2", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-3", 2 ],
+                                    "source": [ "obj-20", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-4", 0 ],
+                                    "source": [ "obj-21", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-12", 0 ],
+                                    "source": [ "obj-3", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-5", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-31", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-63", 0 ],
+                                    "midpoints": [ 1188.5, 516.158763885498, 1188.5, 516.158763885498 ],
+                                    "order": 1,
+                                    "source": [ "obj-31", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-7", 0 ],
+                                    "source": [ "obj-4", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-3", 1 ],
+                                    "source": [ "obj-5", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-11", 0 ],
+                                    "order": 3,
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-13", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-14", 0 ],
+                                    "source": [ "obj-6", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-8", 0 ],
+                                    "order": 2,
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-9", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-6", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-15", 0 ],
+                                    "source": [ "obj-63", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-18", 0 ],
+                                    "source": [ "obj-63", 2 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-19", 0 ],
+                                    "source": [ "obj-63", 3 ]
+                                }
+                            }
+                        ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
+                    },
+                    "patching_rect": [ 10.0, 118.0, 183.0, 22.0 ],
+                    "text": "p \"example 1: motion descriptors\"",
+                    "varname": "example 1: motion descriptors"
+                }
+            },
             {
                 "box": {
                     "fontname": "Arial",
@@ -26,12 +3343,12 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 34.0, 128.0, 1507.0, 887.0 ],
+                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
                         "openinpresentation": 1,
                         "showontab": 1,
                         "boxes": [
@@ -907,7 +4224,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1757,7 +5074,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1934,13 +5251,12 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1507.0, 887.0 ],
-                        "bglocked": 1,
+                        "rect": [ 34.0, 128.0, 1507.0, 887.0 ],
                         "showontab": 1,
                         "boxes": [
                             {
@@ -2066,7 +5382,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 48.0, 824.0, 34.0, 22.0 ],
+                                    "patching_rect": [ 61.0, 753.0, 34.0, 22.0 ],
                                     "text": "write"
                                 }
                             },
@@ -2077,7 +5393,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 127.5, 771.0, 197.0, 22.0 ],
+                                    "patching_rect": [ 140.0, 700.0, 197.0, 22.0 ],
                                     "text": "loadmess pattrstorage gstOverview"
                                 }
                             },
@@ -2088,7 +5404,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 5,
                                     "outlettype": [ "preset", "int", "preset", "int", "" ],
-                                    "patching_rect": [ 127.5, 802.0, 103.0, 43.0 ],
+                                    "patching_rect": [ 140.0, 731.0, 103.0, 43.0 ],
                                     "pattrstorage": "gstOverview"
                                 }
                             },
@@ -2099,7 +5415,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 26.0, 766.0, 89.0, 22.0 ],
+                                    "patching_rect": [ 39.0, 695.0, 89.0, 22.0 ],
                                     "text": "storagewindow"
                                 }
                             },
@@ -2110,7 +5426,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 26.0, 793.0, 77.0, 22.0 ],
+                                    "patching_rect": [ 39.0, 722.0, 77.0, 22.0 ],
                                     "text": "clientwindow"
                                 }
                             },
@@ -2121,7 +5437,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 26.0, 855.0, 312.0, 22.0 ],
+                                    "patching_rect": [ 39.0, 784.0, 312.0, 22.0 ],
                                     "saved_object_attributes": {
                                         "client_rect": [ 4, 44, 358, 172 ],
                                         "parameter_enable": 0,
@@ -2183,7 +5499,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 257.5, 614.0, 58.0, 24.0 ],
+                                    "patching_rect": [ 270.0, 543.0, 58.0, 24.0 ],
                                     "text": "gst.gate"
                                 }
                             },
@@ -2195,7 +5511,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 259.5, 585.0, 54.0, 24.0 ],
+                                    "patching_rect": [ 272.0, 514.0, 54.0, 24.0 ],
                                     "text": "gst.vtof"
                                 }
                             },
@@ -2207,7 +5523,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 148.5, 675.0, 91.0, 24.0 ],
+                                    "patching_rect": [ 161.0, 604.0, 91.0, 24.0 ],
                                     "text": "gst.derivative"
                                 }
                             },
@@ -2219,7 +5535,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 148.0, 644.0, 92.0, 24.0 ],
+                                    "patching_rect": [ 161.0, 573.0, 92.0, 24.0 ],
                                     "text": "gst.bandpass"
                                 }
                             },
@@ -2231,7 +5547,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 147.0, 615.0, 82.0, 24.0 ],
+                                    "patching_rect": [ 160.0, 544.0, 82.0, 24.0 ],
                                     "text": "gst.lowpass"
                                 }
                             },
@@ -2243,7 +5559,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 147.0, 585.0, 87.0, 24.0 ],
+                                    "patching_rect": [ 160.0, 514.0, 87.0, 24.0 ],
                                     "text": "gst.highpass"
                                 }
                             },
@@ -2255,7 +5571,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 26.0, 675.0, 55.0, 24.0 ],
+                                    "patching_rect": [ 39.0, 604.0, 55.0, 24.0 ],
                                     "text": "gst.kick"
                                 }
                             },
@@ -2267,7 +5583,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 25.0, 646.0, 72.0, 24.0 ],
+                                    "patching_rect": [ 38.0, 575.0, 72.0, 24.0 ],
                                     "text": "gst.angles"
                                 }
                             },
@@ -2279,7 +5595,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 25.0, 616.0, 108.0, 24.0 ],
+                                    "patching_rect": [ 38.0, 545.0, 108.0, 24.0 ],
                                     "text": "gst.acc.intensity"
                                 }
                             },
@@ -2295,7 +5611,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2386,7 +5702,7 @@
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 26.0, 726.0, 91.0, 22.0 ],
+                                    "patching_rect": [ 39.0, 655.0, 91.0, 22.0 ],
                                     "text": "p load-maxhelp"
                                 }
                             },
@@ -2398,7 +5714,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 25.0, 587.0, 96.0, 24.0 ],
+                                    "patching_rect": [ 38.0, 516.0, 96.0, 24.0 ],
                                     "text": "gst.orientation"
                                 }
                             },
@@ -2410,7 +5726,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 25.0, 548.0, 58.0, 30.0 ],
+                                    "patching_rect": [ 38.0, 477.0, 58.0, 30.0 ],
                                     "text": "Help"
                                 }
                             },
@@ -2565,180 +5881,6 @@
                             },
                             {
                                 "box": {
-                                    "fontname": "Arial Light",
-                                    "fontsize": 23.899999618530273,
-                                    "id": "obj-57",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 25.0, 305.0, 113.0, 30.0 ],
-                                    "text": "Examples"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-54",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 203.0, 398.0, 154.0, 22.0 ],
-                                    "text": "5-regression-nXm-mapping"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-53",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 203.0, 361.0, 154.0, 22.0 ],
-                                    "text": "4-classification-dynamic"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-52",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 25.0, 434.0, 154.0, 22.0 ],
-                                    "text": "3-classification-static"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-51",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 25.0, 398.0, 154.0, 22.0 ],
-                                    "text": "2-triggering"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-50",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 25.0, 361.0, 154.0, 22.0 ],
-                                    "text": "1-motion-descriptors"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "hidden": 1,
-                                    "id": "obj-26",
-                                    "maxclass": "newobj",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patcher": {
-                                        "fileversion": 1,
-                                        "appversion": {
-                                            "major": 9,
-                                            "minor": 2,
-                                            "revision": 0,
-                                            "architecture": "x64",
-                                            "modernui": 1
-                                        },
-                                        "classnamespace": "box",
-                                        "rect": [ 1146.0, 565.0, 375.0, 367.0 ],
-                                        "boxes": [
-                                            {
-                                                "box": {
-                                                    "id": "obj-6",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 86.0, 88.0, 57.0, 22.0 ],
-                                                    "text": "tosymbol"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-14",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 86.0, 193.0, 53.0, 22.0 ],
-                                                    "text": "pcontrol"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-13",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 86.0, 153.0, 117.0, 22.0 ],
-                                                    "text": "prepend loadunique"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-3",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 86.0, 120.0, 146.0, 22.0 ],
-                                                    "text": "sprintf symout %s.maxpat"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "comment": "",
-                                                    "id": "obj-1",
-                                                    "index": 1,
-                                                    "maxclass": "inlet",
-                                                    "numinlets": 0,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 86.0, 44.0, 30.0, 30.0 ]
-                                                }
-                                            }
-                                        ],
-                                        "lines": [
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-6", 0 ],
-                                                    "source": [ "obj-1", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-14", 0 ],
-                                                    "source": [ "obj-13", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-13", 0 ],
-                                                    "source": [ "obj-3", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-3", 0 ],
-                                                    "source": [ "obj-6", 0 ]
-                                                }
-                                            }
-                                        ]
-                                    },
-                                    "patching_rect": [ 32.0, 476.0, 85.0, 22.0 ],
-                                    "text": "p load-maxpat"
-                                }
-                            },
-                            {
-                                "box": {
                                     "id": "obj-49",
                                     "maxclass": "newobj",
                                     "numinlets": 1,
@@ -2759,7 +5901,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2902,7 +6044,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3044,7 +6186,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3186,7 +6328,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 1,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3435,9 +6577,9 @@
                                     "maxclass": "bpatcher",
                                     "name": "gst.riot-comote.maxpat",
                                     "numinlets": 4,
-                                    "numoutlets": 5,
+                                    "numoutlets": 6,
                                     "offset": [ 0.0, 0.0 ],
-                                    "outlettype": [ "", "", "", "", "" ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
                                     "patching_rect": [ 716.0, 68.0, 339.0, 144.0 ],
                                     "varname": "in.comote",
                                     "viewvisibility": 1
@@ -3673,7 +6815,7 @@
                                     "mode": 0,
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 3.0, 535.0, 382.0, 182.0 ],
+                                    "patching_rect": [ 16.0, 464.0, 382.0, 182.0 ],
                                     "proportion": 0.5
                                 }
                             },
@@ -3722,22 +6864,6 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 423.0, 69.0, 213.0, 141.0 ],
-                                    "proportion": 0.5
-                                }
-                            },
-                            {
-                                "box": {
-                                    "angle": 270.0,
-                                    "background": 1,
-                                    "bgcolor": [ 0.172137149796092, 0.172137100044002, 0.172137113045018, 0.0 ],
-                                    "border": 2,
-                                    "bordercolor": [ 0.847058823529412, 0.6, 0.164705882352941, 1.0 ],
-                                    "id": "obj-55",
-                                    "maxclass": "panel",
-                                    "mode": 0,
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 3.0, 292.0, 382.0, 182.0 ],
                                     "proportion": 0.5
                                 }
                             },
@@ -3848,7 +6974,7 @@
                                 "patchline": {
                                     "color": [ 0.059480704367161, 0.473814845085144, 0.125893831253052, 1.0 ],
                                     "destination": [ "obj-31", 1 ],
-                                    "midpoints": [ 805.5, 216.26171875, 780.0, 216.26171875 ],
+                                    "midpoints": [ 789.5, 216.26171875, 780.0, 216.26171875 ],
                                     "order": 1,
                                     "source": [ "obj-12", 1 ]
                                 }
@@ -3866,7 +6992,7 @@
                                 "patchline": {
                                     "color": [ 0.059480704367161, 0.473814845085144, 0.125893831253052, 1.0 ],
                                     "destination": [ "obj-48", 1 ],
-                                    "midpoints": [ 805.5, 216.1283187866211, 1060.9763610839843, 216.1283187866211, 1060.9763610839843, 53.623863220214844, 1165.9, 53.623863220214844 ],
+                                    "midpoints": [ 789.5, 216.1283187866211, 1060.9763610839843, 216.1283187866211, 1060.9763610839843, 53.623863220214844, 1165.9, 53.623863220214844 ],
                                     "order": 0,
                                     "source": [ "obj-12", 1 ]
                                 }
@@ -4023,41 +7149,6 @@
                                     "destination": [ "obj-48", 4 ],
                                     "hidden": 1,
                                     "source": [ "obj-5", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-26", 0 ],
-                                    "hidden": 1,
-                                    "source": [ "obj-50", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-26", 0 ],
-                                    "hidden": 1,
-                                    "source": [ "obj-51", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-26", 0 ],
-                                    "hidden": 1,
-                                    "source": [ "obj-52", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-26", 0 ],
-                                    "hidden": 1,
-                                    "source": [ "obj-53", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-26", 0 ],
-                                    "hidden": 1,
-                                    "source": [ "obj-54", 0 ]
                                 }
                             },
                             {
@@ -4331,6 +7422,352 @@
             "obj-3::obj-48::obj-71": [ "live.toggle[1]", "live.toggle", 0 ],
             "obj-3::obj-48::obj-80": [ "live.text[10]", "live.text", 0 ],
             "obj-3::obj-48::obj-85::obj-25": [ "maxduration", "maxduration", 0 ],
+            "obj-4::obj-11::obj-195::obj-125": [ "comp-exp", "Q", 0 ],
+            "obj-4::obj-11::obj-195::obj-13": [ "minMonitor[8]", "minMonitor", 0 ],
+            "obj-4::obj-11::obj-195::obj-14": [ "maxMonitor[8]", "maxMonitor", 0 ],
+            "obj-4::obj-11::obj-195::obj-17": [ "bypass", "bypass", 0 ],
+            "obj-4::obj-11::obj-195::obj-42": [ "frame-rate[3]", "framerate", 0 ],
+            "obj-4::obj-11::obj-195::obj-82": [ "cut-frequency", "fcut", 0 ],
+            "obj-4::obj-11::obj-195::obj-86": [ "gain[2]", "gain", 0 ],
+            "obj-4::obj-11::obj-34": [ "live.toggle[5]", "bypass", 0 ],
+            "obj-4::obj-11::obj-37": [ "live.text[25]", "live.text", 0 ],
+            "obj-4::obj-12::obj-2": [ "ogain[3]", "ogain", 0 ],
+            "obj-4::obj-1::obj-195::obj-125": [ "compexp[1]", "compexp", 0 ],
+            "obj-4::obj-1::obj-195::obj-13": [ "minMonitor[3]", "minMonitor", 0 ],
+            "obj-4::obj-1::obj-195::obj-136": [ "live.menu[3]", "live.menu", 0 ],
+            "obj-4::obj-1::obj-195::obj-139": [ "live.menu[2]", "live.menu", 0 ],
+            "obj-4::obj-1::obj-195::obj-14": [ "maxMonitor[3]", "maxMonitor", 0 ],
+            "obj-4::obj-1::obj-195::obj-142": [ "derivativewindow[1]", "maveragewindow", 0 ],
+            "obj-4::obj-1::obj-195::obj-146": [ "maveragewindow[1]", "maveragewindow", 0 ],
+            "obj-4::obj-1::obj-195::obj-150": [ "gateonoff[1]", "gateonoff", 0 ],
+            "obj-4::obj-1::obj-195::obj-151": [ "cliponoff[1]", "cliponoff", 0 ],
+            "obj-4::obj-1::obj-195::obj-154": [ "clipmax[1]", "gain", 0 ],
+            "obj-4::obj-1::obj-195::obj-31": [ "gatethresh[1]", "gatethresh", 0 ],
+            "obj-4::obj-1::obj-195::obj-42": [ "framerate[1]", "framerate", 0 ],
+            "obj-4::obj-1::obj-195::obj-82": [ "fcut[1]", "fcut", 0 ],
+            "obj-4::obj-1::obj-195::obj-86": [ "gain[1]", "gain", 0 ],
+            "obj-4::obj-1::obj-37": [ "live.text[23]", "live.text", 0 ],
+            "obj-4::obj-21::obj-16": [ "sample-period", "sample-period", 0 ],
+            "obj-4::obj-21::obj-18": [ "zoom", "zoom", 0 ],
+            "obj-4::obj-31::obj-11": [ "live.text[24]", "live.text", 0 ],
+            "obj-4::obj-31::obj-5::obj-17": [ "out-sens-type", "out-sens-type", 0 ],
+            "obj-4::obj-31::obj-5::obj-179": [ "in-sens-type", "in-sens-type", 0 ],
+            "obj-4::obj-31::obj-5::obj-34": [ "maxMonitor[5]", "maxMonitor", 0 ],
+            "obj-4::obj-31::obj-5::obj-37": [ "minMonitor[5]", "minMonitor", 0 ],
+            "obj-4::obj-31::obj-5::obj-42": [ "frame-rate[2]", "framerate", 0 ],
+            "obj-4::obj-31::obj-5::obj-48": [ "gyroweight[1]", "maveragewindow", 0 ],
+            "obj-4::obj-3::obj-15": [ "noise", "noise", 0 ],
+            "obj-4::obj-3::obj-18": [ "minF", "minF", 0 ],
+            "obj-4::obj-3::obj-19": [ "maxF", "maxF", 0 ],
+            "obj-4::obj-3::obj-2": [ "ogain[2]", "ogain", 0 ],
+            "obj-4::obj-4::obj-195::obj-13": [ "minMonitor[4]", "minMonitor", 0 ],
+            "obj-4::obj-4::obj-195::obj-14": [ "maxMonitor[4]", "maxMonitor", 0 ],
+            "obj-4::obj-4::obj-195::obj-42": [ "frame-rate[1]", "framerate", 0 ],
+            "obj-4::obj-4::obj-195::obj-82": [ "scalingFactor", "framerate", 0 ],
+            "obj-4::obj-4::obj-195::obj-86": [ "deltaSize", "maveragewindow", 0 ],
+            "obj-4::obj-4::obj-5": [ "live.text[28]", "live.text", 0 ],
+            "obj-4::obj-63::obj-5::obj-34": [ "maxMonitor[6]", "maxMonitor", 0 ],
+            "obj-4::obj-63::obj-5::obj-37": [ "minMonitor[6]", "minMonitor", 0 ],
+            "obj-4::obj-63::obj-5::obj-48": [ "order", "order", 0 ],
+            "obj-4::obj-63::obj-7": [ "live.text[29]", "live.text", 0 ],
+            "obj-4::obj-6::obj-108": [ "clock-type", "clock type", 0 ],
+            "obj-4::obj-6::obj-16": [ "osc-port", "port", 0 ],
+            "obj-4::obj-6::obj-179": [ "sens-type", "sensor type", 0 ],
+            "obj-4::obj-6::obj-18::obj-105": [ "live.text[32]", "live.text", 0 ],
+            "obj-4::obj-6::obj-18::obj-110": [ "live.text[33]", "live.text", 0 ],
+            "obj-4::obj-6::obj-18::obj-121": [ "live.numbox[10]", "Amount", 0 ],
+            "obj-4::obj-6::obj-18::obj-20": [ "3337-port[1]", "port", 0 ],
+            "obj-4::obj-6::obj-18::obj-223": [ "live.numbox[11]", "live.numbox", 0 ],
+            "obj-4::obj-6::obj-18::obj-59": [ "live.numbox[8]", "live.numbox", 0 ],
+            "obj-4::obj-6::obj-18::obj-7": [ "live.numbox[9]", "live.numbox", 0 ],
+            "obj-4::obj-6::obj-18::obj-75": [ "live.numbox[7]", "live.numbox", 0 ],
+            "obj-4::obj-6::obj-18::obj-83": [ "live.toggle[8]", "live.toggle", 0 ],
+            "obj-4::obj-6::obj-25": [ "live.text[37]", "live.text", 0 ],
+            "obj-4::obj-6::obj-31": [ "live.button[4]", "live.button", 0 ],
+            "obj-4::obj-6::obj-47": [ "enable[1]", "enable", 1 ],
+            "obj-4::obj-6::obj-50": [ "frameperiod", "frame period", 0 ],
+            "obj-4::obj-6::obj-56": [ "live.text[36]", "live.text", 0 ],
+            "obj-4::obj-6::obj-58": [ "live.text[35]", "live.text[3]", 0 ],
+            "obj-4::obj-6::obj-59": [ "osc-id", "id", 0 ],
+            "obj-4::obj-6::obj-60": [ "live.text[34]", "live.text[3]", 0 ],
+            "obj-4::obj-7::obj-195::obj-13": [ "minMonitor[7]", "minMonitor", 0 ],
+            "obj-4::obj-7::obj-195::obj-14": [ "maxMonitor[7]", "maxMonitor", 0 ],
+            "obj-4::obj-7::obj-37": [ "live.text[27]", "live.text", 0 ],
+            "obj-4::obj-8::obj-195::obj-125": [ "Q", "Q", 0 ],
+            "obj-4::obj-8::obj-195::obj-13": [ "minMonitor[10]", "minMonitor", 0 ],
+            "obj-4::obj-8::obj-195::obj-14": [ "maxMonitor[10]", "maxMonitor", 0 ],
+            "obj-4::obj-8::obj-195::obj-17": [ "bypass[2]", "bypass", 0 ],
+            "obj-4::obj-8::obj-195::obj-42": [ "frame-rate[5]", "framerate", 0 ],
+            "obj-4::obj-8::obj-195::obj-82": [ "cut-frequency[2]", "fcut", 0 ],
+            "obj-4::obj-8::obj-195::obj-86": [ "gain[4]", "gain", 0 ],
+            "obj-4::obj-8::obj-34": [ "live.toggle[7]", "bypass", 0 ],
+            "obj-4::obj-8::obj-37": [ "live.text[31]", "live.text", 0 ],
+            "obj-4::obj-9::obj-195::obj-125": [ "comp-exp[1]", "Q", 0 ],
+            "obj-4::obj-9::obj-195::obj-13": [ "minMonitor[9]", "minMonitor", 0 ],
+            "obj-4::obj-9::obj-195::obj-14": [ "maxMonitor[9]", "maxMonitor", 0 ],
+            "obj-4::obj-9::obj-195::obj-18": [ "bypass[1]", "bypass", 0 ],
+            "obj-4::obj-9::obj-195::obj-42": [ "frame-rate[4]", "framerate", 0 ],
+            "obj-4::obj-9::obj-195::obj-82": [ "cut-frequency[1]", "fcut", 0 ],
+            "obj-4::obj-9::obj-195::obj-86": [ "gain[3]", "gain", 0 ],
+            "obj-4::obj-9::obj-34": [ "live.toggle[6]", "bypass", 0 ],
+            "obj-4::obj-9::obj-37": [ "live.text[30]", "live.text", 0 ],
+            "obj-5::obj-14::obj-195::obj-125": [ "compexp[2]", "compexp", 0 ],
+            "obj-5::obj-14::obj-195::obj-13": [ "minMonitor[13]", "minMonitor", 0 ],
+            "obj-5::obj-14::obj-195::obj-136": [ "live.menu[4]", "live.menu", 0 ],
+            "obj-5::obj-14::obj-195::obj-139": [ "live.menu[5]", "live.menu", 0 ],
+            "obj-5::obj-14::obj-195::obj-14": [ "maxMonitor[13]", "maxMonitor", 0 ],
+            "obj-5::obj-14::obj-195::obj-142": [ "derivativewindow[2]", "maveragewindow", 0 ],
+            "obj-5::obj-14::obj-195::obj-146": [ "maveragewindow[2]", "maveragewindow", 0 ],
+            "obj-5::obj-14::obj-195::obj-150": [ "gateonoff[2]", "gateonoff", 0 ],
+            "obj-5::obj-14::obj-195::obj-151": [ "cliponoff[2]", "cliponoff", 0 ],
+            "obj-5::obj-14::obj-195::obj-154": [ "clipmax[2]", "gain", 0 ],
+            "obj-5::obj-14::obj-195::obj-31": [ "gatethresh[2]", "gatethresh", 0 ],
+            "obj-5::obj-14::obj-195::obj-42": [ "framerate[2]", "framerate", 0 ],
+            "obj-5::obj-14::obj-195::obj-82": [ "fcut[2]", "fcut", 0 ],
+            "obj-5::obj-14::obj-195::obj-86": [ "gain[5]", "gain", 0 ],
+            "obj-5::obj-14::obj-37": [ "live.text[26]", "live.text", 0 ],
+            "obj-5::obj-21::obj-16": [ "sample-period[1]", "sample-period", 0 ],
+            "obj-5::obj-21::obj-18": [ "zoom[1]", "zoom", 0 ],
+            "obj-5::obj-23::obj-166": [ "speed[1]", "speed", 0 ],
+            "obj-5::obj-23::obj-22": [ "ogain[4]", "ogain", 0 ],
+            "obj-5::obj-23::obj-88": [ "start[1]", "start", 0 ],
+            "obj-5::obj-23::obj-92": [ "loop[2]", "loop", 0 ],
+            "obj-5::obj-25::obj-27": [ "conti", "conti", 0 ],
+            "obj-5::obj-25::obj-34": [ "live.toggle[9]", "bypass", 0 ],
+            "obj-5::obj-25::obj-6": [ "live.text[39]", "live.text", 0 ],
+            "obj-5::obj-25::obj-8::obj-14": [ "threshold[2]", "threshold", 0 ],
+            "obj-5::obj-25::obj-8::obj-16": [ "bypass[3]", "bypass", 0 ],
+            "obj-5::obj-25::obj-8::obj-27": [ "continuous", "continuous", 0 ],
+            "obj-5::obj-25::obj-8::obj-34": [ "maxMonitor[12]", "maxMonitor", 0 ],
+            "obj-5::obj-25::obj-8::obj-37": [ "minMonitor[12]", "minMonitor", 0 ],
+            "obj-5::obj-31::obj-2": [ "ogain[5]", "ogain", 0 ],
+            "obj-5::obj-33::obj-2": [ "ogain[6]", "ogain", 0 ],
+            "obj-5::obj-33::obj-20": [ "harmonicity[1]", "harmonicity", 0 ],
+            "obj-5::obj-33::obj-21": [ "carrier[1]", "carrier", 0 ],
+            "obj-5::obj-33::obj-24": [ "duration[1]", "duration", 1 ],
+            "obj-5::obj-33::obj-32": [ "index[1]", "index", 0 ],
+            "obj-5::obj-33::obj-33": [ "env[1]", "env", 0 ],
+            "obj-5::obj-33::obj-42": [ "live.button[7]", "live.button", 0 ],
+            "obj-5::obj-33::obj-88": [ "ConstAmp[1]", "ConstAmp", 0 ],
+            "obj-5::obj-34::obj-2": [ "ogain[7]", "ogain", 0 ],
+            "obj-5::obj-34::obj-20": [ "harmonicity[2]", "harmonicity", 0 ],
+            "obj-5::obj-34::obj-21": [ "carrier[2]", "carrier", 0 ],
+            "obj-5::obj-34::obj-24": [ "duration[2]", "duration", 1 ],
+            "obj-5::obj-34::obj-32": [ "index[2]", "index", 0 ],
+            "obj-5::obj-34::obj-33": [ "env[2]", "env", 0 ],
+            "obj-5::obj-34::obj-42": [ "live.button[8]", "live.button", 0 ],
+            "obj-5::obj-34::obj-88": [ "ConstAmp[2]", "ConstAmp", 0 ],
+            "obj-5::obj-3::obj-17": [ "live.text[38]", "live.text", 0 ],
+            "obj-5::obj-3::obj-4": [ "live.button[5]", "live.button[1]", 0 ],
+            "obj-5::obj-3::obj-8::obj-14": [ "threshold[1]", "threshold", 0 ],
+            "obj-5::obj-3::obj-8::obj-17": [ "minDuration[1]", "minDuration", 0 ],
+            "obj-5::obj-3::obj-8::obj-27": [ "medianSize[1]", "medianSize", 0 ],
+            "obj-5::obj-3::obj-8::obj-34": [ "maxMonitor[11]", "maxMonitor", 0 ],
+            "obj-5::obj-3::obj-8::obj-37": [ "minMonitor[11]", "minMonitor", 0 ],
+            "obj-5::obj-6::obj-195::obj-13": [ "minMonitor[14]", "minMonitor", 0 ],
+            "obj-5::obj-6::obj-195::obj-14": [ "maxMonitor[14]", "maxMonitor", 0 ],
+            "obj-5::obj-6::obj-195::obj-42": [ "frame-rate[6]", "framerate", 0 ],
+            "obj-5::obj-6::obj-195::obj-82": [ "scalingFactor[1]", "framerate", 0 ],
+            "obj-5::obj-6::obj-195::obj-86": [ "deltaSize[1]", "maveragewindow", 0 ],
+            "obj-5::obj-6::obj-5": [ "live.text[40]", "live.text", 0 ],
+            "obj-5::obj-7::obj-195::obj-13": [ "minMonitor[15]", "minMonitor", 0 ],
+            "obj-5::obj-7::obj-195::obj-14": [ "maxMonitor[15]", "maxMonitor", 0 ],
+            "obj-5::obj-7::obj-37": [ "live.text[41]", "live.text", 0 ],
+            "obj-5::obj-9::obj-108": [ "clock-type[1]", "clock type", 0 ],
+            "obj-5::obj-9::obj-16": [ "osc-port[1]", "port", 0 ],
+            "obj-5::obj-9::obj-179": [ "sens-type[1]", "sensor type", 0 ],
+            "obj-5::obj-9::obj-18::obj-105": [ "live.text[42]", "live.text", 0 ],
+            "obj-5::obj-9::obj-18::obj-110": [ "live.text[43]", "live.text", 0 ],
+            "obj-5::obj-9::obj-18::obj-121": [ "live.numbox[13]", "Amount", 0 ],
+            "obj-5::obj-9::obj-18::obj-20": [ "3608-port[1]", "port", 0 ],
+            "obj-5::obj-9::obj-18::obj-223": [ "live.numbox[14]", "live.numbox", 0 ],
+            "obj-5::obj-9::obj-18::obj-59": [ "live.numbox[16]", "live.numbox", 0 ],
+            "obj-5::obj-9::obj-18::obj-7": [ "live.numbox[12]", "live.numbox", 0 ],
+            "obj-5::obj-9::obj-18::obj-75": [ "live.numbox[15]", "live.numbox", 0 ],
+            "obj-5::obj-9::obj-18::obj-83": [ "live.toggle[10]", "live.toggle", 0 ],
+            "obj-5::obj-9::obj-25": [ "live.text[47]", "live.text", 0 ],
+            "obj-5::obj-9::obj-31": [ "live.button[6]", "live.button", 0 ],
+            "obj-5::obj-9::obj-47": [ "enable[2]", "enable", 1 ],
+            "obj-5::obj-9::obj-50": [ "frameperiod[1]", "frame period", 0 ],
+            "obj-5::obj-9::obj-56": [ "live.text[45]", "live.text", 0 ],
+            "obj-5::obj-9::obj-58": [ "live.text[46]", "live.text[3]", 0 ],
+            "obj-5::obj-9::obj-59": [ "osc-id[1]", "id", 0 ],
+            "obj-5::obj-9::obj-60": [ "live.text[44]", "live.text[3]", 0 ],
+            "obj-6::obj-10::obj-108": [ "clock-type[2]", "clock type", 0 ],
+            "obj-6::obj-10::obj-16": [ "osc-port[2]", "port", 0 ],
+            "obj-6::obj-10::obj-179": [ "sens-type[2]", "sensor type", 0 ],
+            "obj-6::obj-10::obj-18::obj-105": [ "live.text[53]", "live.text", 0 ],
+            "obj-6::obj-10::obj-18::obj-110": [ "live.text[54]", "live.text", 0 ],
+            "obj-6::obj-10::obj-18::obj-121": [ "live.numbox[19]", "Amount", 0 ],
+            "obj-6::obj-10::obj-18::obj-20": [ "3779-port[1]", "port", 0 ],
+            "obj-6::obj-10::obj-18::obj-223": [ "live.numbox[20]", "live.numbox", 0 ],
+            "obj-6::obj-10::obj-18::obj-59": [ "live.numbox[17]", "live.numbox", 0 ],
+            "obj-6::obj-10::obj-18::obj-7": [ "live.numbox[18]", "live.numbox", 0 ],
+            "obj-6::obj-10::obj-18::obj-75": [ "live.numbox[21]", "live.numbox", 0 ],
+            "obj-6::obj-10::obj-18::obj-83": [ "live.toggle[12]", "live.toggle", 0 ],
+            "obj-6::obj-10::obj-25": [ "live.text[58]", "live.text", 0 ],
+            "obj-6::obj-10::obj-31": [ "live.button[9]", "live.button", 0 ],
+            "obj-6::obj-10::obj-47": [ "enable[4]", "enable", 1 ],
+            "obj-6::obj-10::obj-50": [ "frameperiod[2]", "frame period", 0 ],
+            "obj-6::obj-10::obj-56": [ "live.text[57]", "live.text", 0 ],
+            "obj-6::obj-10::obj-58": [ "live.text[56]", "live.text[3]", 0 ],
+            "obj-6::obj-10::obj-59": [ "osc-id[2]", "id", 0 ],
+            "obj-6::obj-10::obj-60": [ "live.text[55]", "live.text[3]", 0 ],
+            "obj-6::obj-14::obj-11": [ "total[1]", "total", 0 ],
+            "obj-6::obj-14::obj-59": [ "live.text[50]", "live.text", 0 ],
+            "obj-6::obj-14::obj-63": [ "enable[3]", "enable", 0 ],
+            "obj-6::obj-14::obj-64": [ "live.text[48]", "live.text", 0 ],
+            "obj-6::obj-14::obj-66": [ "live.text[49]", "live.text", 0 ],
+            "obj-6::obj-14::obj-69": [ "regularization[2]", "regularization", 0 ],
+            "obj-6::obj-14::obj-7": [ "auto+[1]", "auto+", 0 ],
+            "obj-6::obj-14::obj-70": [ "live.text[51]", "live.text", 0 ],
+            "obj-6::obj-14::obj-73": [ "live.toggle[11]", "live.toggle", 0 ],
+            "obj-6::obj-14::obj-74": [ "label[1]", "label", 0 ],
+            "obj-6::obj-17": [ "regularization[1]", "regularization", 0 ],
+            "obj-6::obj-22::obj-166": [ "speed[2]", "speed", 0 ],
+            "obj-6::obj-22::obj-22": [ "ogain[8]", "ogain", 0 ],
+            "obj-6::obj-22::obj-88": [ "start[2]", "start", 0 ],
+            "obj-6::obj-22::obj-92": [ "loop[3]", "loop", 0 ],
+            "obj-6::obj-23::obj-166": [ "speed[3]", "speed", 0 ],
+            "obj-6::obj-23::obj-22": [ "ogain[9]", "ogain", 0 ],
+            "obj-6::obj-23::obj-88": [ "start[3]", "start", 0 ],
+            "obj-6::obj-23::obj-92": [ "loop[4]", "loop", 0 ],
+            "obj-6::obj-25::obj-166": [ "speed[4]", "speed", 0 ],
+            "obj-6::obj-25::obj-22": [ "ogain[10]", "ogain", 0 ],
+            "obj-6::obj-25::obj-88": [ "start[4]", "start", 0 ],
+            "obj-6::obj-25::obj-92": [ "loop[5]", "loop", 0 ],
+            "obj-6::obj-27::obj-166": [ "speed[5]", "speed", 0 ],
+            "obj-6::obj-27::obj-22": [ "ogain[11]", "ogain", 0 ],
+            "obj-6::obj-27::obj-88": [ "start[5]", "start", 0 ],
+            "obj-6::obj-27::obj-92": [ "loop[6]", "loop", 0 ],
+            "obj-6::obj-31::obj-11": [ "live.text[52]", "live.text", 0 ],
+            "obj-6::obj-31::obj-5::obj-17": [ "out-sens-type[1]", "out-sens-type", 0 ],
+            "obj-6::obj-31::obj-5::obj-179": [ "in-sens-type[1]", "in-sens-type", 0 ],
+            "obj-6::obj-31::obj-5::obj-34": [ "maxMonitor[16]", "maxMonitor", 0 ],
+            "obj-6::obj-31::obj-5::obj-37": [ "minMonitor[16]", "minMonitor", 0 ],
+            "obj-6::obj-31::obj-5::obj-42": [ "frame-rate[7]", "framerate", 0 ],
+            "obj-6::obj-31::obj-5::obj-48": [ "gyroweight[2]", "maveragewindow", 0 ],
+            "obj-8::obj-10::obj-108": [ "clock-type[3]", "clock type", 0 ],
+            "obj-8::obj-10::obj-16": [ "osc-port[3]", "port", 0 ],
+            "obj-8::obj-10::obj-179": [ "sens-type[3]", "sensor type", 0 ],
+            "obj-8::obj-10::obj-18::obj-105": [ "live.text[67]", "live.text", 0 ],
+            "obj-8::obj-10::obj-18::obj-110": [ "live.text[68]", "live.text", 0 ],
+            "obj-8::obj-10::obj-18::obj-121": [ "live.numbox[25]", "Amount", 0 ],
+            "obj-8::obj-10::obj-18::obj-20": [ "3900-port[1]", "port", 0 ],
+            "obj-8::obj-10::obj-18::obj-223": [ "live.numbox[26]", "live.numbox", 0 ],
+            "obj-8::obj-10::obj-18::obj-59": [ "live.numbox[23]", "live.numbox", 0 ],
+            "obj-8::obj-10::obj-18::obj-7": [ "live.numbox[24]", "live.numbox", 0 ],
+            "obj-8::obj-10::obj-18::obj-75": [ "live.numbox[22]", "live.numbox", 0 ],
+            "obj-8::obj-10::obj-18::obj-83": [ "live.toggle[15]", "live.toggle", 0 ],
+            "obj-8::obj-10::obj-25": [ "live.text[70]", "live.text", 0 ],
+            "obj-8::obj-10::obj-31": [ "live.button[10]", "live.button", 0 ],
+            "obj-8::obj-10::obj-47": [ "enable[6]", "enable", 1 ],
+            "obj-8::obj-10::obj-50": [ "frameperiod[3]", "frame period", 0 ],
+            "obj-8::obj-10::obj-56": [ "live.text[69]", "live.text", 0 ],
+            "obj-8::obj-10::obj-58": [ "live.text[72]", "live.text[3]", 0 ],
+            "obj-8::obj-10::obj-59": [ "osc-id[3]", "id", 0 ],
+            "obj-8::obj-10::obj-60": [ "live.text[71]", "live.text[3]", 0 ],
+            "obj-8::obj-1::obj-16": [ "sample-period[2]", "sample-period", 0 ],
+            "obj-8::obj-1::obj-18": [ "zoom[2]", "zoom", 0 ],
+            "obj-8::obj-25": [ "regularization[3]", "regularization", 0 ],
+            "obj-8::obj-2::obj-11": [ "total[2]", "total", 0 ],
+            "obj-8::obj-2::obj-29": [ "regularization[4]", "regularization", 0 ],
+            "obj-8::obj-2::obj-39": [ "label[2]", "label", 0 ],
+            "obj-8::obj-2::obj-59": [ "live.text[60]", "live.text", 0 ],
+            "obj-8::obj-2::obj-64": [ "live.text[63]", "live.text", 0 ],
+            "obj-8::obj-2::obj-66": [ "live.text[62]", "live.text", 0 ],
+            "obj-8::obj-2::obj-7": [ "auto+[2]", "auto+", 0 ],
+            "obj-8::obj-2::obj-70": [ "live.text[61]", "live.text", 0 ],
+            "obj-8::obj-2::obj-73": [ "live.toggle[13]", "live.toggle", 0 ],
+            "obj-8::obj-2::obj-90": [ "enable[5]", "enable", 0 ],
+            "obj-8::obj-31::obj-11": [ "live.text[59]", "live.text", 0 ],
+            "obj-8::obj-31::obj-5::obj-17": [ "out-sens-type[2]", "out-sens-type", 0 ],
+            "obj-8::obj-31::obj-5::obj-179": [ "in-sens-type[2]", "in-sens-type", 0 ],
+            "obj-8::obj-31::obj-5::obj-34": [ "maxMonitor[17]", "maxMonitor", 0 ],
+            "obj-8::obj-31::obj-5::obj-37": [ "minMonitor[17]", "minMonitor", 0 ],
+            "obj-8::obj-31::obj-5::obj-42": [ "frame-rate[8]", "framerate", 0 ],
+            "obj-8::obj-31::obj-5::obj-48": [ "gyroweight[3]", "maveragewindow", 0 ],
+            "obj-8::obj-32::obj-166": [ "speed[6]", "speed", 0 ],
+            "obj-8::obj-32::obj-22": [ "ogain[12]", "ogain", 0 ],
+            "obj-8::obj-32::obj-88": [ "start[6]", "start", 0 ],
+            "obj-8::obj-32::obj-92": [ "loop[7]", "loop", 0 ],
+            "obj-8::obj-33::obj-2": [ "ogain[13]", "ogain", 0 ],
+            "obj-8::obj-5::obj-195::obj-125": [ "Q[1]", "Q", 0 ],
+            "obj-8::obj-5::obj-195::obj-13": [ "minMonitor[20]", "minMonitor", 0 ],
+            "obj-8::obj-5::obj-195::obj-14": [ "maxMonitor[20]", "maxMonitor", 0 ],
+            "obj-8::obj-5::obj-195::obj-17": [ "bypass[4]", "bypass", 0 ],
+            "obj-8::obj-5::obj-195::obj-42": [ "frame-rate[10]", "framerate", 0 ],
+            "obj-8::obj-5::obj-195::obj-82": [ "cut-frequency[3]", "fcut", 0 ],
+            "obj-8::obj-5::obj-195::obj-86": [ "gain[7]", "gain", 0 ],
+            "obj-8::obj-5::obj-34": [ "live.toggle[14]", "bypass", 0 ],
+            "obj-8::obj-5::obj-37": [ "live.text[66]", "live.text", 0 ],
+            "obj-8::obj-6::obj-195::obj-13": [ "minMonitor[19]", "minMonitor", 0 ],
+            "obj-8::obj-6::obj-195::obj-14": [ "maxMonitor[19]", "maxMonitor", 0 ],
+            "obj-8::obj-6::obj-195::obj-42": [ "frame-rate[9]", "framerate", 0 ],
+            "obj-8::obj-6::obj-195::obj-82": [ "scalingFactor[2]", "framerate", 0 ],
+            "obj-8::obj-6::obj-195::obj-86": [ "deltaSize[2]", "maveragewindow", 0 ],
+            "obj-8::obj-6::obj-5": [ "live.text[65]", "live.text", 0 ],
+            "obj-8::obj-7::obj-195::obj-125": [ "compexp[3]", "compexp", 0 ],
+            "obj-8::obj-7::obj-195::obj-13": [ "minMonitor[18]", "minMonitor", 0 ],
+            "obj-8::obj-7::obj-195::obj-136": [ "live.menu[6]", "live.menu", 0 ],
+            "obj-8::obj-7::obj-195::obj-139": [ "live.menu[7]", "live.menu", 0 ],
+            "obj-8::obj-7::obj-195::obj-14": [ "maxMonitor[18]", "maxMonitor", 0 ],
+            "obj-8::obj-7::obj-195::obj-142": [ "derivativewindow[3]", "maveragewindow", 0 ],
+            "obj-8::obj-7::obj-195::obj-146": [ "maveragewindow[3]", "maveragewindow", 0 ],
+            "obj-8::obj-7::obj-195::obj-150": [ "gateonoff[3]", "gateonoff", 0 ],
+            "obj-8::obj-7::obj-195::obj-151": [ "cliponoff[3]", "cliponoff", 0 ],
+            "obj-8::obj-7::obj-195::obj-154": [ "clipmax[3]", "gain", 0 ],
+            "obj-8::obj-7::obj-195::obj-31": [ "gatethresh[3]", "gatethresh", 0 ],
+            "obj-8::obj-7::obj-195::obj-42": [ "framerate[3]", "framerate", 0 ],
+            "obj-8::obj-7::obj-195::obj-82": [ "fcut[3]", "fcut", 0 ],
+            "obj-8::obj-7::obj-195::obj-86": [ "gain[6]", "gain", 0 ],
+            "obj-8::obj-7::obj-37": [ "live.text[64]", "live.text", 0 ],
+            "obj-9::obj-19": [ "regularization[5]", "regularization", 0 ],
+            "obj-9::obj-2::obj-108": [ "clock-type[4]", "clock type", 0 ],
+            "obj-9::obj-2::obj-16": [ "osc-port[4]", "port", 0 ],
+            "obj-9::obj-2::obj-179": [ "sens-type[4]", "sensor type", 0 ],
+            "obj-9::obj-2::obj-18::obj-105": [ "live.text[78]", "live.text", 0 ],
+            "obj-9::obj-2::obj-18::obj-110": [ "live.text[79]", "live.text", 0 ],
+            "obj-9::obj-2::obj-18::obj-121": [ "live.numbox[31]", "Amount", 0 ],
+            "obj-9::obj-2::obj-18::obj-20": [ "4077-port[1]", "port", 0 ],
+            "obj-9::obj-2::obj-18::obj-223": [ "live.numbox[30]", "live.numbox", 0 ],
+            "obj-9::obj-2::obj-18::obj-59": [ "live.numbox[28]", "live.numbox", 0 ],
+            "obj-9::obj-2::obj-18::obj-7": [ "live.numbox[27]", "live.numbox", 0 ],
+            "obj-9::obj-2::obj-18::obj-75": [ "live.numbox[29]", "live.numbox", 0 ],
+            "obj-9::obj-2::obj-18::obj-83": [ "live.toggle[17]", "live.toggle", 0 ],
+            "obj-9::obj-2::obj-25": [ "live.text[81]", "live.text", 0 ],
+            "obj-9::obj-2::obj-31": [ "live.button[11]", "live.button", 0 ],
+            "obj-9::obj-2::obj-47": [ "enable[7]", "enable", 1 ],
+            "obj-9::obj-2::obj-50": [ "frameperiod[4]", "frame period", 0 ],
+            "obj-9::obj-2::obj-56": [ "live.text[80]", "live.text", 0 ],
+            "obj-9::obj-2::obj-58": [ "live.text[83]", "live.text[3]", 0 ],
+            "obj-9::obj-2::obj-59": [ "osc-id[4]", "id", 0 ],
+            "obj-9::obj-2::obj-60": [ "live.text[82]", "live.text[3]", 0 ],
+            "obj-9::obj-31::obj-2": [ "ogain[14]", "ogain", 0 ],
+            "obj-9::obj-35::obj-2": [ "ogain[15]", "ogain", 0 ],
+            "obj-9::obj-35::obj-20": [ "harmonicity[3]", "harmonicity", 0 ],
+            "obj-9::obj-35::obj-21": [ "carrier[3]", "carrier", 0 ],
+            "obj-9::obj-35::obj-24": [ "duration[3]", "duration", 1 ],
+            "obj-9::obj-35::obj-32": [ "index[3]", "index", 0 ],
+            "obj-9::obj-35::obj-33": [ "env[3]", "env", 0 ],
+            "obj-9::obj-35::obj-42": [ "live.button[12]", "live.button", 0 ],
+            "obj-9::obj-35::obj-88": [ "ConstAmp[3]", "ConstAmp", 0 ],
+            "obj-9::obj-6::obj-11": [ "live.text[77]", "live.text", 0 ],
+            "obj-9::obj-6::obj-5::obj-17": [ "out-sens-type[3]", "out-sens-type", 0 ],
+            "obj-9::obj-6::obj-5::obj-179": [ "in-sens-type[3]", "in-sens-type", 0 ],
+            "obj-9::obj-6::obj-5::obj-34": [ "maxMonitor[21]", "maxMonitor", 0 ],
+            "obj-9::obj-6::obj-5::obj-37": [ "minMonitor[21]", "minMonitor", 0 ],
+            "obj-9::obj-6::obj-5::obj-42": [ "frame-rate[11]", "framerate", 0 ],
+            "obj-9::obj-6::obj-5::obj-48": [ "gyroweight[4]", "maveragewindow", 0 ],
+            "obj-9::obj-8::obj-11": [ "total[3]", "total", 0 ],
+            "obj-9::obj-8::obj-29": [ "regularization[6]", "regularization", 0 ],
+            "obj-9::obj-8::obj-59": [ "live.text[76]", "live.text", 0 ],
+            "obj-9::obj-8::obj-64": [ "live.text[75]", "live.text", 0 ],
+            "obj-9::obj-8::obj-66": [ "live.text[73]", "live.text", 0 ],
+            "obj-9::obj-8::obj-7": [ "auto+[3]", "auto+", 0 ],
+            "obj-9::obj-8::obj-70": [ "live.text[74]", "live.text", 0 ],
+            "obj-9::obj-8::obj-73": [ "live.toggle[16]", "live.toggle", 0 ],
+            "obj-9::obj-8::obj-74": [ "label[3]", "label", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
@@ -4447,6 +7884,957 @@
                 },
                 "obj-3::obj-48::obj-80": {
                     "parameter_longname": "live.text[10]"
+                },
+                "obj-4::obj-11::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[8]"
+                },
+                "obj-4::obj-11::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[8]"
+                },
+                "obj-4::obj-11::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[3]"
+                },
+                "obj-4::obj-11::obj-195::obj-86": {
+                    "parameter_longname": "gain[2]"
+                },
+                "obj-4::obj-11::obj-34": {
+                    "parameter_longname": "live.toggle[5]"
+                },
+                "obj-4::obj-11::obj-37": {
+                    "parameter_longname": "live.text[25]"
+                },
+                "obj-4::obj-12::obj-2": {
+                    "parameter_longname": "ogain[3]"
+                },
+                "obj-4::obj-1::obj-195::obj-125": {
+                    "parameter_longname": "compexp[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[3]"
+                },
+                "obj-4::obj-1::obj-195::obj-136": {
+                    "parameter_longname": "live.menu[3]"
+                },
+                "obj-4::obj-1::obj-195::obj-139": {
+                    "parameter_longname": "live.menu[2]"
+                },
+                "obj-4::obj-1::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[3]"
+                },
+                "obj-4::obj-1::obj-195::obj-142": {
+                    "parameter_longname": "derivativewindow[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-146": {
+                    "parameter_longname": "maveragewindow[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-150": {
+                    "parameter_longname": "gateonoff[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-151": {
+                    "parameter_longname": "cliponoff[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-154": {
+                    "parameter_longname": "clipmax[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-31": {
+                    "parameter_longname": "gatethresh[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-42": {
+                    "parameter_longname": "framerate[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-82": {
+                    "parameter_longname": "fcut[1]"
+                },
+                "obj-4::obj-1::obj-195::obj-86": {
+                    "parameter_longname": "gain[1]"
+                },
+                "obj-4::obj-1::obj-37": {
+                    "parameter_longname": "live.text[23]"
+                },
+                "obj-4::obj-31::obj-11": {
+                    "parameter_longname": "live.text[24]"
+                },
+                "obj-4::obj-31::obj-5::obj-34": {
+                    "parameter_longname": "maxMonitor[5]"
+                },
+                "obj-4::obj-31::obj-5::obj-37": {
+                    "parameter_longname": "minMonitor[5]"
+                },
+                "obj-4::obj-31::obj-5::obj-42": {
+                    "parameter_longname": "frame-rate[2]"
+                },
+                "obj-4::obj-31::obj-5::obj-48": {
+                    "parameter_longname": "gyroweight[1]"
+                },
+                "obj-4::obj-3::obj-2": {
+                    "parameter_longname": "ogain[2]"
+                },
+                "obj-4::obj-4::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[4]"
+                },
+                "obj-4::obj-4::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[4]"
+                },
+                "obj-4::obj-4::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[1]"
+                },
+                "obj-4::obj-63::obj-5::obj-34": {
+                    "parameter_longname": "maxMonitor[6]"
+                },
+                "obj-4::obj-63::obj-5::obj-37": {
+                    "parameter_longname": "minMonitor[6]"
+                },
+                "obj-4::obj-63::obj-7": {
+                    "parameter_longname": "live.text[29]"
+                },
+                "obj-4::obj-6::obj-18::obj-105": {
+                    "parameter_longname": "live.text[32]"
+                },
+                "obj-4::obj-6::obj-18::obj-110": {
+                    "parameter_longname": "live.text[33]"
+                },
+                "obj-4::obj-6::obj-18::obj-121": {
+                    "parameter_longname": "live.numbox[10]"
+                },
+                "obj-4::obj-6::obj-18::obj-20": {
+                    "parameter_longname": "3337-port[1]"
+                },
+                "obj-4::obj-6::obj-18::obj-223": {
+                    "parameter_longname": "live.numbox[11]"
+                },
+                "obj-4::obj-6::obj-18::obj-59": {
+                    "parameter_longname": "live.numbox[8]"
+                },
+                "obj-4::obj-6::obj-18::obj-7": {
+                    "parameter_longname": "live.numbox[9]"
+                },
+                "obj-4::obj-6::obj-18::obj-75": {
+                    "parameter_longname": "live.numbox[7]"
+                },
+                "obj-4::obj-6::obj-18::obj-83": {
+                    "parameter_longname": "live.toggle[8]"
+                },
+                "obj-4::obj-6::obj-25": {
+                    "parameter_longname": "live.text[37]"
+                },
+                "obj-4::obj-6::obj-31": {
+                    "parameter_longname": "live.button[4]"
+                },
+                "obj-4::obj-6::obj-47": {
+                    "parameter_longname": "enable[1]"
+                },
+                "obj-4::obj-6::obj-56": {
+                    "parameter_longname": "live.text[36]"
+                },
+                "obj-4::obj-6::obj-58": {
+                    "parameter_longname": "live.text[35]"
+                },
+                "obj-4::obj-6::obj-60": {
+                    "parameter_longname": "live.text[34]"
+                },
+                "obj-4::obj-7::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[7]"
+                },
+                "obj-4::obj-7::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[7]"
+                },
+                "obj-4::obj-8::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[10]"
+                },
+                "obj-4::obj-8::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[10]"
+                },
+                "obj-4::obj-8::obj-195::obj-17": {
+                    "parameter_longname": "bypass[2]"
+                },
+                "obj-4::obj-8::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[5]"
+                },
+                "obj-4::obj-8::obj-195::obj-82": {
+                    "parameter_longname": "cut-frequency[2]"
+                },
+                "obj-4::obj-8::obj-195::obj-86": {
+                    "parameter_longname": "gain[4]"
+                },
+                "obj-4::obj-8::obj-34": {
+                    "parameter_longname": "live.toggle[7]"
+                },
+                "obj-4::obj-8::obj-37": {
+                    "parameter_longname": "live.text[31]"
+                },
+                "obj-4::obj-9::obj-195::obj-125": {
+                    "parameter_longname": "comp-exp[1]"
+                },
+                "obj-4::obj-9::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[9]"
+                },
+                "obj-4::obj-9::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[9]"
+                },
+                "obj-4::obj-9::obj-195::obj-18": {
+                    "parameter_longname": "bypass[1]"
+                },
+                "obj-4::obj-9::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[4]"
+                },
+                "obj-4::obj-9::obj-195::obj-82": {
+                    "parameter_longname": "cut-frequency[1]"
+                },
+                "obj-4::obj-9::obj-195::obj-86": {
+                    "parameter_longname": "gain[3]"
+                },
+                "obj-4::obj-9::obj-34": {
+                    "parameter_longname": "live.toggle[6]"
+                },
+                "obj-4::obj-9::obj-37": {
+                    "parameter_longname": "live.text[30]"
+                },
+                "obj-5::obj-14::obj-195::obj-125": {
+                    "parameter_longname": "compexp[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[13]"
+                },
+                "obj-5::obj-14::obj-195::obj-136": {
+                    "parameter_longname": "live.menu[4]"
+                },
+                "obj-5::obj-14::obj-195::obj-139": {
+                    "parameter_longname": "live.menu[5]"
+                },
+                "obj-5::obj-14::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[13]"
+                },
+                "obj-5::obj-14::obj-195::obj-142": {
+                    "parameter_longname": "derivativewindow[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-146": {
+                    "parameter_longname": "maveragewindow[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-150": {
+                    "parameter_longname": "gateonoff[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-151": {
+                    "parameter_longname": "cliponoff[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-154": {
+                    "parameter_longname": "clipmax[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-31": {
+                    "parameter_longname": "gatethresh[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-42": {
+                    "parameter_longname": "framerate[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-82": {
+                    "parameter_longname": "fcut[2]"
+                },
+                "obj-5::obj-14::obj-195::obj-86": {
+                    "parameter_longname": "gain[5]"
+                },
+                "obj-5::obj-14::obj-37": {
+                    "parameter_longname": "live.text[26]"
+                },
+                "obj-5::obj-21::obj-16": {
+                    "parameter_longname": "sample-period[1]"
+                },
+                "obj-5::obj-21::obj-18": {
+                    "parameter_longname": "zoom[1]"
+                },
+                "obj-5::obj-23::obj-166": {
+                    "parameter_longname": "speed[1]"
+                },
+                "obj-5::obj-23::obj-22": {
+                    "parameter_longname": "ogain[4]"
+                },
+                "obj-5::obj-23::obj-88": {
+                    "parameter_longname": "start[1]"
+                },
+                "obj-5::obj-23::obj-92": {
+                    "parameter_longname": "loop[2]"
+                },
+                "obj-5::obj-25::obj-34": {
+                    "parameter_longname": "live.toggle[9]"
+                },
+                "obj-5::obj-25::obj-6": {
+                    "parameter_longname": "live.text[39]"
+                },
+                "obj-5::obj-25::obj-8::obj-14": {
+                    "parameter_longname": "threshold[2]"
+                },
+                "obj-5::obj-25::obj-8::obj-16": {
+                    "parameter_longname": "bypass[3]"
+                },
+                "obj-5::obj-25::obj-8::obj-34": {
+                    "parameter_longname": "maxMonitor[12]"
+                },
+                "obj-5::obj-25::obj-8::obj-37": {
+                    "parameter_longname": "minMonitor[12]"
+                },
+                "obj-5::obj-31::obj-2": {
+                    "parameter_longname": "ogain[5]"
+                },
+                "obj-5::obj-33::obj-2": {
+                    "parameter_longname": "ogain[6]"
+                },
+                "obj-5::obj-33::obj-20": {
+                    "parameter_longname": "harmonicity[1]"
+                },
+                "obj-5::obj-33::obj-21": {
+                    "parameter_longname": "carrier[1]"
+                },
+                "obj-5::obj-33::obj-24": {
+                    "parameter_longname": "duration[1]"
+                },
+                "obj-5::obj-33::obj-32": {
+                    "parameter_longname": "index[1]"
+                },
+                "obj-5::obj-33::obj-42": {
+                    "parameter_longname": "live.button[7]"
+                },
+                "obj-5::obj-33::obj-88": {
+                    "parameter_longname": "ConstAmp[1]"
+                },
+                "obj-5::obj-34::obj-2": {
+                    "parameter_longname": "ogain[7]"
+                },
+                "obj-5::obj-34::obj-20": {
+                    "parameter_longname": "harmonicity[2]"
+                },
+                "obj-5::obj-34::obj-21": {
+                    "parameter_longname": "carrier[2]"
+                },
+                "obj-5::obj-34::obj-24": {
+                    "parameter_longname": "duration[2]"
+                },
+                "obj-5::obj-34::obj-32": {
+                    "parameter_longname": "index[2]"
+                },
+                "obj-5::obj-34::obj-42": {
+                    "parameter_longname": "live.button[8]"
+                },
+                "obj-5::obj-34::obj-88": {
+                    "parameter_longname": "ConstAmp[2]"
+                },
+                "obj-5::obj-3::obj-17": {
+                    "parameter_longname": "live.text[38]"
+                },
+                "obj-5::obj-3::obj-4": {
+                    "parameter_longname": "live.button[5]"
+                },
+                "obj-5::obj-3::obj-8::obj-14": {
+                    "parameter_longname": "threshold[1]"
+                },
+                "obj-5::obj-3::obj-8::obj-17": {
+                    "parameter_longname": "minDuration[1]"
+                },
+                "obj-5::obj-3::obj-8::obj-27": {
+                    "parameter_longname": "medianSize[1]"
+                },
+                "obj-5::obj-3::obj-8::obj-34": {
+                    "parameter_longname": "maxMonitor[11]"
+                },
+                "obj-5::obj-3::obj-8::obj-37": {
+                    "parameter_longname": "minMonitor[11]"
+                },
+                "obj-5::obj-6::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[14]"
+                },
+                "obj-5::obj-6::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[14]"
+                },
+                "obj-5::obj-6::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[6]"
+                },
+                "obj-5::obj-6::obj-195::obj-82": {
+                    "parameter_longname": "scalingFactor[1]"
+                },
+                "obj-5::obj-6::obj-195::obj-86": {
+                    "parameter_longname": "deltaSize[1]"
+                },
+                "obj-5::obj-6::obj-5": {
+                    "parameter_longname": "live.text[40]"
+                },
+                "obj-5::obj-7::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[15]"
+                },
+                "obj-5::obj-7::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[15]"
+                },
+                "obj-5::obj-7::obj-37": {
+                    "parameter_longname": "live.text[41]"
+                },
+                "obj-5::obj-9::obj-108": {
+                    "parameter_longname": "clock-type[1]"
+                },
+                "obj-5::obj-9::obj-16": {
+                    "parameter_longname": "osc-port[1]"
+                },
+                "obj-5::obj-9::obj-179": {
+                    "parameter_longname": "sens-type[1]"
+                },
+                "obj-5::obj-9::obj-18::obj-105": {
+                    "parameter_longname": "live.text[42]"
+                },
+                "obj-5::obj-9::obj-18::obj-110": {
+                    "parameter_longname": "live.text[43]"
+                },
+                "obj-5::obj-9::obj-18::obj-121": {
+                    "parameter_longname": "live.numbox[13]"
+                },
+                "obj-5::obj-9::obj-18::obj-20": {
+                    "parameter_longname": "3608-port[1]"
+                },
+                "obj-5::obj-9::obj-18::obj-223": {
+                    "parameter_longname": "live.numbox[14]"
+                },
+                "obj-5::obj-9::obj-18::obj-59": {
+                    "parameter_longname": "live.numbox[16]"
+                },
+                "obj-5::obj-9::obj-18::obj-7": {
+                    "parameter_longname": "live.numbox[12]"
+                },
+                "obj-5::obj-9::obj-18::obj-75": {
+                    "parameter_longname": "live.numbox[15]"
+                },
+                "obj-5::obj-9::obj-18::obj-83": {
+                    "parameter_longname": "live.toggle[10]"
+                },
+                "obj-5::obj-9::obj-25": {
+                    "parameter_longname": "live.text[47]"
+                },
+                "obj-5::obj-9::obj-31": {
+                    "parameter_longname": "live.button[6]"
+                },
+                "obj-5::obj-9::obj-47": {
+                    "parameter_longname": "enable[2]"
+                },
+                "obj-5::obj-9::obj-50": {
+                    "parameter_longname": "frameperiod[1]"
+                },
+                "obj-5::obj-9::obj-56": {
+                    "parameter_longname": "live.text[45]"
+                },
+                "obj-5::obj-9::obj-58": {
+                    "parameter_longname": "live.text[46]"
+                },
+                "obj-5::obj-9::obj-59": {
+                    "parameter_longname": "osc-id[1]"
+                },
+                "obj-5::obj-9::obj-60": {
+                    "parameter_longname": "live.text[44]"
+                },
+                "obj-6::obj-10::obj-108": {
+                    "parameter_longname": "clock-type[2]"
+                },
+                "obj-6::obj-10::obj-16": {
+                    "parameter_longname": "osc-port[2]"
+                },
+                "obj-6::obj-10::obj-179": {
+                    "parameter_longname": "sens-type[2]"
+                },
+                "obj-6::obj-10::obj-18::obj-105": {
+                    "parameter_longname": "live.text[53]"
+                },
+                "obj-6::obj-10::obj-18::obj-110": {
+                    "parameter_longname": "live.text[54]"
+                },
+                "obj-6::obj-10::obj-18::obj-121": {
+                    "parameter_longname": "live.numbox[19]"
+                },
+                "obj-6::obj-10::obj-18::obj-20": {
+                    "parameter_longname": "3779-port[1]"
+                },
+                "obj-6::obj-10::obj-18::obj-223": {
+                    "parameter_longname": "live.numbox[20]"
+                },
+                "obj-6::obj-10::obj-18::obj-59": {
+                    "parameter_longname": "live.numbox[17]"
+                },
+                "obj-6::obj-10::obj-18::obj-7": {
+                    "parameter_longname": "live.numbox[18]"
+                },
+                "obj-6::obj-10::obj-18::obj-75": {
+                    "parameter_longname": "live.numbox[21]"
+                },
+                "obj-6::obj-10::obj-18::obj-83": {
+                    "parameter_longname": "live.toggle[12]"
+                },
+                "obj-6::obj-10::obj-25": {
+                    "parameter_longname": "live.text[58]"
+                },
+                "obj-6::obj-10::obj-31": {
+                    "parameter_longname": "live.button[9]"
+                },
+                "obj-6::obj-10::obj-47": {
+                    "parameter_longname": "enable[4]"
+                },
+                "obj-6::obj-10::obj-50": {
+                    "parameter_longname": "frameperiod[2]"
+                },
+                "obj-6::obj-10::obj-56": {
+                    "parameter_longname": "live.text[57]"
+                },
+                "obj-6::obj-10::obj-58": {
+                    "parameter_longname": "live.text[56]"
+                },
+                "obj-6::obj-10::obj-59": {
+                    "parameter_longname": "osc-id[2]"
+                },
+                "obj-6::obj-10::obj-60": {
+                    "parameter_longname": "live.text[55]"
+                },
+                "obj-6::obj-14::obj-11": {
+                    "parameter_longname": "total[1]"
+                },
+                "obj-6::obj-14::obj-59": {
+                    "parameter_longname": "live.text[50]"
+                },
+                "obj-6::obj-14::obj-63": {
+                    "parameter_longname": "enable[3]"
+                },
+                "obj-6::obj-14::obj-64": {
+                    "parameter_longname": "live.text[48]"
+                },
+                "obj-6::obj-14::obj-66": {
+                    "parameter_longname": "live.text[49]"
+                },
+                "obj-6::obj-14::obj-69": {
+                    "parameter_longname": "regularization[2]"
+                },
+                "obj-6::obj-14::obj-7": {
+                    "parameter_longname": "auto+[1]"
+                },
+                "obj-6::obj-14::obj-70": {
+                    "parameter_longname": "live.text[51]"
+                },
+                "obj-6::obj-14::obj-73": {
+                    "parameter_longname": "live.toggle[11]"
+                },
+                "obj-6::obj-14::obj-74": {
+                    "parameter_longname": "label[1]"
+                },
+                "obj-6::obj-22::obj-166": {
+                    "parameter_longname": "speed[2]"
+                },
+                "obj-6::obj-22::obj-22": {
+                    "parameter_longname": "ogain[8]"
+                },
+                "obj-6::obj-22::obj-88": {
+                    "parameter_longname": "start[2]"
+                },
+                "obj-6::obj-22::obj-92": {
+                    "parameter_longname": "loop[3]"
+                },
+                "obj-6::obj-23::obj-166": {
+                    "parameter_longname": "speed[3]"
+                },
+                "obj-6::obj-23::obj-22": {
+                    "parameter_longname": "ogain[9]"
+                },
+                "obj-6::obj-23::obj-88": {
+                    "parameter_longname": "start[3]"
+                },
+                "obj-6::obj-23::obj-92": {
+                    "parameter_longname": "loop[4]"
+                },
+                "obj-6::obj-25::obj-166": {
+                    "parameter_longname": "speed[4]"
+                },
+                "obj-6::obj-25::obj-22": {
+                    "parameter_longname": "ogain[10]"
+                },
+                "obj-6::obj-25::obj-88": {
+                    "parameter_longname": "start[4]"
+                },
+                "obj-6::obj-25::obj-92": {
+                    "parameter_longname": "loop[5]"
+                },
+                "obj-6::obj-27::obj-166": {
+                    "parameter_longname": "speed[5]"
+                },
+                "obj-6::obj-27::obj-22": {
+                    "parameter_longname": "ogain[11]"
+                },
+                "obj-6::obj-27::obj-88": {
+                    "parameter_longname": "start[5]"
+                },
+                "obj-6::obj-27::obj-92": {
+                    "parameter_longname": "loop[6]"
+                },
+                "obj-6::obj-31::obj-11": {
+                    "parameter_longname": "live.text[52]"
+                },
+                "obj-6::obj-31::obj-5::obj-17": {
+                    "parameter_longname": "out-sens-type[1]"
+                },
+                "obj-6::obj-31::obj-5::obj-179": {
+                    "parameter_longname": "in-sens-type[1]"
+                },
+                "obj-6::obj-31::obj-5::obj-34": {
+                    "parameter_longname": "maxMonitor[16]"
+                },
+                "obj-6::obj-31::obj-5::obj-37": {
+                    "parameter_longname": "minMonitor[16]"
+                },
+                "obj-6::obj-31::obj-5::obj-42": {
+                    "parameter_longname": "frame-rate[7]"
+                },
+                "obj-6::obj-31::obj-5::obj-48": {
+                    "parameter_longname": "gyroweight[2]"
+                },
+                "obj-8::obj-10::obj-108": {
+                    "parameter_longname": "clock-type[3]"
+                },
+                "obj-8::obj-10::obj-16": {
+                    "parameter_longname": "osc-port[3]"
+                },
+                "obj-8::obj-10::obj-179": {
+                    "parameter_longname": "sens-type[3]"
+                },
+                "obj-8::obj-10::obj-18::obj-105": {
+                    "parameter_longname": "live.text[67]"
+                },
+                "obj-8::obj-10::obj-18::obj-110": {
+                    "parameter_longname": "live.text[68]"
+                },
+                "obj-8::obj-10::obj-18::obj-121": {
+                    "parameter_longname": "live.numbox[25]"
+                },
+                "obj-8::obj-10::obj-18::obj-20": {
+                    "parameter_longname": "3900-port[1]"
+                },
+                "obj-8::obj-10::obj-18::obj-223": {
+                    "parameter_longname": "live.numbox[26]"
+                },
+                "obj-8::obj-10::obj-18::obj-59": {
+                    "parameter_longname": "live.numbox[23]"
+                },
+                "obj-8::obj-10::obj-18::obj-7": {
+                    "parameter_longname": "live.numbox[24]"
+                },
+                "obj-8::obj-10::obj-18::obj-75": {
+                    "parameter_longname": "live.numbox[22]"
+                },
+                "obj-8::obj-10::obj-18::obj-83": {
+                    "parameter_longname": "live.toggle[15]"
+                },
+                "obj-8::obj-10::obj-25": {
+                    "parameter_longname": "live.text[70]"
+                },
+                "obj-8::obj-10::obj-31": {
+                    "parameter_longname": "live.button[10]"
+                },
+                "obj-8::obj-10::obj-47": {
+                    "parameter_longname": "enable[6]"
+                },
+                "obj-8::obj-10::obj-50": {
+                    "parameter_longname": "frameperiod[3]"
+                },
+                "obj-8::obj-10::obj-56": {
+                    "parameter_longname": "live.text[69]"
+                },
+                "obj-8::obj-10::obj-58": {
+                    "parameter_longname": "live.text[72]"
+                },
+                "obj-8::obj-10::obj-59": {
+                    "parameter_longname": "osc-id[3]"
+                },
+                "obj-8::obj-10::obj-60": {
+                    "parameter_longname": "live.text[71]"
+                },
+                "obj-8::obj-1::obj-16": {
+                    "parameter_longname": "sample-period[2]"
+                },
+                "obj-8::obj-1::obj-18": {
+                    "parameter_longname": "zoom[2]"
+                },
+                "obj-8::obj-2::obj-11": {
+                    "parameter_longname": "total[2]"
+                },
+                "obj-8::obj-2::obj-29": {
+                    "parameter_longname": "regularization[4]"
+                },
+                "obj-8::obj-2::obj-39": {
+                    "parameter_longname": "label[2]"
+                },
+                "obj-8::obj-2::obj-59": {
+                    "parameter_longname": "live.text[60]"
+                },
+                "obj-8::obj-2::obj-64": {
+                    "parameter_longname": "live.text[63]"
+                },
+                "obj-8::obj-2::obj-66": {
+                    "parameter_longname": "live.text[62]"
+                },
+                "obj-8::obj-2::obj-7": {
+                    "parameter_longname": "auto+[2]"
+                },
+                "obj-8::obj-2::obj-70": {
+                    "parameter_longname": "live.text[61]"
+                },
+                "obj-8::obj-2::obj-73": {
+                    "parameter_longname": "live.toggle[13]"
+                },
+                "obj-8::obj-2::obj-90": {
+                    "parameter_longname": "enable[5]"
+                },
+                "obj-8::obj-31::obj-11": {
+                    "parameter_longname": "live.text[59]"
+                },
+                "obj-8::obj-31::obj-5::obj-17": {
+                    "parameter_longname": "out-sens-type[2]"
+                },
+                "obj-8::obj-31::obj-5::obj-179": {
+                    "parameter_longname": "in-sens-type[2]"
+                },
+                "obj-8::obj-31::obj-5::obj-34": {
+                    "parameter_longname": "maxMonitor[17]"
+                },
+                "obj-8::obj-31::obj-5::obj-37": {
+                    "parameter_longname": "minMonitor[17]"
+                },
+                "obj-8::obj-31::obj-5::obj-42": {
+                    "parameter_longname": "frame-rate[8]"
+                },
+                "obj-8::obj-31::obj-5::obj-48": {
+                    "parameter_longname": "gyroweight[3]"
+                },
+                "obj-8::obj-32::obj-166": {
+                    "parameter_longname": "speed[6]"
+                },
+                "obj-8::obj-32::obj-22": {
+                    "parameter_longname": "ogain[12]"
+                },
+                "obj-8::obj-32::obj-88": {
+                    "parameter_longname": "start[6]"
+                },
+                "obj-8::obj-32::obj-92": {
+                    "parameter_longname": "loop[7]"
+                },
+                "obj-8::obj-33::obj-2": {
+                    "parameter_longname": "ogain[13]"
+                },
+                "obj-8::obj-5::obj-195::obj-125": {
+                    "parameter_longname": "Q[1]"
+                },
+                "obj-8::obj-5::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[20]"
+                },
+                "obj-8::obj-5::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[20]"
+                },
+                "obj-8::obj-5::obj-195::obj-17": {
+                    "parameter_longname": "bypass[4]"
+                },
+                "obj-8::obj-5::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[10]"
+                },
+                "obj-8::obj-5::obj-195::obj-82": {
+                    "parameter_longname": "cut-frequency[3]"
+                },
+                "obj-8::obj-5::obj-195::obj-86": {
+                    "parameter_longname": "gain[7]"
+                },
+                "obj-8::obj-5::obj-34": {
+                    "parameter_longname": "live.toggle[14]"
+                },
+                "obj-8::obj-5::obj-37": {
+                    "parameter_longname": "live.text[66]"
+                },
+                "obj-8::obj-6::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[19]"
+                },
+                "obj-8::obj-6::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[19]"
+                },
+                "obj-8::obj-6::obj-195::obj-42": {
+                    "parameter_longname": "frame-rate[9]"
+                },
+                "obj-8::obj-6::obj-195::obj-82": {
+                    "parameter_longname": "scalingFactor[2]"
+                },
+                "obj-8::obj-6::obj-195::obj-86": {
+                    "parameter_longname": "deltaSize[2]"
+                },
+                "obj-8::obj-6::obj-5": {
+                    "parameter_longname": "live.text[65]"
+                },
+                "obj-8::obj-7::obj-195::obj-125": {
+                    "parameter_longname": "compexp[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-13": {
+                    "parameter_longname": "minMonitor[18]"
+                },
+                "obj-8::obj-7::obj-195::obj-136": {
+                    "parameter_longname": "live.menu[6]"
+                },
+                "obj-8::obj-7::obj-195::obj-139": {
+                    "parameter_longname": "live.menu[7]"
+                },
+                "obj-8::obj-7::obj-195::obj-14": {
+                    "parameter_longname": "maxMonitor[18]"
+                },
+                "obj-8::obj-7::obj-195::obj-142": {
+                    "parameter_longname": "derivativewindow[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-146": {
+                    "parameter_longname": "maveragewindow[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-150": {
+                    "parameter_longname": "gateonoff[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-151": {
+                    "parameter_longname": "cliponoff[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-154": {
+                    "parameter_longname": "clipmax[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-31": {
+                    "parameter_longname": "gatethresh[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-42": {
+                    "parameter_longname": "framerate[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-82": {
+                    "parameter_longname": "fcut[3]"
+                },
+                "obj-8::obj-7::obj-195::obj-86": {
+                    "parameter_longname": "gain[6]"
+                },
+                "obj-8::obj-7::obj-37": {
+                    "parameter_longname": "live.text[64]"
+                },
+                "obj-9::obj-2::obj-108": {
+                    "parameter_longname": "clock-type[4]"
+                },
+                "obj-9::obj-2::obj-16": {
+                    "parameter_longname": "osc-port[4]"
+                },
+                "obj-9::obj-2::obj-179": {
+                    "parameter_longname": "sens-type[4]"
+                },
+                "obj-9::obj-2::obj-18::obj-105": {
+                    "parameter_longname": "live.text[78]"
+                },
+                "obj-9::obj-2::obj-18::obj-110": {
+                    "parameter_longname": "live.text[79]"
+                },
+                "obj-9::obj-2::obj-18::obj-121": {
+                    "parameter_longname": "live.numbox[31]"
+                },
+                "obj-9::obj-2::obj-18::obj-20": {
+                    "parameter_longname": "4077-port[1]"
+                },
+                "obj-9::obj-2::obj-18::obj-223": {
+                    "parameter_longname": "live.numbox[30]"
+                },
+                "obj-9::obj-2::obj-18::obj-59": {
+                    "parameter_longname": "live.numbox[28]"
+                },
+                "obj-9::obj-2::obj-18::obj-7": {
+                    "parameter_longname": "live.numbox[27]"
+                },
+                "obj-9::obj-2::obj-18::obj-75": {
+                    "parameter_longname": "live.numbox[29]"
+                },
+                "obj-9::obj-2::obj-18::obj-83": {
+                    "parameter_longname": "live.toggle[17]"
+                },
+                "obj-9::obj-2::obj-25": {
+                    "parameter_longname": "live.text[81]"
+                },
+                "obj-9::obj-2::obj-31": {
+                    "parameter_longname": "live.button[11]"
+                },
+                "obj-9::obj-2::obj-47": {
+                    "parameter_longname": "enable[7]"
+                },
+                "obj-9::obj-2::obj-50": {
+                    "parameter_longname": "frameperiod[4]"
+                },
+                "obj-9::obj-2::obj-56": {
+                    "parameter_longname": "live.text[80]"
+                },
+                "obj-9::obj-2::obj-58": {
+                    "parameter_longname": "live.text[83]"
+                },
+                "obj-9::obj-2::obj-59": {
+                    "parameter_longname": "osc-id[4]"
+                },
+                "obj-9::obj-2::obj-60": {
+                    "parameter_longname": "live.text[82]"
+                },
+                "obj-9::obj-31::obj-2": {
+                    "parameter_longname": "ogain[14]"
+                },
+                "obj-9::obj-35::obj-2": {
+                    "parameter_longname": "ogain[15]"
+                },
+                "obj-9::obj-35::obj-20": {
+                    "parameter_longname": "harmonicity[3]"
+                },
+                "obj-9::obj-35::obj-21": {
+                    "parameter_longname": "carrier[3]"
+                },
+                "obj-9::obj-35::obj-24": {
+                    "parameter_longname": "duration[3]"
+                },
+                "obj-9::obj-35::obj-32": {
+                    "parameter_longname": "index[3]"
+                },
+                "obj-9::obj-35::obj-42": {
+                    "parameter_longname": "live.button[12]"
+                },
+                "obj-9::obj-35::obj-88": {
+                    "parameter_longname": "ConstAmp[3]"
+                },
+                "obj-9::obj-6::obj-11": {
+                    "parameter_longname": "live.text[77]"
+                },
+                "obj-9::obj-6::obj-5::obj-17": {
+                    "parameter_longname": "out-sens-type[3]"
+                },
+                "obj-9::obj-6::obj-5::obj-179": {
+                    "parameter_longname": "in-sens-type[3]"
+                },
+                "obj-9::obj-6::obj-5::obj-34": {
+                    "parameter_longname": "maxMonitor[21]"
+                },
+                "obj-9::obj-6::obj-5::obj-37": {
+                    "parameter_longname": "minMonitor[21]"
+                },
+                "obj-9::obj-6::obj-5::obj-42": {
+                    "parameter_longname": "frame-rate[11]"
+                },
+                "obj-9::obj-6::obj-5::obj-48": {
+                    "parameter_longname": "gyroweight[4]"
+                },
+                "obj-9::obj-8::obj-11": {
+                    "parameter_longname": "total[3]"
+                },
+                "obj-9::obj-8::obj-29": {
+                    "parameter_longname": "regularization[6]"
+                },
+                "obj-9::obj-8::obj-59": {
+                    "parameter_longname": "live.text[76]"
+                },
+                "obj-9::obj-8::obj-64": {
+                    "parameter_longname": "live.text[75]"
+                },
+                "obj-9::obj-8::obj-66": {
+                    "parameter_longname": "live.text[73]"
+                },
+                "obj-9::obj-8::obj-7": {
+                    "parameter_longname": "auto+[3]"
+                },
+                "obj-9::obj-8::obj-70": {
+                    "parameter_longname": "live.text[74]"
+                },
+                "obj-9::obj-8::obj-73": {
+                    "parameter_longname": "live.toggle[16]"
+                },
+                "obj-9::obj-8::obj-74": {
+                    "parameter_longname": "label[3]"
                 }
             },
             "inherited_shortname": 1
