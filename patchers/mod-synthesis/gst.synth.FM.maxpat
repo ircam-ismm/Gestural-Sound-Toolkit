@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -14,6 +14,32 @@
         "gridsize": [ 2.0, 2.0 ],
         "style": "gst.title",
         "boxes": [
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 13.0,
+                    "id": "obj-53",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 358.47781399999997, 341.5, 70.0, 23.0 ],
+                    "text": "prepend id"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 13.0,
+                    "id": "obj-48",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 255.0, 304.0, 71.0, 23.0 ],
+                    "text": "prepend hr"
+                }
+            },
             {
                 "box": {
                     "id": "obj-40",
@@ -144,6 +170,29 @@
                         "index": [ 2.002002002002002 ],
                         "ogain": [ 0.0 ]
                     },
+                    "restore_extra": {
+                        "ConstAmp": {
+                            "id": "obj-88"
+                        },
+                        "carrier": {
+                            "id": "obj-21"
+                        },
+                        "duration": {
+                            "id": "obj-24"
+                        },
+                        "env": {
+                            "id": "obj-33"
+                        },
+                        "harmonicity": {
+                            "id": "obj-20"
+                        },
+                        "index": {
+                            "id": "obj-32"
+                        },
+                        "ogain": {
+                            "id": "obj-2"
+                        }
+                    },
                     "text": "autopattr",
                     "varname": "u292006780"
                 }
@@ -190,11 +239,11 @@
                 "box": {
                     "id": "obj-4",
                     "maxclass": "newobj",
-                    "numinlets": 4,
+                    "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 31.0, 316.0, 107.0, 22.0 ],
-                    "text": "pack note 40. 2. 2."
+                    "patching_rect": [ 31.0, 316.0, 81.0, 22.0 ],
+                    "text": "pack note 40."
                 }
             },
             {
@@ -972,7 +1021,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-16", 0 ],
-                    "order": 1,
+                    "order": 2,
                     "source": [ "obj-20", 0 ]
                 }
             },
@@ -985,8 +1034,8 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-4", 2 ],
-                    "order": 2,
+                    "destination": [ "obj-48", 0 ],
+                    "order": 1,
                     "source": [ "obj-20", 0 ]
                 }
             },
@@ -1082,7 +1131,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-17", 0 ],
-                    "order": 1,
+                    "order": 2,
                     "source": [ "obj-32", 0 ]
                 }
             },
@@ -1095,8 +1144,8 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-4", 3 ],
-                    "order": 2,
+                    "destination": [ "obj-53", 0 ],
+                    "order": 1,
                     "source": [ "obj-32", 0 ]
                 }
             },
@@ -1231,6 +1280,12 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-22", 1 ],
+                    "source": [ "obj-48", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-21", 0 ],
                     "source": [ "obj-49", 0 ]
                 }
@@ -1251,6 +1306,12 @@
                 "patchline": {
                     "destination": [ "obj-31", 0 ],
                     "source": [ "obj-51", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-22", 1 ],
+                    "source": [ "obj-53", 0 ]
                 }
             },
             {
@@ -1374,6 +1435,6 @@
                 "multi": 0
             }
         ],
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }

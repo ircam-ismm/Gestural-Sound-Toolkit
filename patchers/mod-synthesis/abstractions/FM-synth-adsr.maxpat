@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 1292.0, 677.0, 685.0, 471.0 ],
+        "rect": [ 1292.0, 677.0, 868.0, 471.0 ],
         "boxes": [
             {
                 "box": {
@@ -21,6 +21,10 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 576.0, 8.5, 29.0, 23.0 ],
+                    "saved_object_attributes": {
+                        "attr_comment": "",
+                        "c": ""
+                    },
                     "text": "in 2"
                 }
             },
@@ -55,6 +59,10 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 369.5, 347.5, 45.0, 23.0 ],
+                    "saved_object_attributes": {
+                        "attr_comment": "",
+                        "c": ""
+                    },
                     "text": "out~ 2"
                 }
             },
@@ -69,8 +77,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -314,8 +322,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -727,11 +735,11 @@
                     "fontsize": 13.0,
                     "id": "obj-28",
                     "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 2,
-                    "outlettype": [ "", "" ],
-                    "patching_rect": [ 576.0, 40.0, 87.0, 23.0 ],
-                    "text": "route function"
+                    "numinlets": 4,
+                    "numoutlets": 4,
+                    "outlettype": [ "", "", "", "" ],
+                    "patching_rect": [ 576.0, 40.0, 116.0, 23.0 ],
+                    "text": "route function hr id"
                 }
             },
             {
@@ -891,10 +899,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 198.0, 347.0, 45.0, 23.0 ],
-                    "saved_object_attributes": {
-                        "attr_comment": "",
-                        "c": ""
-                    },
                     "text": "out~ 1"
                 }
             },
@@ -908,10 +912,6 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 49.0, 9.0, 47.0, 23.0 ],
-                    "saved_object_attributes": {
-                        "attr_comment": "",
-                        "c": ""
-                    },
                     "text": "in 1"
                 }
             },
@@ -1038,6 +1038,18 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-34", 2 ],
+                    "source": [ "obj-28", 2 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-34", 1 ],
+                    "source": [ "obj-28", 1 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-16", 1 ],
                     "source": [ "obj-32", 0 ]
                 }
@@ -1122,7 +1134,6 @@
                 }
             }
         ],
-        "autosave": 0,
         "styles": [
             {
                 "name": "newobjYellow-1",
@@ -1142,6 +1153,6 @@
                 "multi": 0
             }
         ],
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }
