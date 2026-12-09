@@ -4,12 +4,12 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 0,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 36.0, 102.0, 1396.0, 659.0 ],
+        "rect": [ 1995.0, 96.0, 1396.0, 659.0 ],
         "openinpresentation": 1,
         "boxes": [
             {
@@ -275,7 +275,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -964,7 +964,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1322,7 +1322,7 @@
                     "patching_rect": [ 343.0, 1041.0, 150.0, 20.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 1170.0, 19.5, 101.0, 20.0 ],
-                    "text": "0.00",
+                    "text": "15167.00",
                     "textjustification": 1
                 }
             },
@@ -1534,7 +1534,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1929,7 +1929,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -4000,7 +4000,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -4186,7 +4186,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
-                                    "patching_rect": [ 586.6666666666666, 510.0, 90.0, 19.0 ],
+                                    "patching_rect": [ 586.6666666666666, 510.0, 90.0, 20.0 ],
                                     "saved_object_attributes": {
                                         "shell": "(default)"
                                     },
@@ -4223,7 +4223,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 990.6666666666666, 170.66666666666666, 179.0, 36.0 ],
+                                    "patching_rect": [ 990.6666666666666, 170.66666666666666, 179.0, 35.0 ],
                                     "text": ";\rmax getsystem videoOSCconfig"
                                 }
                             },
@@ -4711,7 +4711,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ 4383.0, 165.0, 137.0, 22.0 ],
                     "text": "p VIDEO-OSC-CONFIG"
@@ -5347,7 +5347,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -5554,7 +5554,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ -282.0, 277.5, 110.0, 29.0 ],
                     "text": "p Mubu-Play"
@@ -5582,7 +5582,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -6037,7 +6037,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ -285.0, 192.5, 213.0, 29.0 ],
                     "text": "p Data-Read-format-send",
@@ -6373,14 +6373,14 @@
                 "box": {
                     "autopopulate": 1,
                     "id": "obj-417",
-                    "items": "mubu-README.txt",
+                    "items": [ "mubu-README.txt", ",", "test-calibrage__2026-9-12-12h-30m-7s.mubu" ],
                     "maxclass": "umenu",
                     "numinlets": 1,
                     "numoutlets": 3,
                     "outlettype": [ "int", "", "" ],
                     "parameter_enable": 0,
                     "patching_rect": [ 3672.0, 681.0, 174.0, 22.0 ],
-                    "prefix": "Package:/Gestural-Sound-Toolkit/patchers/mod-interfaces/video/recordings/mubu/",
+                    "prefix": "~/Documents/gst-video/recordings/mubu/",
                     "presentation": 1,
                     "presentation_rect": [ 331.0, 31.0, 144.0, 22.0 ]
                 }
@@ -6427,7 +6427,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 4140.0, 290.0, 174.0, 22.0 ],
-                    "text": "tutu"
+                    "text": "test-calibrage"
                 }
             },
             {
@@ -6442,7 +6442,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -6625,7 +6625,7 @@
             {
                 "box": {
                     "id": "obj-424",
-                    "items": "<empty>",
+                    "items": [ "jeter-riot", ",", "test-calibrage" ],
                     "maxclass": "umenu",
                     "numinlets": 1,
                     "numoutlets": 3,
@@ -6689,7 +6689,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -6913,7 +6913,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 2,
-                                            "revision": 0,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -6948,7 +6948,7 @@
                                                         "appversion": {
                                                             "major": 9,
                                                             "minor": 2,
-                                                            "revision": 0,
+                                                            "revision": 2,
                                                             "architecture": "x64",
                                                             "modernui": 1
                                                         },
@@ -7160,7 +7160,7 @@
                                                         "appversion": {
                                                             "major": 9,
                                                             "minor": 2,
-                                                            "revision": 0,
+                                                            "revision": 2,
                                                             "architecture": "x64",
                                                             "modernui": 1
                                                         },
@@ -7372,7 +7372,7 @@
                                                         "appversion": {
                                                             "major": 9,
                                                             "minor": 2,
-                                                            "revision": 0,
+                                                            "revision": 2,
                                                             "architecture": "x64",
                                                             "modernui": 1
                                                         },
@@ -7584,7 +7584,7 @@
                                                         "appversion": {
                                                             "major": 9,
                                                             "minor": 2,
-                                                            "revision": 0,
+                                                            "revision": 2,
                                                             "architecture": "x64",
                                                             "modernui": 1
                                                         },
@@ -7796,7 +7796,7 @@
                                                         "appversion": {
                                                             "major": 9,
                                                             "minor": 2,
-                                                            "revision": 0,
+                                                            "revision": 2,
                                                             "architecture": "x64",
                                                             "modernui": 1
                                                         },
@@ -8838,7 +8838,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -9042,7 +9042,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -10527,7 +10527,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -11265,12 +11265,12 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 100.0, 131.0, 343.0, 172.0 ],
+                        "rect": [ 1007.0, 294.0, 343.0, 172.0 ],
                         "openinpresentation": 1,
                         "toolbars_unpinned_last_save": 15,
                         "boxes": [
@@ -11537,9 +11537,9 @@
                                     "maxclass": "bpatcher",
                                     "name": "gst.riot-comote.maxpat",
                                     "numinlets": 4,
-                                    "numoutlets": 5,
+                                    "numoutlets": 6,
                                     "offset": [ 0.0, 0.0 ],
-                                    "outlettype": [ "", "", "", "", "" ],
+                                    "outlettype": [ "", "", "", "", "", "" ],
                                     "patching_rect": [ 37.0, 127.0, 335.9999993443489, 141.0 ],
                                     "presentation": 1,
                                     "presentation_rect": [ 4.0, 3.0, 335.9999993443489, 141.0 ],
@@ -11717,7 +11717,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ -285.0, 82.5, 100.0, 22.0 ],
                     "text": "p DATA-in-Check",
@@ -12540,7 +12540,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 2829.0, 1102.0, 118.58333333333348, 22.0 ],
-                    "text": "9000 9500"
+                    "text": "25593 51186"
                 }
             },
             {
@@ -13213,7 +13213,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -13298,7 +13298,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -13940,7 +13940,7 @@
                     "cursor_noringoffset": 0,
                     "cursor_numextracursors": 0,
                     "cursor_outputdata": 0,
-                    "cursor_position": [ -1.0, 0.0 ],
+                    "cursor_position": [ 8477.812218436997, 0.8022813688212929 ],
                     "cursor_shape": "bar",
                     "cursor_size": 3.0,
                     "cursor_sizeunit": 0,
@@ -13953,7 +13953,7 @@
                     "cursor_symbolwidth": 3.0,
                     "cursor_visible": 1,
                     "dirtypatcher": 1,
-                    "domain_bounds": [ 0.0, 1.0 ],
+                    "domain_bounds": [ 0.0, 25593.054917000234 ],
                     "domainruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                     "domainruler_bgcolordefault": 1,
                     "domainruler_fgcolor": [ 0.129412, 0.129412, 0.129412, 1.0 ],
@@ -13971,7 +13971,7 @@
                     "enablemousewheel": 1,
                     "externalfiles": 1,
                     "filename": "",
-                    "foremost": 1,
+                    "foremost": 2,
                     "freeze": 0,
                     "id": "obj-88",
                     "layout": 0,
@@ -13995,7 +13995,7 @@
                     "outputvalues": 0,
                     "outputviewname": 0,
                     "parameter_enable": 0,
-                    "patching_rect": [ 283.0, 386.0, 433.0, 268.0 ],
+                    "patching_rect": [ 283.0, 386.0, 1109.0, 269.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 86.0, 62.0, 1306.0, 593.0 ],
                     "rangeruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
@@ -14052,13 +14052,24 @@
                         "appversion": {
                             "major": 9,
                             "minor": 2,
-                            "revision": 0,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 297.0, 358.0, 1656.0, 568.0 ],
+                        "rect": [ 1750.0, 747.0, 1656.0, 568.0 ],
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-30",
+                                    "maxclass": "newobj",
+                                    "numinlets": 2,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "bang", "" ],
+                                    "patching_rect": [ 643.0, 352.0, 34.0, 22.0 ],
+                                    "text": "sel 1"
+                                }
+                            },
                             {
                                 "box": {
                                     "id": "obj-22",
@@ -14066,7 +14077,7 @@
                                     "numinlets": 0,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 622.0, 336.0, 64.0, 22.0 ],
+                                    "patching_rect": [ 622.0, 321.0, 64.0, 22.0 ],
                                     "text": "r isPlaying"
                                 }
                             },
@@ -14144,7 +14155,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 835.0, 386.0, 107.0, 22.0 ],
+                                    "patching_rect": [ 834.5, 391.0, 107.0, 22.0 ],
                                     "text": "prepend framerate"
                                 }
                             },
@@ -14155,7 +14166,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 713.0, 362.0, 120.0, 22.0 ],
+                                    "patching_rect": [ 713.0, 391.0, 120.0, 22.0 ],
                                     "text": "prepend frameperiod"
                                 }
                             },
@@ -14189,7 +14200,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 743.0, 464.0, 111.0, 22.0 ],
-                                    "text": "framerate 10."
+                                    "text": "framerate 100."
                                 }
                             },
                             {
@@ -14222,7 +14233,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 622.0, 464.0, 110.0, 22.0 ],
-                                    "text": "frameperiod 100."
+                                    "text": "frameperiod 10."
                                 }
                             },
                             {
@@ -14359,12 +14370,12 @@
                                     "numinlets": 1,
                                     "numoutlets": 3,
                                     "outlettype": [ "", "", "" ],
-                                    "patching_rect": [ 17.0, 271.0, 1035.0, 22.0 ],
+                                    "patching_rect": [ 17.0, 271.0, 1064.0, 22.0 ],
                                     "saved_object_attributes": {
                                         "savegui": 0,
                                         "verbose": 1
                                     },
-                                    "text": "mubu.track riot-data 5 Grav @predef 1 @samplerate 10 @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 150 150 0\" @matrixcolnames gvX gvY gvZ"
+                                    "text": "mubu.track riot-data 5 Grav @predef 1 @sampleperiod 10ms @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 150 150 0\" @matrixcolnames gvX gvY gvZ"
                                 }
                             },
                             {
@@ -14399,12 +14410,12 @@
                                     "numinlets": 1,
                                     "numoutlets": 3,
                                     "outlettype": [ "", "", "" ],
-                                    "patching_rect": [ 17.0, 234.0, 1011.0, 22.0 ],
+                                    "patching_rect": [ 17.0, 234.0, 1040.0, 22.0 ],
                                     "saved_object_attributes": {
                                         "savegui": 0,
                                         "verbose": 1
                                     },
-                                    "text": "mubu.track riot-data 4 Mag @predef 1 @samplerate 10 @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 0 0 255\" @matrixcolnames mX mY mZ"
+                                    "text": "mubu.track riot-data 4 Mag @predef 1 @sampleperiod 10ms @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 0 0 255\" @matrixcolnames mX mY mZ"
                                 }
                             },
                             {
@@ -14439,12 +14450,12 @@
                                     "numinlets": 1,
                                     "numoutlets": 3,
                                     "outlettype": [ "", "", "" ],
-                                    "patching_rect": [ 17.0, 201.0, 1036.0, 22.0 ],
+                                    "patching_rect": [ 17.0, 201.0, 1033.0, 22.0 ],
                                     "saved_object_attributes": {
                                         "savegui": 0,
                                         "verbose": 1
                                     },
-                                    "text": "mubu.track riot-data 3 Gyro @predef 1 @samplerate 10 @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 0 255 0\" @matrixcolnames gX gY gZ"
+                                    "text": "mubu.track riot-data 3 Gyro @predef 1 @sampleperiod 10ms @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 0 255 0\" @matrixcolnames gX gY gZ"
                                 }
                             },
                             {
@@ -14537,12 +14548,12 @@
                                     "numinlets": 1,
                                     "numoutlets": 3,
                                     "outlettype": [ "", "", "" ],
-                                    "patching_rect": [ 17.0, 134.0, 1014.0, 22.0 ],
+                                    "patching_rect": [ 17.0, 134.0, 1050.0, 22.0 ],
                                     "saved_object_attributes": {
                                         "savegui": 0,
                                         "verbose": 1
                                     },
-                                    "text": "mubu.track riot-data 1 Markers @matrixcols 1 @samplerate 1 @maxsize 90min @timetagged yes @info gui \"markers, thickness 3\" @extradata label @predef yes @matrixcolnames number"
+                                    "text": "mubu.track riot-data 1 Markers @matrixcols 1 @sampleperiod 10ms @maxsize 90min @timetagged yes @info gui \"markers, thickness 3\" @extradata label @predef yes @matrixcolnames number"
                                 }
                             },
                             {
@@ -14588,12 +14599,12 @@
                                     "numinlets": 1,
                                     "numoutlets": 3,
                                     "outlettype": [ "", "", "" ],
-                                    "patching_rect": [ 17.0, 167.0, 1036.0, 22.0 ],
+                                    "patching_rect": [ 17.0, 167.0, 1026.0, 22.0 ],
                                     "saved_object_attributes": {
                                         "savegui": 0,
                                         "verbose": 1
                                     },
-                                    "text": "mubu.track riot-data 2 Acc @predef 1 @samplerate 10 @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 255 0 0\" @matrixcolnames aX aY aZ"
+                                    "text": "mubu.track riot-data 2 Acc @predef 1 @sampleperiod 10ms @timetagged yes @maxsize 90min @matrixcols 3 @info gui \"multibpf, autobounds 1, fgcolor 255 0 0\" @matrixcolnames aX aY aZ"
                                 }
                             }
                         ],
@@ -14710,6 +14721,14 @@
                             {
                                 "patchline": {
                                     "destination": [ "obj-270", 0 ],
+                                    "order": 1,
+                                    "source": [ "obj-22", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-30", 0 ],
+                                    "order": 0,
                                     "source": [ "obj-22", 0 ]
                                 }
                             },
@@ -14877,7 +14896,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ -285.0, 121.5, 131.0, 29.0 ],
                     "text": "p MUBU-tracks"
