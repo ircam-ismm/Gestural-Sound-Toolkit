@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -121,9 +121,9 @@
                     "maxclass": "bpatcher",
                     "name": "gst.riot-comote.maxpat",
                     "numinlets": 4,
-                    "numoutlets": 5,
+                    "numoutlets": 6,
                     "offset": [ 0.0, 0.0 ],
-                    "outlettype": [ "", "", "", "", "" ],
+                    "outlettype": [ "", "", "", "", "", "" ],
                     "patching_rect": [ 271.0, 4.0, 339.0, 144.0 ],
                     "varname": "in.comote",
                     "viewvisibility": 1
@@ -560,6 +560,23 @@
                 "patchline": {
                     "destination": [ "obj-23", 3 ],
                     "midpoints": [ 280.5, 580.82421875, 948.5, 580.82421875 ],
+                    "order": 2,
+                    "source": [ "obj-8", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-25", 3 ],
+                    "midpoints": [ 280.5, 580.38671875, 1199.0, 580.38671875 ],
+                    "order": 1,
+                    "source": [ "obj-8", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-27", 3 ],
+                    "midpoints": [ 280.5, 581.64453125, 1449.5, 581.64453125 ],
+                    "order": 0,
                     "source": [ "obj-8", 0 ]
                 }
             },
@@ -718,6 +735,6 @@
             "inherited_shortname": 1
         },
         "autosave": 0,
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }
