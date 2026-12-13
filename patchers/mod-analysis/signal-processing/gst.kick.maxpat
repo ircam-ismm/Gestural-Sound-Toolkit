@@ -4,12 +4,12 @@
         "appversion": {
             "major": 9,
             "minor": 1,
-            "revision": 5,
+            "revision": 4,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 102.0, 125.0, 128.0 ],
+        "rect": [ 34.0, 102.0, 256.0, 193.0 ],
         "openinpresentation": 1,
         "boxes": [
             {
@@ -425,7 +425,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 1,
-                            "revision": 5,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -782,7 +782,7 @@
                         "appversion": {
                             "major": 9,
                             "minor": 1,
-                            "revision": 5,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1758,7 +1758,7 @@
                     "fgcolordefault": 1,
                     "first_cursor_color": [ 1.0, 0.0, 0.0, 1.0 ],
                     "first_cursor_size": 3,
-                    "first_cursor_value": 0.1,
+                    "first_cursor_value": 0.10001000100010002,
                     "first_cursor_visible": 1,
                     "id": "obj-101",
                     "inversed": 0,
@@ -1769,9 +1769,9 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 723.5, 529.0, 10.0, 10.0 ],
+                    "patching_rect": [ 723.5, 529.0, 36.0, 88.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 0.0, 23.0, 121.0, 101.0 ],
+                    "presentation_rect": [ 0.0, 23.0, 263.0, 179.0 ],
                     "rangeruler": 0,
                     "rangeruler_size": 30,
                     "sampleperiod": 10.0,
@@ -1948,7 +1948,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-101", 0 ],
-                    "midpoints": [ 410.5, 449.0, 727.5, 449.0 ],
+                    "midpoints": [ 410.5, 449.0, 733.0, 449.0 ],
                     "source": [ "obj-32", 0 ]
                 }
             },

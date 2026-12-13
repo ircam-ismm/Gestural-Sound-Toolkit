@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 2,
-            "revision": 2,
+            "minor": 1,
+            "revision": 4,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 93.0, 1507.0, 913.0 ],
+        "rect": [ 755.0, 100.0, 1507.0, 913.0 ],
         "showrootpatcherontab": 0,
         "showontab": 0,
         "boxes": [
@@ -25,8 +25,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 2,
-                            "revision": 2,
+                            "minor": 1,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -47,8 +47,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -183,7 +183,7 @@
                                 "box": {
                                     "annotation": " https://forum.ircam.fr/projemcts/detail/mubu/",
                                     "handoff": "",
-                                    "hltcolor": [ 1.0, 1.0, 1.0, 0.4 ],
+                                    "hltcolor": [ 0.657821949875413, 0.657821776867812, 0.657821821776255, 1.0 ],
                                     "id": "obj-2",
                                     "maxclass": "ubutton",
                                     "numinlets": 1,
@@ -1099,8 +1099,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1970,8 +1970,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 2,
-                            "revision": 2,
+                            "minor": 1,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -2147,13 +2147,14 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 2,
-                            "revision": 2,
+                            "minor": 1,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 34.0, 119.0, 1507.0, 887.0 ],
+                        "rect": [ 755.0, 126.0, 1507.0, 887.0 ],
+                        "bglocked": 1,
                         "showontab": 1,
                         "boxes": [
                             {
@@ -2168,13 +2169,13 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
-                                        "rect": [ 0.0, 0.0, 1000.0, 780.0 ],
+                                        "rect": [ 59.0, 119.0, 1000.0, 780.0 ],
                                         "boxes": [
                                             {
                                                 "box": {
@@ -2280,7 +2281,8 @@
                                                     "source": [ "obj-124", 0 ]
                                                 }
                                             }
-                                        ]
+                                        ],
+                                        "toolbaradditions": [ "Gestural-Sound-Toolkit" ]
                                     },
                                     "patching_rect": [ 363.0, 30.0, 97.0, 22.0 ],
                                     "text": "p flash-comment"
@@ -2294,7 +2296,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 88.0, 254.0, 284.0, 27.0 ],
+                                    "patching_rect": [ 90.0, 329.0, 284.0, 27.0 ],
                                     "text": "Add GST snippets in the toolbar"
                                 }
                             },
@@ -2307,7 +2309,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 13.0, 254.0, 72.30000000000001, 27.0 ]
+                                    "patching_rect": [ 15.0, 329.0, 72.30000000000001, 27.0 ]
                                 }
                             },
                             {
@@ -2330,7 +2332,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 10.0, 652.5541305541992, 93.0, 27.0 ],
+                                    "patching_rect": [ 15.0, 264.0, 93.0, 27.0 ],
                                     "text": "Examples"
                                 }
                             },
@@ -2342,7 +2344,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 155.0, 591.5541305541992, 111.5, 22.0 ]
+                                    "patching_rect": [ 157.0, 667.0, 111.5, 22.0 ]
                                 }
                             },
                             {
@@ -2353,7 +2355,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 233.0, 548.5541305541992, 30.0, 22.0 ]
+                                    "patching_rect": [ 235.0, 624.0, 30.0, 22.0 ]
                                 }
                             },
                             {
@@ -2363,7 +2365,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 36.0, 425.5541305541992, 16.0, 94.0 ]
+                                    "patching_rect": [ 38.0, 501.0, 16.0, 94.0 ]
                                 }
                             },
                             {
@@ -2374,7 +2376,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 51.0, 509.5541305541992, 104.5, 21.25 ]
+                                    "patching_rect": [ 53.0, 585.0, 104.5, 21.25 ]
                                 }
                             },
                             {
@@ -2385,7 +2387,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 51.0, 481.5541305541992, 24.0, 21.25 ]
+                                    "patching_rect": [ 53.0, 557.0, 24.0, 21.25 ]
                                 }
                             },
                             {
@@ -2396,7 +2398,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 51.0, 454.5541305541992, 152.5, 21.5 ]
+                                    "patching_rect": [ 53.0, 530.0, 152.5, 21.5 ]
                                 }
                             },
                             {
@@ -2407,7 +2409,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 51.0, 430.5541305541992, 124.5, 21.5 ]
+                                    "patching_rect": [ 53.0, 506.0, 124.5, 21.5 ]
                                 }
                             },
                             {
@@ -2418,7 +2420,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 148.0, 356.5541305541992, 115.0, 22.0 ]
+                                    "patching_rect": [ 150.0, 432.0, 115.0, 22.0 ]
                                 }
                             },
                             {
@@ -2429,7 +2431,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 12.0, 315.5541305541992, 121.0, 27.0 ],
+                                    "patching_rect": [ 14.0, 391.0, 121.0, 27.0 ],
                                     "text": "Help patches"
                                 }
                             },
@@ -2441,7 +2443,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 157.0, 509.5541305541992, 106.0, 21.0 ],
+                                    "patching_rect": [ 159.0, 585.0, 106.0, 21.0 ],
                                     "text": "Gate and Trigger"
                                 }
                             },
@@ -2453,7 +2455,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 77.0, 481.5541305541992, 186.0, 21.0 ],
+                                    "patching_rect": [ 79.0, 557.0, 186.0, 21.0 ],
                                     "text": "Continuous Motion Descriptors"
                                 }
                             },
@@ -2465,7 +2467,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 208.0, 455.5541305541992, 55.0, 21.0 ],
+                                    "patching_rect": [ 210.0, 531.0, 55.0, 21.0 ],
                                     "text": "Filtering"
                                 }
                             },
@@ -2477,7 +2479,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 175.0, 430.5541305541992, 88.0, 21.0 ],
+                                    "patching_rect": [ 177.0, 506.0, 88.0, 21.0 ],
                                     "text": "Normalization"
                                 }
                             },
@@ -2489,7 +2491,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 32.0, 548.5541305541992, 201.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 624.0, 201.0, 22.0 ],
                                     "text": "Interactive Machine Learning"
                                 }
                             },
@@ -2501,7 +2503,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 32.0, 591.5541305541992, 122.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 667.0, 122.0, 22.0 ],
                                     "text": "Sound Synthesis"
                                 }
                             },
@@ -2513,7 +2515,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 32.0, 402.5541305541992, 139.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 478.0, 139.0, 22.0 ],
                                     "text": "Movement Analysis"
                                 }
                             },
@@ -2525,7 +2527,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 32.0, 356.5541305541992, 113.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 432.0, 113.0, 22.0 ],
                                     "text": "Input Interfaces"
                                 }
                             },
@@ -2538,7 +2540,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 268.0, 591.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 270.0, 667.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2550,7 +2552,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 268.0, 548.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 270.0, 624.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2562,7 +2564,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 268.0, 509.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 270.0, 585.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2574,7 +2576,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 268.0, 481.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 270.0, 557.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2586,7 +2588,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 268.0, 430.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 270.0, 506.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2598,7 +2600,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 268.0, 455.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 270.0, 531.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2612,8 +2614,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2705,7 +2707,7 @@
                                         ],
                                         "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                                     },
-                                    "patching_rect": [ 308.0, 629.5541305541992, 91.0, 22.0 ],
+                                    "patching_rect": [ 310.0, 705.0, 91.0, 22.0 ],
                                     "text": "p load-maxhelp"
                                 }
                             },
@@ -2718,7 +2720,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 269.0, 356.5541305541992, 100.0, 22.0 ]
+                                    "patching_rect": [ 271.0, 432.0, 100.0, 22.0 ]
                                 }
                             },
                             {
@@ -2732,8 +2734,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2825,7 +2827,7 @@
                                         ],
                                         "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                                     },
-                                    "patching_rect": [ 257.0, 683.5541305541992, 85.0, 22.0 ],
+                                    "patching_rect": [ 262.0, 295.0, 85.0, 22.0 ],
                                     "text": "p load-maxpat"
                                 }
                             },
@@ -2838,7 +2840,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 166.0, 657.5541305541992, 200.8, 22.0 ]
+                                    "patching_rect": [ 171.0, 269.0, 200.8, 22.0 ]
                                 }
                             },
                             {
@@ -3021,7 +3023,7 @@
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 40.0, 845.5541305541992, 318.0, 22.0 ],
                                     "saved_object_attributes": {
-                                        "client_rect": [ 1886, 93, 2275, 380 ],
+                                        "client_rect": [ 4, 44, 358, 172 ],
                                         "parameter_enable": 0,
                                         "parameter_mappable": 0,
                                         "storage_rect": [ 583, 69, 1034, 197 ]
@@ -3243,8 +3245,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3386,8 +3388,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3528,8 +3530,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3670,8 +3672,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 2,
-                                            "revision": 2,
+                                            "minor": 1,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3876,7 +3878,7 @@
                                 "box": {
                                     "annotation": " https://forum.ircam.fr/projemcts/detail/mubu/",
                                     "handoff": "",
-                                    "hltcolor": [ 1.0, 1.0, 1.0, 0.4 ],
+                                    "hltcolor": [ 0.657821949875413, 0.657821776867812, 0.657821821776255, 1.0 ],
                                     "id": "obj-43",
                                     "maxclass": "ubutton",
                                     "numinlets": 1,
@@ -3897,12 +3899,12 @@
                                     "fontsize": 10.0,
                                     "hidden": 1,
                                     "id": "obj-77",
-                                    "linecount": 3,
+                                    "linecount": 2,
                                     "maxclass": "message",
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 145.0, 228.0, 196.0, 42.0 ],
+                                    "patching_rect": [ 130.0, 221.0, 293.0, 31.0 ],
                                     "text": ";\rmax launchbrowser https://forum.ircam.fr/projects/detail/mubu/"
                                 }
                             },
@@ -4142,7 +4144,7 @@
                                     "mode": 0,
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 8.0, 244.0, 371.7, 46.0 ],
+                                    "patching_rect": [ 10.0, 319.0, 371.7, 46.0 ],
                                     "proportion": 0.5
                                 }
                             },
@@ -4302,7 +4304,7 @@
                                     "mode": 0,
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 8.0, 647.5541305541992, 368.0, 42.4 ],
+                                    "patching_rect": [ 13.0, 259.0, 368.0, 42.4 ],
                                     "proportion": 0.5
                                 }
                             },
@@ -4318,7 +4320,7 @@
                                     "mode": 0,
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 8.0, 310.5541305541992, 371.2, 315.44999999999993 ],
+                                    "patching_rect": [ 10.0, 386.0, 371.2, 315.44999999999993 ],
                                     "proportion": 0.5
                                 }
                             }

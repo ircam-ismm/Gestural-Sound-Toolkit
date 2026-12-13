@@ -4,13 +4,292 @@
         "appversion": {
             "major": 9,
             "minor": 1,
-            "revision": 5,
+            "revision": 4,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 134.0, 102.0, 1354.0, 937.0 ],
+        "rect": [ 496.0, 191.0, 1591.0, 983.0 ],
         "boxes": [
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Medium",
+                    "fontsize": 36.0,
+                    "id": "obj-76",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 641.0, 52.0, 282.0, 49.0 ],
+                    "presentation_linecount": 2,
+                    "text": "n x m mapping"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Light",
+                    "fontsize": 14.0,
+                    "id": "obj-1",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 973.0, 530.0, 46.0, 23.0 ],
+                    "text": "n = 5"
+                }
+            },
+            {
+                "box": {
+                    "bubble": 1,
+                    "bubblepoint": 0.0,
+                    "bubbleside": 2,
+                    "fontsize": 18.0,
+                    "id": "obj-28",
+                    "linecount": 2,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 785.0, 380.0, 129.0, 66.0 ],
+                    "text": "inferred output\ninterpolated"
+                }
+            },
+            {
+                "box": {
+                    "contdata": 1,
+                    "id": "obj-3",
+                    "maxclass": "multislider",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 778.0, 441.0, 92.0, 84.0 ],
+                    "setminmax": [ 0.0, 1.0 ],
+                    "setstyle": 1,
+                    "size": 5
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Light",
+                    "fontsize": 14.0,
+                    "id": "obj-79",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 797.0, 526.0, 46.0, 23.0 ],
+                    "text": "n = 5"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Light",
+                    "fontsize": 14.0,
+                    "id": "obj-80",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 618.0, 530.0, 46.0, 23.0 ],
+                    "text": "n = 3"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Light",
+                    "fontsize": 14.0,
+                    "id": "obj-78",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 370.5, 530.0, 46.0, 23.0 ],
+                    "text": "n = 5"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Light",
+                    "fontsize": 14.0,
+                    "id": "obj-77",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 229.0, 530.0, 46.0, 23.0 ],
+                    "text": "n = 3"
+                }
+            },
+            {
+                "box": {
+                    "autofit": 1,
+                    "data": [ 24254, "png", "IBkSG0fBZn....PCIgDQRA..D....P..HX....vecrxf....DLmPIQEBHf.B7g.YHB..f.PRDEDU3wI6cm8jcWem+e+06S2s1XyFPn9zM6BDaBylrAKCXZLXrkMFO+pTTIUp5WU+prLUtIIUtJUpbC4lTUxUI2kKx+.I2PqE1AI0cKVM3wiGy3YLiskPnEiEhUgj5tOexE3I+lwiMlEI8sWd7359b99puoq56y9y46IA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................3OspqG..KE01YFNCeomSxrmSFZn4yZl8cyMc3iUUZc81...VdR...NEnsy0d1oF55Rude8TsMlVstTYMo0VQpzR58wIsCkjeYls2OIq4X+z5Ndm2uq2M..vxGB..vWBsm9qddYUq5dSxClVttT0nok0lJqNI89W9ilV63I4cRUGJI+8oM3ox7q7oy8r2C6jA...b5l...7EPqkJyL92NU6+zLn8sRpqLUVymi2gimVdyj5uM8ZOQ5Mzimmb+GrdjL3z2pA..VNS...9bp87W7pyby8eRR8eHo1TRN6TeA+6os1ISU6OI+7zxSkYGribjCs+5gy7mRGM..vxdB..vmCsmbcmUVc8ecR8eHU1PRsxSMuwY1j7VoZ+hj7zYkirs7022dqRH...fSMD..fOiZ6LCmQ5+eHs7eeZ00jJCcZ3xLWZ4.oxeeFjmMyksl23.+55uNydZ3ZA..rLh...7YTap9+3T4+wzxslpF4z7ka9zZGJU9ko064R0axbvy4WUO7qexSyWW..fknD..fOCZ6YzKKCp+2SK+vT0pOycgyfT4vok+gjrqzKSl2eM+80VdiSbFaC...KIH...+EzZoxT8+uK8x+CI0kzMiHsj76RxuJUa2Y91josxedMwdOdmrG..fEcD..f+BZuv3Wcls8+QR69NCbz++KLlzRkeeR6MRpoyfLYNq1eSsoCdrNcW...K3MbWO..Vva14uij5p57a9OI+gutAWaRcgo01P5U2S93ZOsoFcxL+7uZMwa+gc8DA..VXxI..fOEsV5ko6++YR8uOUNmtdO+o0NZR8qSq8hoxjoN4KV24Q9ftdU...KrH...eJZybAik1J++NIe2jzqq2ympV68RxuIs5kSpsly5XyTa5nuWWOK..fEF7Q..fOMyuhQS0NuT0B6a9OIopyKI2bRVepA2QN1p9Isc0e6YnQ1UcW66nc87...5VB..vmld04mzVUWOiOWpbNI0WKIqO8xsmZ1WsM8X6Hy0dtLwAORkz55IB..blm...7oo2fuRFzawU.f+YUNqjbCoUWQR95Y35GmoF8wZiL3oyc769cUID...rbh...7ooUqLoMzh7GYJqIIWWR6JRU2VN4POTlYrGuMyPOQ9Vu4AEB...VdP...9T0qRFz0i3TjZUIYCoW6xRK2Rx7OXlY7mn8xsGKe8C7VUsj4WT..f+DD..fkcpUlJqOocII4lxIZ+vLc+mps6AaOG9v6qd3LeWuP..fS8D..fkspUjjqHotjjbioWusjwF8oauvPaKG+s9M0DYttdg...m5H...LbpbYoUWbZYiIsuWFt+y0dg1jYjC8F0lxrc8.A..9xS...3STYnj5hSK8SK2Pls9tYtw1YapZxb9m2ur13qextdh...ewI...7GanT0XokQSx0kpce4cN5taS2exL2J9E0D683c8.A..97S...3OsJ8Rxnok0kTWaZsuSFY1oZSO9jYn5mUad+ebWOQ..fO6D...9zUoRxEkVs1zxFRFLQlKyzlo+j4iF7Z0Cb3OpqmH..veYB...e17Ig.tvj5BSZWcZ0cmUMzK11y3OZNuS9x0Fe6OrqmH..vedB...e9U04mjyO8ZWclucm4nC+hscM51xpN4dp63cd+tdd...+aI...7kP8URkaIs15SuZyY1U8Jsc2e6o2HSU209NZWuN..f+iD...9xqpyMI2TRVep5NRa1WsM03aOqrsy51OvQ554A..H...bp0YmJaLs5JSZeibh7SaS2eGo2fmIa9vucUo00CD..VtR...3TuJqIIWWZsKOsbaY9dOTlZcOda2q7IycuuCID...blm...voOUs5jbMo0t7T8t0j4dvLc+mnsydOd10acf5Qxftdh..vxEB...m9U0JSxUkV6RSU2bFZvOL22XOU6dleG4sO7aVObluqmH..rTm...vYNUshjbkI0kjjuVFp2VR+9Ocalg2Vl8M2aMQlqqmH..rTk...vYdUFIIWdp5hSZ2XZy+8yHi8LsYxVypNvut1TlsqmH..rTi...PWZ3+voAXrLncCox2KGarmqsmdSly6b+GqM95mrqGH..rTg...vBACkpFOszOUttLXv8midzc010XSlwVyqWa3MNQWOP..XwNA..fENpzKI8SKilpt1LTtub3Ob2scutIyHi7yqMu+OtqmH..rXk...vBOUpjrtzxEkp2FR0t2L27yzlp+il0jeZsoCdrtdh..vhMB...Kb8Ig.VapZso01PR8sywydZSO9jYtS9SpId6OrqmH..rXg...vhCUc9I47SqcUI4txvC+RsY5OYd+S7h0Vdm2uqmG..rPm...vhL0WMI2VRtpzxly4rpWtM0XaKy+QyTS7duaWuN..XgJA..fEopyKI2bZY8IsuYFdM+j1zqd6Yng2Us48+Nc85..fEZD...Vbqx4jT2XRtxj51yrCds1Lis8LXvyk69P+9Jo00SD..VHP...XohyJIWep1UjA0lRU+3L0nOVajU+T4N9M+tpDB..fk2D...VZopUmjqMIWdRcaYtS7ixT8eh1yLzSjo2+AqGIC53EB..cBA..fknpUkJWcR6RSU2RVwfGLemwdx1801QN3Aeq5gy7c8BA.fyjD...VhqVYpr9zZWZRcSokePFs+S0ldjsm6be6sJg...X4AA..fkGpZj7Ier.t3zxMl1baIyL1S2lJaKyefecMQlqqmH..b5j...vxMCmJWZZY7j1MjJeuLb+mqMUaxrlw+U0ld0Y65AB..mNH...r7Tkg9CmFfwRZWeR8cywN3NaSO9j4CV8ur1xabhtdh..voRB...KuUoWRMVRFMIWaZs6Km6Gs61LiNYlck+c0D683c8DA.fSED...3SzKeRDf0kVcsI4dyvyNca5wezLT8ypMu+Oti2G..7kh....+KUoRxZSpKLs10jJ2Sls87s8L5ilyp8p0Me3OpqmH..7Eg....+oUopKHIWP501PFz6tyGjmuM8XaM0Ido5NOxGz0CD..97P...f+hpuZRtszZWUpbmospWpMy3aKe7w1Sc+G88550A..eVH...vmUUcdI4VRZqOs1lyJW8qzlYUaKsQlptq8cztdd..vmFA...976bSpuVpbkoU2dZy9ZsoGe6YEsmqt8Cbjtdb..veJB...7E2YmjMlTWYR6qmYyOtMS+GK0fmNa9vucUo00CD..9mI...vWVUVSRttzZWdR1TZ8dnL8XOda2C+D4t22gDB..fEBD...3TlZ0IYCIsKKUtkj4dvL0nOYa28drb2G3spJC55EB.vxWB...bJWsxjbUoZWZRuaNo8CxT8ep1KLX64MO7aVObluqWH..K+H...voM0JRkqHs5hSkuVls2Vxni9zsme3skSr+eaMQlqqWH..KeH...voaUFIIWVRMdR1Xlav2Oiz+YZ6IaMq7f+S0lxrc8DA.XoOA...NyY3j5RRkwRKWeZ4AxGO1Na6p2j4BO2+gZiu9I65AB.vRWB...bl2PI03ok9ox0mdCt+bzitq1t6OYFrhWulXuGuqGH..K8H...PWoRujLZRVWZ00ld46jglcp1TiOYFt9aqMu+OtqmH..KcH...PWqRkjKJsr1jbMIClHCxLso6OYVcdsZSG7Xc8DA.XwOA...Vn3SBAbgopKLCZaHo914344a6d7slAm7kqId6OrqmH..KdI...vBQUc9I47Sqc0oWtqjgeo1d5OYF5DuPcGuy620yC.fEeD...XAs5qjjaMUtpLe1bFrpWtM8XaKyMxz0D68c650A.vhGB...rXPUmaRtojr9jbGY3S9psYFc64i6sq59OvQ530A.vh.B...r3xYmjaLotxzpuQVY9oso5uij1yj65P+9pRqqGH..KLI...vhSmURt9j1UjjMkpdnL0nOdamq7Iy8r2CKD...+wD...XwrpVcRtlj1kkd0slZ1GL6o+Szd9gd77j6+f0ijAc8DA.XgAA...VRnVURt5j1kkVcKY9A+v7cF6oZ28fcjibn8WObluqWH..cKA...VJopUjjqLsbII4lxJpsj98e51KOx1xWee6sJg...VtR...fkhpLRRt7j5hSK2XNwbe+L0XOa6YyVyabfec8WmY65IB.vYVB...rz1voxkljwS01XVQdfbci+bso6MYN347qpG90OYWOP..NyP...fkGFJUMdZoep10mAy+cynu6NayL1j48Wyeesk23Dc8.A.3zKA...VNoRujzOUFMIWaFj6KmyGs61tFcxzV4OulXuGuqmH..mdH...vxQUpjrtzxEkTWSFJ2axrS218XSlyp82Ta5fGqqmH..mZI...vxYeRHf0lTWXZsMjd08jiUOeamqaxjA+jZh29C65IB.voFB...PRRkptfjbAoZWcFdn6JsduXa59Sl5juXcmG4C55AB.vWNB...vej5qljaKUtpzx2JCV4K2183aMm0wlo1zQeutdc..7Ei....7mQcdoxMmj0mL3alispWoMc+smyajcUes8cztdc..74i....7oqx4jT2XZ4JSK2dduYes1tGaGYP6YyDG7HURqqmH..+kI....e1T4rRxMjTWQp70Su7iyLiti1PCd5bG+teWUBA..rPl....740ZRkqMUt7zpaMyMzCkYF6wayLzSjm9MOT8HYPWOP..92R....9BpVUR1PR6xRK2Rx7OXtuweh1On8X4qef2pJg...VHQ....9RpVYpr9j1kjjaJmn8Cyz8ep1tGr8b3Cuu5gy7c8BA.P....NkoVQRthj5RRxMldCskL1XOc6Epski+V+lZhLWWuP.fkyD...fS0FNUtrzxEmVaiI46kg6+bsWnMYF4PuQsoLaWOP.fkiD...fSOpLTRcwok9okaHyUe2L2X6rMUMYN+y6WVa70OYWOQ.fkSD...fS2FJUMVRFMIWWp18k24n6tMc+Iybq3WTSr2i20CD.X4.A...3LkdIYzzx5RpqMs12ICO6zsoG+QyP0Oq179+3tdf..KkI....mYUoRxEkVs1jrgjA2SlKyzlo+j4iF7Z0Cb3OpqmH.vRQB...P23SBAbgI0Elzt5Ln91YUC8BsoFaxz6DubcmG4C55IB.rTh....z8p57Sx4mpcUok6LsU7hsoGcaYjStm5Ndm2uqmG.vRAB...vBH0WIUtkj15Sq1blcUuRa282d5MxT0csui10qC.XwLA...XAn5bSkaJIqOUcGoM6q1lZ7smU11Yc6G3Hc85..VLR....VH6rSkMlVckIsuQNQ9oso6uizavyjMe32tpz55AB.rXg....rvWk0jjqKs1kmVtsLeuGJ6YrGus6gexb266PBA..7Wl....r3QUqNIWSZsKOCZ2Zp4dvLc+mnsydOd10acf5Qxftdh..KTI....K9T0JSxUkV6RSU2bFdvOL22XOU6dleG4sO7aVObluqmH.vBMB...vhWUshjbkoUWRRtoLTusj98e51LCusL6at2ZhLWWOQ.fEJD...fE+pLRRtrjZ7j1Ml17e+LT+mssyr0bNG7ep1TlsqmH.PWS....VJY3j5RRxXI4Fxv4AxwF64Z6o2j47N2+wZiu9I65AB.zUD...fkhFJUMdZoepbcYvf6OG8n6psqwlLislWu1vabhtdf..moI....KcUoWR5mVFMUcsYnbe4ve3ta6dcSlQF4mWad+ebWOQ.fyTD...fk9pTIYcokKJUuMjpcuYt4moMU+GMqI+zZSG7Xc8DA.NcS....V93SBAr1T0ZSqsgj5amim8zld7Iybm7mTS71eXWOQ.fSWD...fkmp57Sx4mV6pRxckgG9kZyzex79m3Eqs7NueWOO.fS0D...fk4puZRtsjbUokMmyYUuRapw1Zl+ilol38d2tdc..mpH....jjj57RxMmVVeR6Nxvq4mzld0aOCM7tpMu+2oqWG.vWVB....+KU4bRpaLIWYRc6Y1AuVapw1QxfmM28g98URqqmH.vWDB....+ocVI45S0thjZSopGJSM5i0FY0OUtieyuqJg..fEWD....9zT0pSx0ljKOotsL2I9QYl9OQ6YF5Ixz6+f0ijAc7BA.9LQ....3yjZUoxUmztzzpaIqXvCluyXOY69Z6HG7fuU8vY9tdg..eZD....9boVYpr9zZWZRcSokePFs+S0ldjsm6be6sJg..fElD....9hnpQxm7wB3hSK2XZyskLyXOcaprsL+A900DYttdh..+KI....7kyvoxklVFOocCox2KC2+4ZS0lLqY7eUsoWc1tdf..IB....mZTYn+voAXrj10mTe2brCty1ziOY9fU+Kqs7FmnqmH.r7l....voRU5kTikjQSx0lV69x49Q6tMynSlYW4eWMwdOdWOQ.X4IA...fSO5kOIBv5Rqt1jbuY3YmtsqwlLue6mU+nCdrNde.vxLB....mNUoRxZSpKLs10jd0D47p8z1ynOZNq1qV27g+ntdh.vxCB....mYTopKHIWPp1UmA8t6794EZSO1joNwKU24Q9ftdf.vRaB....mwUe0jbaIsqJIeqzV0K0lY7skO9X6ot+i9dc85.fklD....5JUcdI4VRZqOs1lyJW8qzlZUaO0H6ttq8cztdd.vRKB....cuyMo9ZoxUlVcGoM6q1ld7smUzdt51OvQ55wA.KMH....rvwYmJ2PZ0Ujz95Y17iayz+wRM3oylO7aWUZc8.AfEuD....VnoxZRx0kV6xSxlRq2CkoG6wa6d3mH289NjP..vWDB....KXUqNIaHocYoxsjL2CloF8Ia6t2ik69.uUUYPWuP.XwCA...fE7pUljqJU6RS5cyIsePlp+S0dgAaOu4gey5gy7c8BAfE9D....VznVQpbEoUWbp70xr81RFazmt87Cusbh8+aqIxbc8BAfEtD....VroxHI4xRpwSKaLyM36mQ5+Ls8jslUdv+oZSY1tdh.vBOB....KdMbRcIoxXokqOs7.4iGamsc0axbgm6+PswW+jc8.AfEND....V7an+voAnepb8o2f6OuyQ2ca28ezLXEudMwdOdWOP.n6I....rTQkdIYzjrtj5ZSubuYnYmpM03Slgq+1Zy6+i65IB.cGA...fkZpTI4hRKqMIWS5MXhLW1Sa59OZVcdsZSG7Xc8DAfy7D....Vp5SBAbgoUWXRaCI0cmimmus6w2ZFbxWtl3s+vtdh.vYNB....KGT04mjyOs1Umd4tRF9kZSM5VyJN4yW2w679c87.fS+D....VVo9JI4VSkqJo1blcUuba5w1VlajoqI16610qC.N8Q....X4npN2jbSIY8I4Nxvm7UayL51yG2aW08efizwqC.NMP....X4syNI2XRckoUeirx7SaS0eGIsmI20g98UkVWOP.3TCA....RRNqjb8IsqHIaJU8PYpQe71KsxmLei8dXg..XwOA....9OppUmjqIs1kmd0slSL6OJ6o+i2d9gd77j6+f0ijAc8DAfuXD....3eqpVYRt5j1kkVcyY9A+v7cF6oZe2A6Hu0g1e8vY9tdh.vmOB....7mWUqHIWYZ4RRxMkA0VR+9Ocalg2dl8M2aMQlqqmH.7Yi.....+kUYjjb4I0EmVtwzleKYjwdl1LYq4Wbfec8WmY65IB.e5D....3yigSkKMIimAsaHUdfbci+bso6MYN347qpG90OYWOP.3OMA....9hXnT03ok9oZWex7e2L16ty1LiMYd+072Wa4MNQWOP.3eMA....9hqRujzOsLZRt1zx8ky5CmpsqQezzV4OulXuGuqmH.7ID....3KuJURVWRtnzq20jzlHsSNSa2i8n4rZ+M0lN3w55IBvxcB....bpymDBXsI0ZS01Pp7sywpmusy0MYxfeRMwa+gc8DAX4JA....NMotfjbAoZWcFdn6JsduXa59Sl5juXcmG4C550AvxMB....bZV8USxskJWUZ4akrxWts6w2ZNqiMSsoi9dc85.X4BA....NCoNuT4lSKqO0fuYN1pdk1z82dNuQ1U8012Q650AvRcB....blUkyIotwzxUlVt87dy9ZscO1Nxf1ylIN3QpjVWOQ.VJR....ftQkyJI2PRcEoxWO8xONyL5NZCs5mN2wu42UkP..bpj.....cs0jJWapb4oU2Zl6DOTlYrGuMyPOQd527P0ijAc8.AXo.A....VfnVUR1PR6xRqtkj4evbui8js6q8X4NO39qRH..9xP....fEXpUlJqOocIoWcSI4Gjo6+TscOX64vGde0Cm465EBvhQB....r.UshjbEI0kjjaL8FZKo+XOS6Epsli+V+lZhLWWuP.VLQ....fE5FNUtrzxEmz1Xlq88xv8e11KzlLibn2n1TlsqGH.KFH....vhCUFJot3jzOs10m4pualarc1lplLm+48KqM95mrqmH.KjI....vhMCkpFKIiljqKU69x6dzc2lt+jYtU7KpI16w65ABvBQB....rXUujLZZYcI00lV66jgmc51zi+nYn5mUad+ebWOP.VHQ....fE2pTI4hRp0ljMjL3dxfLSal9SlOZvqUOvg+ntdh.rPf.....KM7Ig.tvj5BSqc0oUe6rpgdg1TiMY5chWttyi7Ac8DAnKI....vRP04mJmep1UkVtyLXEuTa5Q2ZF4j6oti248650APWP....fkvpuRpbKIs0mV8Myrq5UZ6t+1SuQlptq8cztdc.blj.....KCTmapbSIY8op6HsYe01ziuirh1yU29ANRWuN.NSP....fkSN6TYioUWYZsuQNQ9wso6uizavyjMe32tpz55ABvoKB....r7Sk0jjqKs1kmVtsLeuGJ6YrGus6gexb266PBA.rTj.....KeU0pSx0jV6xyf1slZtGLS2+IZ6r2imc8VGndjLnqmH.mpH.....UsxjbUo0tzT0MmgG7Cy8M1S0tm42Qd6C+l0Cm465IBvWVB....v+rpVQRtxzpKII2TFp2VR+9OcamCs8j8+aqIxbc8DA3KJA....3OVkQRxkkTimztwL7fueZ8e11NyVy4bv+oZSY1tdh.74k.....7m2vI0kjjwRxMjgyCjiM1y01SuIy4ct+i0Fe8S10CDfOqD....f+xFJUMdZoepbcYvf6OG8n6psqwlLislWu1vabhtdf.7Wh.....7YUkdIoeZYzT00lgx8kC+g6ts60MYFYjeds48+wc8DA3OGA....3yqJURVWZ4hR0aCoZ2ala9YZS0+QyZxOs1zAOVWOQ.9iI.....eQ8Ig.VapZso01PR8sywxy2lY7Iyrm7UpId6OrqmH.+yD....fSEp57Sx4mV6pSK2UFd3WrMS+Iy6ehWr1x679c87.P.....NUppuRRt0jr9zxly4rpWosqw1VZezz0Du2610yCX4KA....3zh57RxMmVVe50tiTq4mzld0aOCM7tpMu+2oqWGvxOB....voSUNmj5FSxUlT2dlevq0lZrcjL3Yyceneekz55IBr7f.....blwYkjqOs1Ujp1TR8PYpQer1Hq9oxc7a9cUID.voWB....vYRUs5jbsI4xSpaKydhGJyz+waOyPOQld+GrdjLniWHvRTB....PmnVUpb0o0trzpaNqXvCluyXOY69Z6HG7fuU8vY9tdg.KsH.....copVQRVeZsKMotozxOHi1+oZSOx1yctu8VkP..mZH.....KDT0H4S9XAbwokaLs41RlYrmtMU1Vl+.+5ZhLWWOQfE2D....fEVFNUtzzx3IsaH8x2KU+mqM8fslCdA+p5ge8S10CDXwIA....XgnJCkTWbFjwR0t9z58cyE8t6pM83O5BugzP...H.jDQAQU9fU+Kqs7FmnqmHvhKB....vBYU5kTikJild45Rq8cx49Q6tMynSlYW4eWMwdOdWOQfEGD....fEG5kJqKsbQoUWaRt2L7ryzlYrGMuS6mU+nCdrtdf.KrI.....KlToRxZSpKLs10jVcO47p8z1ynOZNq1qV27g+ntdh.KLI.....KNUopKHIWPp1UmA8t6794EZSO1joNwKU24Q9ftdf.KrH.....K5Ue0jbaIsqJIeqLXkubalw2Z93ism59O5600qCXgAA....XohpNujbKox5Sav2LqbU+j1T82VpQ1ccW66nc87.5VB....vROmaR80RkqLsb6oM6q1ld7smUzdt51OvQ55wAzMD....fktN6T4FRqthj1WOmL+UsoF8wxPsmJa9vucUo00CD3LGA....XotJqIIWWR6JRU2VFT+nL8XOda2C+D4t22gDB.VdP.....V1nVUR1PR6xRkaIYtGLyL5S11cuGK28Adqpxftdg.m9H.....K6TqLIWUp1klz6lyPsePlo+S018fcjCe38UObluqWHvodB....vxV0JRxUjVcwokuVpdaIiM5S2d9g2VNw9+s0DYttdg.m5H.....LRpbYI03okMl4F78yv8e11dxjYkG7ep1TlsqGHvWdB.....+yFNotjTYrzxMj4yCjOdrmqsqdSlK7b+GpM95mrqGHvWbB.....+wFJUMVZYzjbco2f6OuyQ2ca28ezLXEudMwdOdWOPfO+D.....9SqRujLZRVWRcsoWt2LzrS0lZ7Iyv0eas48+wc8DA9rS.....3SWkJIWTZYsI4ZRuASj4xdZS2+QypyqUa5fGqqmHveYB.....e17Ig.tvzpKLosgj5tywyy2183aMCN4KWS71eXWOQf+7D.....97qpyOImeZsqN8xckdC+RsoFcqYEm74q63cd+tdd.+aI.....7kP8URxslVtpjZyY1U8xsoGaa4rGY55V16610qC3+HA....fu7p5bSxMkj0mj6He3Ie01Lit87w81Uc+G3Hc75.h.....voVmcRtwj5JSq9FYk4m1lp+NRZOStqC86qJstdfvxUB.....mNbVI45SZWQR1Tp5gxLi93sWZkOY9F68vBA.m4I.....b5SUqNIWSZsKOUcq4Dy9ixz8eh1N683YWu0ApGIC55IBKWH.....b5WUqLIWcR6xRU2bFZvOLemwdx12cvNxacn8WObluqmHrTm.....vYNUshjbkI0kjJesLe8Cx55+zsYFdaY12bu0DYttdhvRUB.....m4UYjjb4opKNIaLCl+6mQF6YZyjslewA900eclsqmHrTi.....PWZ3T4RSx3YP6FRkGHW23OWa5dSlCdN+p5ge8S10CDVpP.....XgfgRUimV5mpc8Iy+cyXu6NayL1j48Wyeesk23Dc8.gE6D.....V3nRujzOsLZRt1zx8ky5CmpsqQezzV4OulXuGuqmHrXk.....vBOUpjrtjbQoWuqIoMQZmbl1tG6QyY09apMcvi00SDVrQ.....XgqOIDvZSp0lpsgT4amiUOeamiOYxI+I0Du8G10SDVrP.....XQh5BRxEjpc0Y3bWoM7K1lt+joN4KV24Q9ftdcvBcB.....KxTe0jbaoxUkV9VIq7ka6Y7slUdrYpMcz2qqWGrPk.....vhT04kJ2bZY8Y9AeybrU8Jso6u8LzP6t179emtdcvBMB.....KtU4bRpaLsbkokaOyO+q018X6HCZOal3fGoRZc8DgEBD.....VZnxYkjaHothT4qmd4GmoF8wZir5mJ2wu42UkP.r7l.....vRMqIUt1T4xSpaMycheTlYrGuMyPOQd527P0ijAc8.gtf.....vRT0pRxFRZWVZ0sjL+Cl6crmrcesGK24A2eUBAvxKB.....KwUqLUVeR6RRu5lRxOH6o+S018fsmCe38UObluqWHblf.....vxD0JRxUjTWRZ4FSug1R5O1yzdgZq43u0uolHy00KDNcR.....X4lgSxkkVt3j1FybsuWFt+y1lps0rlw+U0ld0Y65ABmNH.....r7TkgRpKNI8Sqc8I0CjO9fOWapwmLm+48KqM95mrqmHbpj.....vxcCkpFKIiljqMoc+4cN5taS2+Qybq3WTSr2i20CDNUP.....fOQu7IQ.VWp5ZRqcuY3YmtM83OZFp9Y0l2+G20CD9xP.....f+kpTI4hRp0ljMjL3dx7YOscO5j43sWsdfC+Qc8DguHD.....3OkOIDvElTWXR6pS06typxKzlZrISuS7x0cdjOnqmH74Q8E4E09GupUlC+QqKIqMymyOo8UxP0HYvPegd+.XAqdsuUR6uJexwAD.fk8ZuaZ42jjWJUaq43m34q6+nuWWuJ3yhOy2vdamq8rSVwFSM31Subqox3IYMIYUoUqJo06OTHCfkPpyIocA+gu2fA.f+f16mA42lpdkzZaK8FYp5t12Q65UAeZ9KdC6sm+hWclc96N8p+co09ZIY7TYsI0J+r75A...VB6CSK+1j1qlp2NxJZOWc6G3Hc8nf+T9TuA91z8uszx+Yop6Isrgjb19u7C...7Gokikj8ljeZp1NRuAOS17ge6pRqqmF7O6O4My21YFN0XaIU6+pzKaNo9J4S9Jw....f+bZsONI6KI+rzqd7L+vOYt68cHg.Xgf+MA.9CG4++ySk+KRxMkpVcGrK...fEuZsSjj2Lo94oW6wyr8d7rq25.0ijAc8zX4q+UA.ZszK6Yr+8o09uMsrwT0Hc0v....V7qcxjZ+Is+tj5oxbyui71G9MqGNy20Kike9WG.X5w+9o09eJo8MR4IdM...voDsLaRNPp1uHs1yj4GdaI6+2VSj455owxG++G.nM85tgzF5+kj78Rk0zgaB...Xop4RZGLs5WlzdlLe1ZNmC9OUaJy10Cik9pj+vC8ug6++bZ0+MoxE00iB...XIt4SqcnT4eHU8bo5MYNuy8er13qextdXrz0mD.Xlw9lYP9eKU9lIYnNdS....KOzxfT4vI4eLosqLeMYFaMudsg23Dc8zXomp8+SFJ86++ZR9uLo9pc8f....V1okVp76Rxaj1foRq8nYjQ940l2+G20SikNp1KeQWYNwP+ekT2aR500CB...XYqVZI4HIs2HIyjjGMqI+zZSG7Xc7xXIfgyIF41RZiG27O...P2pRkjKLotvzZaHo914X44ayL9jY1S9J0Du8G10SjEuFNsAeiTYz+nuQ.A...nKU04mjyOs1UmVtqL7vuXal9Sl2+DuXsk248654whOUa59++lT+UwC+O...fEvZuWR9MI0qjjsk49noqIdu2sqWEKdLbZ04jxM+C...rvVcdI4lSKqOU6NxPq4UaSu5skgFdW0l2+6z0qiE9FN8ZqLMG+e...fEEpbNI0MlJWYR8Mx7Cds1TisijAOat6C86qjVWOQVXpZS0+4SUeytdH....7EPq8wop8lz9aRq8XY9U9z4d16gqRH.9WqZS2+ESpauqGB....eYzNdZ4MSp+1TsGOmXnmHSu+CVORFz0KiEFD.....XojV6jI0alj+tj7jY1AOVNxg1e8vY9tdZzsD.....XonVlM4+O16NIF47.MO89y6WDjrJoVRijJUkpE6YPOcsX2blogG5RqsZwpT2ZZB39x.PC3C9jAjuXa.ex.9fAguX.evWGX.ew.9hggsxL49l3pHE2WStkbIIy8j6jYxLiHiuWePVtVZURjTYlewxyuioxHh+Gzk2GFQjLJjmmR1A0Vw.792b3HLDPuJC.HIIIII0caARFifKPI6jEX.FZrqEeBMq5gokWF.PRRRRRp2PKHGG3R.6BJ6mwe8qDqevFU8vzxCC.HIIIII0KIojHmfjKCwdHhOkG88uXrtglupmlVZY..IIIIIodSkjLMAWlH2Kj8QyUctXsCOWUOLszndUO.IIIIIIUIJH3GQxODheEvug5MOPdfexmxcySG+CiOaUOPs3x..RRRRRR8xBBf2.he.Y9KIiOjWINXtu2rOd47Xwe0jyT0STKNL.fjjjjjj.HHhWG30IxeNT7A7PNT94+j9nb9uHd+67npdf56F+N.PRRRRRRe8x7ADbMx3HTD8ySl8fwe68dPUOK87w..RRRRRR5aVxiHxqSxw.FfXE6M9qu48p5YomM9Q.PRRRRRReyBdIH9WRveNIuEQyim6+mrIVH2Mqc76DPV0STe67c.fjjjjjjdVMKvv.mhrbyznbG7amZpHLDP6LC.HIIIIIomS4b.2D3zjwVXtZai+1aMtg.ZOY..IIIIII8cTNOD2hjyRTtMJK1LevXiFAkU8xzuiA.jjjjjjzhjrADiB44A1FkkahIm7lw5oUUuLY..IIIIIIs3aARFExAoH2AKTaijid8XsrPUOrdYF.PRRRRRRKUV.xwIiKRj6hVY+7mMwPwZnYUOrdQF.PRRRRRRK0ZQlSBbIhX2zpnO9Au7khUOXipdX8RL.fjjjjjjVdjTRvTjbYH2KIeJkqbvXsCOWUOsdA0q5AHIIIIIodDAE.uIvOBheEE7aHZt+be+zOk5wYh2cjmT0SralA.jjjjjjzxqf.3GRxaPvujn7CYANXtmebeLe4IhOdxYp5I1Mx..RRRRRRpZ7kg.9AjwO.xeA0hOfWn1gx89S6ixFGIV6zOtpmX2DC.HIIIIIopWDuFvqA4OmBdeJp+E49dy9YkM973su6Cq540MvuD.kjjjjjT6mLeHv0g3nTx.Tq99i+5adupdVcxL.fjjjjjjZm8XRtAjGGxMx7EeV72N1cp5Q0Ix..RRRRRRp8WxrDbCRNIjahmTtK96lb5HHq5o0ov..RRRRRRpyQlOA3l.mlH2LqbUaie8vSZHfucF.PRRRRRRcdxbdBtIYbVH2JsJ1B6YzwhMPYUOs1UF.PRRRRRRctxrAQLBYdNH1F0J2DiNwHw5oUUOs1MF.PRRRRRRc9RZRvnj4fjrCpUe.Zdqgi0xBU8zZWX..IIIIII0MYARFC3hTvNA5myO10hOglU8vpZF.PRRRRRRciZQlSPvEIK1MQQe7puzUhUOXipdXUEC.HIIIIIotWIkDLIvkgbODwmxCegKDqan4q5osby..RRRRRRp6WRRvTjbExx8QxmRtpyFqc34p5osbodUO.IIIIIIokbAAvOB3GRQwuDx0R13.4A+IeJqJOUrlwmspm3RMC.HIIIIIodGeYHf2.h2fH+ETxeCyEedt+eZerPiiEqc5GW0SbohA.jjjjjjTOp30Adcx7mC7WSs5GN26OtelY9CGq6tOrpW2hM+N.PRRRRRRB.xGPx0IhiPQzOqZ1CDq4dOnpW0hEC.HIIIIII86K4QPdCRNFEL.0ps23cG4tU8r9txOB.RRRRRRR+9BdIH9W.7mSxulVsNQt2exlnL2Eqc76DPV0S74guC.jjjjjjj9lMKI2jLOEQtYVw2e671WepH5rBAX..IIIIIIomJ4b.2Dhy.rEhZakcbqIhMPYUurmFF.PRRRRRR5YRNOYLBAmkR1FE4l48GejHZuCAX..IIIIIIomKYCHFExySxNXkqX.dqadyHnUUuruNF.PRRRRRR56lEHYLBFDXmjL.sF6ZwZYgpdX+9L.fjjjjjjzhgjVPNNAWDXWjY+7B+zqDq43Mq5oAF.PRRRRRRZwVKxbRfKSD6lL5iW6UtXr5AaTkix..RRRRRRRKMJAlhjq.4dI3SYgUd9XsCOWULl5UwKpjjjjjjTOfBf2D3GQD+Rx72P8l6O2+O8SoVb53cG4IKmiw..RRRRRRRKkBBfeHDuAvu.J+PZwAy89l8wb4wiOdxYVNlgA.jjjjjjjVN7kg.9AP7Cf7mST7A783P499I8Qw7GId+67nkxWdC.HIIIIIIsrKdMBdMh7ufj2mxU9E49ey9Yt4+73u8dOXI4UzuD.kjjjjjjpZ4CojaPDGkLGfhUru3u9l2aw7Uv2A.RRRRRRRUt3kof+k.+4P7VDMOdt+e5lXk4ti2Zr6rn7J36..IIIIIIo1LIyRvvjbRxbyTubG7tSNcDjOuOkF.PRRRRRRpcUlOgfaQxonH1BspuM9faNwySH.C.HIIIIII0tKy4AtEDmkH2JkwVX2iMZrAJeZeJL.fjjjjjjTGirADiPlmmH1FKzZSL8j2JVOs91djF.PRRRRRRpSSRSfwHxySxmRiV8GezTS9M8P7uB.RRRRRRRcZBVAv+TH9oD7qXU0WSt2e1+a75u7ohUOXiutGRwx7Dkjjjjjjzhm5.+4P9eJQq+m4926+7beu4a708KZ..IIIIIIoNdwqPDuGk7eGEw+U49+w+6+G+aX..IIIIIIotC0Hh+4j7eAYw+17X+3evu++QC.HIIIIII0UI9wDk+WxrwGke1a7m8U+TC.HIIIIII00I9Kf7+FV4J+04wXEfA.jjjjjjj5FUPv+QTV9ukY9Q+ru7GHIIIIIIotPwJIi0AE+7Lov..RRRRRRRcqB9Y.uGG9G9FF.PRRRRRRp6UcB92PyU7OqdUuDIIIIIIIsDJhUST9W36..IIIIIIotau.I+LC.HIIIIII086GY..IIIIIIotdwaZ..IIIIIIotdo+U.PRRRRRRpqWFoA.jjjjjjj51EbaC.HIIIIII0sKKmz..RRRRRRRc6hXBC.HIIIIII0UKmiRFw..RRRRRRRcyRNIEEW0..RRRRRRRcqRRH1JYKC.HIIIIII00JxqRleA+0Sb25U8VjjjjjjjzRfjDXaTOuXDzx2A.RRRRRRRcihbeDk+ewq7ZiCfuC.jjjjjjj59bAx3eGsJOVr5Aa.F.PRRRRRRpayjj4+NVUri3sl9we0Oz..RRRRRRRcKRFFh+WoU7+M+5Qu6u++IC.HIIIIII0oKylDwtf7+cVUyOigmd5HH+8+UL.fjjjjjjTGs7VTD+ePQw+O7nlmO9fom4q62x..RRRRRRRchJYZJXmP7oTTbPdmQlHBZ8m5W2..RRRRRRRcVFmH2N0hsPy7zrpZCGu6HO4a6AY..IIIIIIoNB4sHisAw1nUbZx52JV6vy8z9nM.fjjjjjjT6sqC4VHYGDKbFdzKOZrtgl+Y8Iw..RRRRRRRsaR.xq.wl.1EsJOGuwqOVr5Aa.S8b8TZ..IIIIIIo1EIIAWffMBE6gx7b7h+3Ih0b7lvjemdpM.fjjjjjjTUKojHOGAC.rWh5mmyeqoiOglvXKJuDF.PRRRRRRpxjsHhSQx.TVreJaLHL8si0xBK1uRF.PRRRRRRZ4VlMIhSPVzOEsN.0xKxnSdmX8zZo5kz..RRRRRRRKax4IiiRD8QlGhV4kXhIt2R4g+eEC.HIIIIIIsTKym.b3u7eweNL0hKy6Lx8ifxkqIX..IIIIIIokNyPxAoVzGMKOJY8qvtG9gwFV9N7+qX..IIIIIIoEeODx8AECPVdLpM+P7t28QQPVUCx..RRRRRRRKZx6QF6gfMBEGmWswU4ub5YpxC++JF.PRRRRRR56taC4tfbyzp7DzfqyGO4rAU+g+eEC.HIIIIII87aBJycRvloLOE+YwvwZlX1pdTecL.fjjjjjjzypLGEXaDEakfSyDE2JV+HOopm02DC.HIIIIII8zJYXJYqTisQT+L7CW0HwuXn4q5Y8zv..RRRRRRReSRfHGBhMSI6hn0Y4Ue8QiUOXipdZOKL.fjjjjjjzWmjjfKA4lHJ1MY44XpWchX8C1.lrpW2yLC.HIIIIII8GpjjAofAnUtWVQsywJGYpXMzDFup21yMC.HIIIIIIA.YKfyPICPD6iVMFjxaOc7trPUurECF.PRRRRRR83xEHiSRF8SQb.Z17B7am51QPqpdYKlL.fjjjjjj5MkYCfiQA8A4myKvE4ZicuX8cWG9+UL.fjjjjjj5wjyA7ETTzGjGlhhKw6Lx8ifxpdYKkL.fjjjjjj5MjLKEbPR5mxxivKuxKymN7CiMzce3+Ww..RRRRRRp6Vxif7.TD8SlGk4laH9n68vHHq5osbx..RRRRRRpa08A1KQN.QbbX9qx6emG2qc3+Ww..RRRRRRp6Rl2kL1MvFIKNA47Wm0N8LA8lG9+UL.fjjjjjj5NjLEvNofMSY4I4EhaDqYjYq5Y0tv..RRRRRRpyVliArCxXKTiSQQsaFu+HOopmU6FC.HIIIIIoNSI2jfsQlaiUT+zLesQh+lgmqpmU6JC.HIIIIIoNMWiL2BErCxVmkYd4Qi0Mz7U8nZ2Y..IIIIII09KAh7x.ahL1M0xyxq7ZiGqdvFvTU855HX..IIIIII09JII4B.aDp8Yrx7bTezIi0PSXhpdccTL.fjjjjjjZ+jYIvYAFfj8Q85mml2Zp3sYgpdZcpL.fjjjjjjZijKPYbZhneJh8SyFW.l91w66g+eWY..IIIIIIU8xrIvwIoen7f.Wfwl3tw5oUUOstEF.PRRRRRRUmLmGhiPD8QAGh5bIFd766g+K9L.fjjjjjjV9k4SH3PTR+TDGFpcYd2a9fHnrpmV2JC.HIIIIIokSOF3.PL.Q4QHW0PrqgeXrAO7eolA.jjjjjjzxgGPj6iRFfx3XL6bWk+969nHHq5g0qv..RRRRRRZITdWxXOTv.TVbBZ03Z7gSOiG9u7y..RRRRRRZovzj4toUtIpWdBlgaDe7jyT0ipWlA.jjjjjjzhoIfbGjrEpwIod8gi2cjmT0iRF.PRRRRRRKJxQHisAwVYEwoYt52J9fgmqpWk9cL.fjjjjjjd9kbChXKPtCZ17LL+qLRrtglupmk9Gy..RRRRRR5YSBPNDDahfcwBKbVdiWerX0C1.ltpWm9Sv..RRRRRR5oSRRvEgbSTV7YD4Y4E9wSDq43MgIq50ouEF.PRRRRRReaJIyySjCPYrWZV67b0QlJ9DZBiU0aSOkL.fjjjjjj9SHaAwogb.pUrOp2XPlc5aGeDKT0KSO6L.fjjjjjj9ijMg3DjE8CwAoVyKv6N9chfVU8xzyOC.HIIIIIouTlMHhiRD8QlGhV4EY5wuWrdO7uafA.jjjjjj50k4b.GlnnOfCSQbYdmQteDTV0SSKdL.fjjjjjTuqYH4yIoepmeAMpeE1yvOL1fG92Mx..RRRRRR8ZRdDQtOnX.xxixpleHdq69nHHq5ookNF.PRRRRRp2w8A1CAC.EGmXtqwGbmG6g+8FL.fjjjjjT2tLuCA6FxMRQdBdQtN+USNafG92Kw..RRRRRRculDXmDrYpmmjUDCGqYhYq5QopgA.jjjjjj51j4XDrMH1JAmlhZ2LdmQdRUOKUsL.fjjjjjT2hjaBrEhb6rP8y.0FIV6vyU0yRsGpSRIQUOCIIIIII8cv0HYyj4Ngxyvieowh0Mz7U8nT6k5.9+THIIIII0oIIg7xDrIJK1MEkmkId0Ih0OXiu7i9uzen5PX..IIIIIoNEIIvf.CPxdnUw44kFcxXMzDFupWmZiUmfG++2GCfhpdLRRRRRR5OkrEImEX.hXeT137Td6oi0xBU8xTmg5TxUoHuODuVUOFIIIIII8GKWfLNEQzGQb.p27B71Sc6HnUUuL0YoNEww.9OAv..RRRRRRsMxFjbbB5ih7yoLuHSLwci06g+54ScVXgiRshwIh+Cp5wHIIIIIobNfiPD8QIGl44R7QicuHnrpWl5rUmWZxQ4I+jiRl+qHhWupGjjjjjjTOojYIyCQP+PwW.0tL69lOH1fG9qEGA.4d9Y+GS8x+Wnj2k3K+YRRRRRRZYwiIX+Tx.D4QXtu+P7QW6gQPV0CScWpC.YsyBkamf+4.uY0NIIIIIIodBOfL2KEL.DGih4uJu2cdrG9qkJ+++u1e9E+jeAyy+SP9ugH99U4njjjjjj5Zk4cIhOifMRQwwY94uNe3zy3g+Zo1uK.PRMN3O8CHy+GAdK9p2c.RRRRRR56tRllB1IY4lYkbBpG2HVy3yV0yR8N9C979me1+zuG0a9OPY9eOQrZBJppgIIIIII0kXbhb6PrEZlmlUUa33cG4IU8nTum+Qeg+kG90dYZsx+NJi+aA9WCwJqfcIIIIII0gKuEYrMH1FkbZx52JV6vyU0qR8t9Z+F+OO0O5E4g0dah7+ZH9M.+YKy6RRRRRRpS00gbKjrChVmgG8xiFqan4q5QI8m7O4e4+m+GtR926A+JVnbc.qmj+RBe2.HIIIII8ORBPdEH2DTrKpUdVdkWa7X0C1npmlzW4OY.fuRtu27MnH9UTxeGA+Fx3eAAuzxw3jjjjjjZqkjDbAfMBwdnLOGu3XSDqglU8zj9i8sF..f7+AJ327C9QTu9OiR9mAw+JJ4WRD+Ph7UA9mPFq7o84SRpyQ98HhWDnVUuDIII0FIojHOGv..6kn94472Z53S7ve095Y9f87XrBdza7578p8prP7BTiuGKDeOhrfRC.HotLE7Q.+mAwOspmhjjjZGjsf3TDzOshCPYiAgoucrVVnpWlz2l5OqOfu7sxxzS.LwRvdjjZqj6+m9lPo+84URRpWWlMIhSPVzO0Zc.HuHSN4ch0SqpdZROsdlC.HIIIII06HmmLNJQzGYdHZkWhIl3dd3u5DY..IIIIIo+XY9DfCSVzOEbXlItLe7H2OBJq5oI87x..RRRRRR+NyPxAgnOJKOJY8qvtG9gwF7ve04y..RRRRRRvCgbePw.jkGiUM+P7V28QQPV0CSZwhA.jjjjjTOr7djwdHXiPww4UabU9KmdFO7WciL.fjjjjj58jbahbWTjahFkmjFbc93ImMvC+U2KC.HIIIIodISPYtSB1LsxSw2OFNduI7O4upmfA.jjjjjT2uLGEXaDEakfSyDE2JV+HOopmkzxIC.HIIIIotWICCwVHxsST+L7CW0HwuXn4q5YIUEL.fjjjjj5tj.QNDDalR1EqZgyvK85iEqdvFU8zjpRF.PRRRRRcGRRBtDjahnX2jkmiod0Ih0OXCXxhD5lyD..3QWIQTPTodcRUNC.HIIIIoNckjLHEL.sx8xJpcNV4HSEqglv3U81jZaX..IIIII0gJaAbFJY.hXezpwfTd6oi2kEp5kI0Nx..RRRRRpCSt.YbRxneJhCPylWfe6T2NBZU0KSpclA.jjjjjTmgLaPDGkf9g7y4E3hbswtWrdO7W5ogA.jjjjjTatbNJ4KHJ5iHOLE0tDuyH2OBJq5kI0Iw..RRRRRp8TxrTvAIoen7H7Rq7x7oC+vXCd3uzyCC.HIIIIo1KIOhLO.D8SlGk4laH9n68vHHq5oI0Iy..RRRRRpcw8A1KQN.shiyJl+p7d24wd3uzhCC.HIIIIoJVdGJiOCXijEmfb9qyZmdl.O7WZwjA.jjjjjT0HYJfcRAaln7j7BwMh0LxrU8rj5VY..IIIIIs7JywHX6jwVoFmhhZ2Ld+QdRUOKotcF.PRRRRRKORtIAaiL2F0qeZVn1HweyvyU0yRpWgA.jjjjjzRsqQlagB1AYqyxLu7nw5FZ9pdTR8ZL.fjjjjjV7k.QdYfMQF6lZ4Y4UdswiUOXCXppdcR8jL.fjjjjjV7jj.CRvFIqsGVYdNpO5jwZnILQUuNodZF.PRRRRRe2kYIvYAFfH1KQsAYgaMU71rPUOMI8kL.fjjjjj9NHWfLNEQzOQb.Z13Bvz2NVqG9K0tw..RRRRR5YWlMANNA8QV94.Wfwm3tw5oUUOMI80y..RRRRR5oWlyC4QHJ5iBND04R7qG+dQPYUOMI8My..RRRRR5aWlOgfCQI8SQsCC0tLa+lOH1fG9K0ov..RRRRR5axiAN.DCPTdDxUMD6Z3G5g+RcdL.fjjjjj957.xbe.CPYbLlctqxe+ceTDjU8vjzyGC.HIIIIoeO4cIi8PACPVbBZ03Z7gSOiG9K04y..RRRRRBfogbWj4lHJOIyvMhOdxYp5QIoEOF.PRRRRp21DPtCxXyTiSQTe33cG4IU8njzhOC.HIIII0KJyQfXaPrUVQbZlq9shOX34p5YIokNF.PRRRRpWRxMHxsPvNfENMO5kGMV2PyW0yRRK8L.fjjjjT2tDHxqPFalfcwBkmk230GKV8fMfop50IokIF.PRRRRpaURRvEgbSPwtIyywK7imHVywaBSV0qSRKyL.fjjjjT2mRx77D4.TF6kl0NOWcjohOglvXU81jTEw..RRRRRcMxVPbZHGfZE6i5MFjYm91wGwBU8xjT0y..RRRRRc7xlPbBxh9g3fTq4E3cG+NQPqpdYRp8gA.jjjjj5XkyCwwHh9HyCQq7hL832KVuG9Ko+wL.fjjjjTmlLmC3vDE8AbXJhKy6Lx8ifxpdZRp8kA.jjjjj5bLCvAIh9on7Hzn9UXOC+vXCd3uj91Y..IIIIo1cIOhH2GTL.kkGkUM+P7V28QQPV0SSRcNL.fjjjjT6q6CrGBF.JNNwbWiO3NO1C+kzyCC.HIIII0tIy6PvtgbiTjmfWjqye0jyF3g+R54mA.jjjjjZeLII6jfMS87jrhX3XMSLaUOJI0cv..RRRRRUsLGifsAwVoImluesaFuyHOopmkj5tX..IIIIopRxv.akH2NKT+LPsQhe6vyU0yRRcmL.fjjjjzxuqQxlofcPqVmkG+RiEqan4q5QIotaF.PRRRRZ4PRB4kofMRqhOihxyxXu5Dw5GrALYUuNI0Cv..RRRRRKkRRfAAFfj8PyhyyKM5jwZnILdUuNI0Cw..RRRRRKIxVjbVfAHh8QYiyS4smNVKKT0KSR8lL.fjjjjzhpbAHNID8SDGf5Mu.u8T2NBZU0KSR81L.fjjjjzhhrAIGmf9HxOmx7hLwD2MVuG9Ko1CF.PRRRR56jbNB9BH5mRNLyyk3iF6dQPYUuLIoeeF.PRRRR54Qxrj4gHnexxufXUWlceyGDavC+kT6IC.HIIII8r4wDreRFfBNByM2P7Q26gQPV0CSR5ahA.jjjjjd57.xbuTv.PbLJl+p7d24wd3uj5TX..IIIIouIYdWh3yHXiTq1wY94uNe3zy3g+RpSiA.jjjjj95TxzTvNgbyrh7DTOtQrlQlspmkjzyKC.HIIII8GZbxb6TK1BMySyppOb71i7jpdTRReWY..IIIII.HuEDakH1FshyPq52JV6vyU0qRRZwhA.jjjjTutqC4VHYGDKbFd3KOZrtglupGkjzhMC.HIIIodOI.4UfbSPwtnVdVdkWa7X0C1.lppWmjzRBC.HIIIodGIIAWffMBE6gx7b7hiMQrFZBST0qSRZIkA.jjjjT2ujRh7bDL.vdIpedN+slN9DZV0SSRZ4hA.jjjjT2qLaQDmhB5GJ1OMabAX5aGqkEp5oIIsby..RRRRp6SlMoHNNTzOksNH0yKxnSdmX8zppmljTUw..RRRRpKRNOYbThnOJyCwp3hL7D22C+kjL.fjjjj5Fj4S.NLQQeD7ELSbY93QteDTV0SSRpcgA.jjjjTmrYH4fPzGkkGkr9UXOC+vXCd3ujzeLC.HIIIoNOIOjH2GTL.Y4wXUyODu0ceTDjU8zjjZWY..IIII0AIuGYrGJYiTTbLdsFWi+xomwC+kj91Y..IIII09K41D4tnH2Dkkmf44F7wSNafG9KI8zx..RRRRpc1DPtCfsPq7T78igi0LwrU8njj5DY..IIII09IyQA1FQwVI4zzZE2LV6vyU0yRRpSlA.jjjjT6ijggXKD41IpeF9gqZj3WLz7U8rjj5FX..IIIIUsRfHGBhMSI6hUsvY3kd8whUOXipdZRRcSL.fjjjjpFIIvkfbiDEeFY44XpWchX8C1.lrpWmjTWGC.HIIIokakjLHv.Tj6ghZmmUNxTwZnILdUuMIotVF.PRRRRKSxV.mAneH1OYiAo4smNVKKT0KSRpWfA.jjjjzRrbAx3jjQ+TDGf4adA9sSc6HnUUuLIodIF.PRRRRKMxrAQbTB5GxOmWfKx0F6dw58veIopfA.jjjjzhrbNJ4KHJ5iHOLE0tDuyH2OBJq5kII0Ky..RRRRZwQxrTvAIoen7H7Rq7x7oC+vXCd3ujT6.C.HIIIouaRdDYd.H5mLOJyM2P7Q26gQPV0SSRR+NF.PRRRROutOvdIxAnUbbVw7Wk26NO1C+kjZOY..IIII8rIy6PTraJyMQtvIHyqyZmdl.O7WRpclA.jjjjzSmjo.1IIaFZcRdw3FwZlZ1pdVRR5oiA.jjjjz2rLGifsSFakZbJJpcy3cG4IU8rjjzyFC.HIIIoudI2jfsQlai50OMKTaj3uY34p5YIIomOF.PRRRR+wtFAalH2IYqyxLu7nw5FZ9pdTRR56FC.HIIIou7quuHuLvlnnXWPqywq7ZiGqdvFvTU85jjzh.C.HIII0KKIAFjfMRVaOrx7bTezIi0PSXhpdcRRZQjA.jjjj5EkYIvYof9Ii8QTaPV3VSEuMKT0SSRRKML.fjjjTOkbAx3TDQ+DwAnVyAYtotSrVO7WRpamA.jjjj5EjYSfiSPejkeNvEX7ItardZU0SSRRKOL.fjjjT2rLmGxiPTzGEbHpyk3WO98hfxpdZRRZ4kA.jjjj5Fk4SH3yA5Gp8EPsKy1u4ChM3g+RR8pL.fjjjT2kGCb.HFfn7H78egqv.W6Qd3ujjL.fjjjT2gGPl6CX.JiiwrycU96u6ihfrpGljjZOX..IIIoNZ4cIi8PACPVbBZ03Z7gSOiG9KIo+XF.PRRRpyzzPtKxbSDkmjY3FwGO4LU8njjT6KC.HIII0IIXbxbmjwloFmhn9vw6NxSp5YIIo1eF.PRRRpSPli.w1HisxJhSyb0uU7ACOWUOKII04v..RRRRsyRtAQtEB1Arvo4Qu7nw5FZ9pdVRRpyiA.jjjjZ2j.QdExXyDrKVn7r7Fu9XwpGrALUUuNII0gx..RRRRsKRRBtHQtQn3yHyywK7imHVywaBSV0qSRRc3L.fjjjT0qjLOOQN.kwdoYsyyUGYp3SnILVUuMII0kv..RRRRUlrEDmlf9onX+TuwfL6z2N9HVnpWljj59X..IIIokaY1jHNAYQ+PbPJZdAd2IuSDzppmljj5dY..IIIokM47jwQIi9IxCQq7hL832KVuG9KIokdF.PRRRZoVlyAbXhh9H3vTOtLuyH2OBJq5oIIodGF.PRRRZoyLjbPhneJJOBMpeE1yvOL1fG9KIokeF.PRRRZwVxiHx8QYw.P4QYkyODu0ceTDjU8zjjTuKC.HIIIsnIuOD6gfAfhiSs4tFu2cdrG9KIo1AF.PRRR56pLuCI6lhbiTTdBdQtN+USNafG9KIo1GF.PRRR542jjrSB1LqHOIqHFNVyDyV0iRRR5qiA.jjjjdVk4XDrMH1JvonVsaEuyHOopmkjjz2DC.HIII8zJYXfsRjamEpeFn1HwZGdtpdVRRROML.fjjjz2ju7Sw+UIXyTvNoUqyxieowh0Mz7U7xjjjdlX..IIIouNIIjWFXijEeFQ4YYrWchX8C1.lrpWmjjzyLC.HIII86KII37.ajj8PYw44kFcxXMzDFupWmjjzyMC.HIIIA.YKRNKv.PrOxFmmxaOcrVVnpWljjzhAC.HIIodb4BPbRH5mHN.0adAd6otcDzppWljjzhIC.HIIodTYCRNNA8QjeNk4EYhItardO7WRRcmL.fjjj5wjyA7EjQ+jbXlmKwGM18hfxpdYRRRKkL.fjjj5MjLKYdHB5mEJ+BVwptL65lOH1fG9KIodCF.PRRRc6dLI6GX.J3HL2bCwGcuGFAYUOLIIokSF.PRRRcmRd.j6kBFfHNFL+U48tyi8veII0qx..RRRp6Rl2kH1MIahUT63L+7WmOb5Y7veII0qy..RRRp6PxTDrKJXSTVdRdw3FwZFY1pdVRRRsKL.fjjj5zMNYtcJhs.bJJpcy38G4IU8njjjZ2X..III0gJuEDakH1FshyPq52JV6vyU0qRRRpckA.jjjTmkjqSlagfcPrvY3gu7nw5FZ9pdVRRRs6L.fjjjZ+k.QdYxbyPwtnddVdkWa7X0C1.lppWmjjTGAC.HIIo1WIIAWffMBE6gLOGu3XSDqglvDU85jjj5nX..III09IojHOGAC.rWh5mmyeqoiOglU8zjjj5TY..III09HyVDwonf9gh8SyFW.l91wZYgpdZRRRc5L.fjjjpdY1jBNNP+TVdPpmWjQm7Nw5oUUOMIIotEF.PRRRUnbdx3nDQeTlGhUEWjgG+9d3ujjzhOC.HIIokeY9DfCSTzGs3KX93x7wib+HnrpmljjT2JC.HIIokSy.b.H5mxxiRV+JrmgeXrAO7WRRZolA.jjjzRujGRj6CJFfh7nTatqxac2GEAYUOMIIodEF.PRRRKgx6QF6AX.xhiyq03Z7WN8Ld3ujjzxOC.HIIoEeI2FxcA4lHJOAyxM3imb1.O7WRRppX..IIIsXZBH2AvVnLOEOLFN9GlX1pdTRRRx..RRRZwPliBrMhhsRxoo0JtYr1gmqpmkjjj9cL.fjjj9t3FjwVIxsST+L7CW0HwuXn4q5QIIIo+wL.fjjjd1j.jCQDalVrKV0BmgW50GKV8fMp5oIIIo+zL.fjjjd5jj.WBxMRYwmQsxywTu5Dw5GrALYUuNIII8sv..RRR5aSIICBL.E4dnn14YkiLUrFZBiW0aSRRROkL.fjjj9SHaAbFf9gX+jMFjl2d5XsrPUuLIII8ry..RRR5ORt.YbRxneJhCv7Mu.+1otcDzppWljjjd9Y..III8kxrAQbTB5GxOmWfKx0F6dw58veIIotAF.PRRpmWNGIGFJ5mHOLE0tDuyH2OBJq5kIIIoEOF.PRRpWUxrTvAIoexxivKuxKymN7CiM3g+RRRciL.fjjTuljGA49IiAHyixbyMDez8dXDjU8zjjjzRGC.HII0639.6kHGfEhiyJl+p7d24wd3ujjTuAC.HII0sKy6PTraJyMQtvIHyqyZmdl.O7WRRpWhA.jjj5VkLEvNIYyPqSxKF2HVyTyV0yRRRRUCC.HII0sIywHX6jwVoFmhhZ2Ld2QdRUOKIIIUsL.fjjT2hjaRvVIxsQs5mgEpMR72L7bU8rjjjT6AC.HII046ZDrYhbmzp7LLyKMVrtglupGkjjjZuX..IIoNQIPlWFXSTuXWPqywq7ZiGqdvFvjU85jjjTaHC.HII0IIIAFjfMB01CqLOG0GcxXMzDlnpWmjjjZiY..IIoNAYVBbVf9Ih8QTaPV3VSEuMKT0SSRRRcFL.fjjTasbAx3TDQ+DwAnVyAYtotSrVO7WRRROaL.fjjT6nLaRvw.5mr7yAt.iOwci0SqpdZRRRpyjA.jjjZmj47PdDhh9njCw2iKwud76EAkU8zjjjTmMC.HII0NHymPvmCzOT6KfZWlceyGDavC+kjjzhCC.HIIUsdLvAnH5GJOJe+W3J7u9ZOLBxpdXRRRp6hA.jjjpFOfL2Gv.TFGiYm6p72e2G4g+RRRZohA.jjjVNk4cgXOTv.jEmfVMtFe3zy3g+RRRZolA.jjjVdLMj6BxMQTdRlgaDe7jyT0iRRRR8NL.fjjzRqwIxcPYrEpwoHpOb7ti7jpdTRRRp2iA.jjjVJj4HPrMH1JshSSV+VwGL7bU8rjjjTuKC.HIIsXJ4Fj4VHX6DKbFdzKOZrtglupmkjjjjA.jjj9tJAh7JjwlIXWzp7r7Fu9XwpGrALUUuNIIII.C.HII87KIAtHjaDJ9Lx7b7B+3Ih0b7lvjU85jjjj9CX..IIomckj44IxAnL1KMqcdt5HSEeBMgwp5sIIII80x..RRRO0xVPbZR5mZE6m5MFjYm91wGwBU8xjjjj91X..IIouMY1jHNAYQ+PbPp07BL5j2IVOsp5oIIII8zx..RRR+IkySFGkL5mHODsxKxzieOO7WRRRchL.fjjzerLmC3vDE8QvgodbYdmQteDTV0SSRRR54kA.jjj9clgjCRD8SQ4QnQ8qvdF9gwF7veIII04y..RRRvCgb+PQ+jkGiUN+P7V28QQPV0CSRRRZwhA.jjTOr7dTF6kBF.JNNwbWiO3NO1C+kjjT2HC.HIodOYdGfcQjah5kmfWjqye0jyF3g+RRRp6kA.jjTujIIYmDrYpmmjUDCGqYhYq5QIIIIsbv..RRpGPNJv1gXq.mhZ0tU7Ni7jpdURRRRKmL.fjj5dkLLvVIxsSrhSSyhQi0N7bU8rjjjjpBF.PRRcWR.xqRDalB1IsZcVd7KMVrtglupmljjjTUx..RRp6PRB4kA1HEE6lr7bL1qNQr9Aa.SV0qSRRRpxY..II0YKII37.ajj8PYw44EFcxXMzDFupWmjjjTaCC.HIoNTYKRNKv.PrOxFmmxaOcrVVnpWljjjT6HC.HIoNL4BjwIIh9IhCv7Mu.+1otcDzppWljjjT6LC.HIoNDYCRNNA8QY94TjWjIl3tw58veIIIomFF.PRRs4x4.9BxneRNLyyk3iF6dQPYUuLIIIoNIF.PRRsmRlkH+bB5mFkGgUrpKytt4ChM3g+RRRROOL.fjjZ27XR1Ov..GgmL2P7Q26gQPV0CSRRRpSlA.jjT6gjG.4dofAHhiAyeUdu67XO7WRRRZwgA.jjT0Jy6RD6ljMwJpcble9qyGN8Ld3ujjjzhKC.HIopQxTDrKJXSTVdRdw3FwZFY1pdVRRRRcqL.fjjVtMNYtcJhs.bJJpcy38G4IU8njjjj51Y..IIsLIuEDakH1FshyPq52JV6vyU0qRRRRpWgA.jjzRqjqC4lA1IwBmgG9xiFqan4q5YIIII0qw..RRZwWBD4kIyMCE6hZ4Y4UdswiUOXCXppdcRRRR8jL.fjjV7jjDbAB1HTrGx7b7hiMQrFZBST0qSRRRpmlA.jjz2cIkD44HY.B1KQ8yy4u0zwmPypdZRRRR5KY..II87KyVDwo.5mnX+T13BTN8si0xBU8zjjjjzeHC.HIomcY1jBNNP+TVdPlKuHOXx6DqmVU8zjjjjzWOC.HIomA47PbDhneJyCwphKxvieeO7WRRRp8mA.jjz2tLeB++1d2c6Xk2kgwguedW.1BhlhIVHN1DMQSMsFMFRz5GogfQSbCciZ3vP21M6gQ8jPcPrzJ0VJUjHRCRsj1BEA5T9tR6fLNyvLqG2vXhIUGJet.mqqCf2bu0ax+e48+ZkbfTC+pz4.oF8V46b5OnpLdROM..fOZD...VIWMIuRRMcFO9foWywxKcpYqm1A+A.f62H...7g0Y1T8KmLryLzGLil+syW+uckpROomF..vMGA..f+C8kSWuTR1Y5gCkMs3Ixicwq5f+..v8+D...R5boj9ER5ckZ7ql4xIy2+7yUwA+A.f+eg...r514R5eaRd1LtOblsNU8CO2bS5QA..b6m...rZT2uaRdtTC6Nc9yY40d5ZamZ9I8r...tyQ...Vc4joqcmpe9TKcj7o+jyTewiuvjdT...24I...qnd9jZoI8JtkzII8wSU+ljrmr1kdsrwO0YpG+nKlbwI73...taQ...VQ8kSmERUS5gbiqSmj2Lo+0Y7vKlQi+K4rOz4pcbzESN+jdc...2kI...qjk5KmQ08a2M9wI40Skclp2aFF85YcybgZq4ZImcRuM..fIDA..XkLrz6lZcyl+0GR+83eF.8xI4HIY5z09Ru3Qy3KcwZa496qv...vsEB..vJYCW5RYtsbrj5IRkMNomy+c8RI0qltlNqY3UxbK9FY6W3RUkkmzKC..3dGB..vJn1ZtVu25fYn+dI08VA.5dwT0ASkoS26OqOuQNwLWt1gC9C..7gI...WOO3R6KKrlSjjOeRFMomSROe5bfjgoS0GHCidy7Dy79UkwS5kA..buKA..35Y3BuSxVd1z0WJUdjI1N5LWR98oyzIi+i4Srt2J+xSMa8zN3O..v0m...bcTaMWq2W9EoySlpe3j5icWc.ctRRuuz0NyPevrv7GOe2KOaUouqtC..f6qI...eTrmyNS19l+4ICSkjuVt6bU.d+zYuo5clkpCk0tvamu0682cve..faF2i+WZE.26n+SaY8YggmJi6eVRdzbm5cnc+doF9cYbuqrlkOT1P9q4qd94p3f+...27D..fa.89djGJ0x+3Lt+ooxilameI.ctPR1SpdWo6Cm0Wmr15Ym611yG..XUMA..3FTu+o1TVd4mLc9Iox2HodfasGXelT44y3Z2YTNbFFNc8Mm4ebaZt...jDA..3lRu+odvrb+UR2+nT8SkTetbi96pRmSmJ6NY7ykQq4HYgQyTa6TyemYw...q1I...2j5NC4OL0Vx3kerz01S5uc55wSkMl+muesmOoNZ59Ey35kSs7qkqtwyT+fiuvc0wC..rpi...bKp6LJuvTaNqMelLZoOa55Kjt1bpdSoqOdpd4j5xI4cxPNVVJmNqc3TYcO7EpsdnqMo2O..vpCB..vsQ8yj0lu7TaLWa7Fx5pGHKMrtzWqSMd9zCWIm6bePsir3jdm............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................7u8OAXn3bJYtZGQF.....IUjSD4pPfIH" ],
+                    "embed": 1,
+                    "id": "obj-75",
+                    "maxclass": "fpic",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "jit_matrix" ],
+                    "patching_rect": [ 732.0, 384.0, 45.0, 48.5 ],
+                    "pic": "Macintosh HD:/Users/borghesi/Downloads/yellow-arrow-right-2.png"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Medium",
+                    "fontsize": 20.0,
+                    "id": "obj-74",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 797.0, 338.0, 84.0, 30.0 ],
+                    "text": "Playing"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Helvetica Neue Medium",
+                    "fontsize": 20.0,
+                    "id": "obj-73",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 341.5, 343.0, 84.0, 30.0 ],
+                    "text": "Training"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-68",
+                    "maxclass": "newobj",
+                    "numinlets": 6,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 1468.0, 620.0, 99.0, 22.0 ],
+                    "text": "scale 0. 1. 0.2 1."
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-67",
+                    "maxclass": "newobj",
+                    "numinlets": 6,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 995.0, 620.0, 114.0, 22.0 ],
+                    "text": "scale 0. 1. 40. 500."
+                }
+            },
+            {
+                "box": {
+                    "bubble": 1,
+                    "bubblepoint": 0.0,
+                    "bubbleside": 2,
+                    "fontsize": 18.0,
+                    "id": "obj-63",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 493.0, 391.0, 78.0, 46.0 ],
+                    "text": "validate"
+                }
+            },
+            {
+                "box": {
+                    "contdata": 1,
+                    "id": "obj-62",
+                    "maxclass": "multislider",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 605.0, 441.0, 56.0, 86.0 ],
+                    "setminmax": [ 0.0, 1.0 ],
+                    "setstyle": 1,
+                    "size": 3
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-44",
+                    "maxclass": "button",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "bang" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 492.0, 442.0, 42.0, 42.0 ]
+                }
+            },
+            {
+                "box": {
+                    "bubble": 1,
+                    "bubblepoint": 0.0,
+                    "bubbleside": 2,
+                    "fontsize": 18.0,
+                    "id": "obj-35",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 618.0, 391.0, 112.0, 46.0 ],
+                    "text": "played input"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-29",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "bang", "bang" ],
+                    "patching_rect": [ 186.0, 574.0, 154.0, 22.0 ],
+                    "text": "t b b"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-16",
+                    "maxclass": "newobj",
+                    "numinlets": 2,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "" ],
+                    "patching_rect": [ 186.0, 604.0, 43.0, 22.0 ],
+                    "text": "zl reg"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-15",
+                    "maxclass": "newobj",
+                    "numinlets": 2,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "" ],
+                    "patching_rect": [ 321.0, 604.0, 43.0, 22.0 ],
+                    "text": "zl reg"
+                }
+            },
+            {
+                "box": {
+                    "bubble": 1,
+                    "bubblepoint": 0.0,
+                    "bubbleside": 2,
+                    "fontsize": 18.0,
+                    "id": "obj-5",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 224.0, 391.0, 116.0, 46.0 ],
+                    "text": "trained input"
+                }
+            },
+            {
+                "box": {
+                    "contdata": 1,
+                    "id": "obj-7",
+                    "maxclass": "multislider",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 213.0, 441.0, 56.0, 86.0 ],
+                    "setminmax": [ 0.0, 1.0 ],
+                    "setstyle": 1,
+                    "size": 3
+                }
+            },
             {
                 "box": {
                     "bgmode": 0,
@@ -18,7 +297,27 @@
                     "clickthrough": 0,
                     "enablehscroll": 0,
                     "enablevscroll": 0,
-                    "id": "obj-35",
+                    "id": "obj-27",
+                    "lockeddragscroll": 0,
+                    "lockedsize": 0,
+                    "maxclass": "bpatcher",
+                    "name": "gst.mc.output.maxpat",
+                    "numinlets": 2,
+                    "numoutlets": 0,
+                    "offset": [ 0.0, 0.0 ],
+                    "patching_rect": [ 1002.0, 886.0, 184.0, 85.0 ],
+                    "varname": "_gstmcoutput",
+                    "viewvisibility": 1
+                }
+            },
+            {
+                "box": {
+                    "bgmode": 0,
+                    "border": 1,
+                    "clickthrough": 0,
+                    "enablehscroll": 0,
+                    "enablevscroll": 0,
+                    "id": "obj-8",
                     "lockeddragscroll": 0,
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
@@ -27,74 +326,33 @@
                     "numoutlets": 5,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal", "multichannelsignal", "", "", "" ],
-                    "patching_rect": [ 959.0, 600.0, 262.0, 149.0 ],
+                    "patching_rect": [ 1002.0, 683.0, 262.0, 149.0 ],
                     "varname": "_gst.synth.FM",
                     "viewvisibility": 1
                 }
             },
             {
                 "box": {
-                    "bgmode": 0,
-                    "border": 1,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-31",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "gst.mc.output.maxpat",
-                    "numinlets": 2,
-                    "numoutlets": 0,
-                    "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 959.0, 811.0, 184.0, 85.0 ],
-                    "varname": "_gstmcoutput",
-                    "viewvisibility": 1
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 10.0,
-                    "id": "obj-30",
+                    "fontsize": 8.0,
+                    "id": "obj-24",
                     "maxclass": "newobj",
-                    "numinlets": 6,
+                    "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 200.0, 292.0, 100.0, 20.0 ],
-                    "text": "scale -1. 1. 0. 1."
+                    "patching_rect": [ 714.0, 747.0, 39.0, 17.0 ],
+                    "text": "deferlow"
                 }
             },
             {
                 "box": {
-                    "id": "obj-25",
+                    "fontsize": 8.0,
+                    "id": "obj-26",
                     "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 3,
-                    "outlettype": [ "bang", "bang", "int" ],
-                    "patching_rect": [ 398.0, 404.0, 40.0, 22.0 ],
-                    "text": "uzi 2"
-                }
-            },
-            {
-                "box": {
-                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
-                    "bgmode": 2,
-                    "border": 1,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-2",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "gst.riot-comote.maxpat",
-                    "numinlets": 4,
-                    "numoutlets": 5,
-                    "offset": [ 0.0, 0.0 ],
-                    "outlettype": [ "", "", "", "", "" ],
-                    "patching_rect": [ 201.0, 8.54269452539063, 339.0, 144.0 ],
-                    "varname": "in.comote",
-                    "viewvisibility": 1
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 714.0, 720.0, 121.0, 17.0 ],
+                    "text": "loadmess resizetowindowrect 4"
                 }
             },
             {
@@ -106,11 +364,11 @@
                     "orientation": 1,
                     "outlettype": [ "", "float" ],
                     "parameter_enable": 1,
-                    "patching_rect": [ 354.0, 496.0, 102.0, 41.0 ],
+                    "patching_rect": [ 500.0, 663.0, 102.0, 41.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_exponent": 2.0,
-                            "parameter_longname": "regularization",
+                            "parameter_longname": "regularization[1]",
                             "parameter_mmax": 1.0,
                             "parameter_modmode": 3,
                             "parameter_shortname": "regularization",
@@ -128,18 +386,18 @@
                     "numinlets": 6,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 1210.0, 528.0, 94.0, 22.0 ],
+                    "patching_rect": [ 1350.0, 620.0, 94.0, 22.0 ],
                     "text": "scale 0. 1. 1 10"
                 }
             },
             {
                 "box": {
-                    "id": "obj-16",
+                    "id": "obj-11",
                     "maxclass": "newobj",
                     "numinlets": 6,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 1085.7948608398438, 528.0, 97.0, 22.0 ],
+                    "patching_rect": [ 1232.0, 620.0, 97.0, 22.0 ],
                     "text": "scale 0. 1. 1. 10"
                 }
             },
@@ -150,216 +408,168 @@
                     "numinlets": 6,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 959.0, 528.0, 114.0, 22.0 ],
+                    "patching_rect": [ 1114.0, 620.0, 114.0, 22.0 ],
                     "text": "scale 0. 1. 40. 500."
                 }
             },
             {
                 "box": {
-                    "id": "obj-11",
+                    "id": "obj-20",
                     "maxclass": "newobj",
                     "numinlets": 1,
-                    "numoutlets": 3,
-                    "outlettype": [ "float", "float", "float" ],
-                    "patching_rect": [ 959.0, 480.0, 272.5897216796875, 22.0 ],
-                    "text": "unpack f f f"
+                    "numoutlets": 5,
+                    "outlettype": [ "float", "float", "float", "float", "float" ],
+                    "patching_rect": [ 995.0, 587.0, 492.179443359375, 22.0 ],
+                    "text": "unpack f f f f f"
                 }
             },
             {
                 "box": {
-                    "id": "obj-1",
+                    "id": "obj-21",
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 469.0, 496.0, 77.0, 22.0 ],
-                    "text": "loadmess 3"
+                    "patching_rect": [ 625.0, 622.0, 77.0, 22.0 ],
+                    "text": "loadmess 5"
                 }
             },
             {
                 "box": {
                     "bubble": 1,
+                    "bubblepoint": 0.0,
                     "bubbleside": 2,
                     "fontsize": 18.0,
-                    "id": "obj-3",
+                    "id": "obj-22",
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 665.0, 325.0, 142.0, 46.0 ],
+                    "patching_rect": [ 360.0, 391.0, 126.0, 46.0 ],
                     "text": "trained output"
                 }
             },
             {
                 "box": {
                     "contdata": 1,
-                    "id": "obj-5",
+                    "id": "obj-23",
                     "maxclass": "multislider",
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 685.0, 373.0, 92.0, 84.0 ],
+                    "patching_rect": [ 349.0, 441.0, 92.0, 84.0 ],
                     "setminmax": [ 0.0, 1.0 ],
                     "setstyle": 1,
-                    "size": 3
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-34",
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 1,
-                    "outlettype": [ "" ],
-                    "patching_rect": [ 248.0, 510.0, 70.0, 22.0 ],
-                    "text": "loadmess 0"
+                    "size": 5
                 }
             },
             {
                 "box": {
                     "bubble": 1,
+                    "bubblepoint": 0.0,
                     "bubbleside": 2,
                     "fontsize": 18.0,
-                    "id": "obj-33",
+                    "id": "obj-25",
+                    "linecount": 2,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 305.5, 305.0, 225.0, 46.0 ],
-                    "text": "select examples (min 2)"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-32",
-                    "maxclass": "button",
-                    "numinlets": 1,
-                    "numoutlets": 1,
-                    "outlettype": [ "bang" ],
-                    "parameter_enable": 0,
-                    "patching_rect": [ 398.0, 358.0, 40.0, 40.0 ]
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-29",
-                    "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "outlettype": [ "int" ],
-                    "patching_rect": [ 142.0, 348.0, 33.0, 22.0 ],
-                    "text": "+ 1"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-28",
-                    "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 2,
-                    "outlettype": [ "", "" ],
-                    "patching_rect": [ 142.0, 386.0, 76.0, 22.0 ],
-                    "text": "gate 2 1"
-                }
-            },
-            {
-                "box": {
-                    "bubble": 1,
-                    "bubbleside": 2,
-                    "fontsize": 18.0,
-                    "id": "obj-26",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 677.0, 703.0, 142.0, 46.0 ],
-                    "text": "inferred output"
-                }
-            },
-            {
-                "box": {
-                    "bubble": 1,
-                    "bubbleside": 2,
-                    "fontsize": 18.0,
-                    "id": "obj-24",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 654.0, 124.0, 142.0, 46.0 ],
-                    "text": "trained input"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-22",
-                    "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 2,
-                    "outlettype": [ "", "" ],
-                    "patching_rect": [ 177.0, 435.0, 41.0, 22.0 ],
-                    "text": "zl reg"
+                    "patching_rect": [ 945.0, 375.0, 149.0, 66.0 ],
+                    "text": "inferred output\nbased on likeliest"
                 }
             },
             {
                 "box": {
                     "contdata": 1,
-                    "id": "obj-21",
+                    "id": "obj-31",
                     "maxclass": "multislider",
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 695.0, 763.0, 92.0, 84.0 ],
+                    "patching_rect": [ 945.0, 441.0, 92.0, 84.0 ],
                     "setminmax": [ 0.0, 1.0 ],
                     "setstyle": 1,
-                    "size": 3
+                    "size": 5
                 }
             },
             {
                 "box": {
-                    "id": "obj-37",
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 2,
-                    "outlettype": [ "bang", "" ],
-                    "patching_rect": [ 177.0, 461.0, 29.5, 22.0 ],
-                    "text": "t b l"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-27",
+                    "id": "obj-32",
                     "maxclass": "number",
                     "minimum": 1,
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 469.0, 528.0, 50.0, 22.0 ]
+                    "patching_rect": [ 625.0, 651.0, 50.0, 22.0 ]
                 }
             },
             {
                 "box": {
-                    "id": "obj-23",
+                    "id": "obj-33",
+                    "linecount": 2,
                     "maxclass": "message",
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 469.0, 556.0, 109.0, 22.0 ],
-                    "text": "gaussians $1, train"
+                    "patching_rect": [ 625.0, 678.0, 139.0, 35.0 ],
+                    "text": "likelihoodwindow $1, train"
                 }
             },
             {
                 "box": {
-                    "contdata": 1,
-                    "id": "obj-7",
-                    "maxclass": "multislider",
-                    "numinlets": 1,
-                    "numoutlets": 2,
-                    "outlettype": [ "", "" ],
-                    "parameter_enable": 0,
-                    "patching_rect": [ 665.0, 179.0, 131.0, 96.0 ],
-                    "setminmax": [ 0.0, 1.0 ],
-                    "setstyle": 1,
-                    "size": 10
+                    "bgmode": 0,
+                    "border": 1,
+                    "clickthrough": 0,
+                    "enablehscroll": 0,
+                    "enablevscroll": 0,
+                    "id": "obj-49",
+                    "lockeddragscroll": 0,
+                    "lockedsize": 0,
+                    "maxclass": "bpatcher",
+                    "name": "gst.regression.gmr.maxpat",
+                    "numinlets": 9,
+                    "numoutlets": 4,
+                    "offset": [ 0.0, 0.0 ],
+                    "outlettype": [ "", "", "", "" ],
+                    "patching_rect": [ 186.0, 720.0, 520.7142857142857, 249.0 ],
+                    "varname": "gst.regression.gmr",
+                    "viewvisibility": 1
+                }
+            },
+            {
+                "box": {
+                    "fontsize": 10.0,
+                    "id": "obj-30",
+                    "maxclass": "newobj",
+                    "numinlets": 6,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 214.0, 292.0, 100.0, 20.0 ],
+                    "text": "scale -10. 10. 0. 1."
+                }
+            },
+            {
+                "box": {
+                    "bgcolor": [ 0.6, 0.678431, 0.756863, 0.0 ],
+                    "bgmode": 2,
+                    "border": 1,
+                    "clickthrough": 0,
+                    "enablehscroll": 0,
+                    "enablevscroll": 0,
+                    "id": "obj-2",
+                    "lockeddragscroll": 0,
+                    "lockedsize": 0,
+                    "maxclass": "bpatcher",
+                    "name": "gst.riot-comote.maxpat",
+                    "numinlets": 4,
+                    "numoutlets": 6,
+                    "offset": [ 0.0, 0.0 ],
+                    "outlettype": [ "", "", "", "", "", "" ],
+                    "patching_rect": [ 214.0, 12.0, 339.0, 144.0 ],
+                    "varname": "in.comote",
+                    "viewvisibility": 1
                 }
             },
             {
@@ -432,18 +642,6 @@
             },
             {
                 "box": {
-                    "fontsize": 10.0,
-                    "id": "obj-20",
-                    "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 2,
-                    "outlettype": [ "", "" ],
-                    "patching_rect": [ 177.0, 506.0, 41.0, 20.0 ],
-                    "text": "zl reg"
-                }
-            },
-            {
-                "box": {
                     "bgcolor": [ 0.819608, 0.819608, 0.819608, 0.0 ],
                     "bgmode": 2,
                     "border": 1,
@@ -459,40 +657,45 @@
                     "numoutlets": 2,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "", "" ],
-                    "patching_rect": [ 201.0, 165.0, 133.73121643066406, 116.319091796875 ],
+                    "patching_rect": [ 214.0, 168.0, 140.0, 115.0 ],
                     "varname": "gst.orientation",
                     "viewvisibility": 1
                 }
             },
             {
                 "box": {
-                    "bgmode": 0,
-                    "border": 1,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-8",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "gst.regression.gmr.maxpat",
-                    "numinlets": 9,
-                    "numoutlets": 3,
-                    "offset": [ 0.0, 0.0 ],
-                    "outlettype": [ "", "", "" ],
-                    "patching_rect": [ 142.0, 543.0, 302.0, 181.0 ],
-                    "varname": "gst.regression.gmr",
-                    "viewvisibility": 1
+                    "angle": 270.0,
+                    "background": 1,
+                    "bgcolor": [ 0.172137149796092, 0.172137100044002, 0.172137113045018, 0.0 ],
+                    "border": 2,
+                    "bordercolor": [ 0.847058823529412, 0.6, 0.164705882352941, 1.0 ],
+                    "id": "obj-72",
+                    "maxclass": "panel",
+                    "mode": 0,
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 592.0, 332.0, 507.0, 231.0 ],
+                    "proportion": 0.5
+                }
+            },
+            {
+                "box": {
+                    "angle": 270.0,
+                    "background": 1,
+                    "bgcolor": [ 0.172137149796092, 0.172137100044002, 0.172137113045018, 0.0 ],
+                    "border": 2,
+                    "bordercolor": [ 0.847058823529412, 0.6, 0.164705882352941, 1.0 ],
+                    "id": "obj-71",
+                    "maxclass": "panel",
+                    "mode": 0,
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 201.0, 332.0, 385.0, 230.0 ],
+                    "proportion": 0.5
                 }
             }
         ],
         "lines": [
-            {
-                "patchline": {
-                    "destination": [ "obj-27", 0 ],
-                    "source": [ "obj-1", 0 ]
-                }
-            },
             {
                 "patchline": {
                     "destination": [ "obj-13", 0 ],
@@ -501,20 +704,8 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-14", 0 ],
+                    "destination": [ "obj-8", 3 ],
                     "source": [ "obj-11", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-16", 0 ],
-                    "source": [ "obj-11", 1 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-17", 0 ],
-                    "source": [ "obj-11", 2 ]
                 }
             },
             {
@@ -531,41 +722,38 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-35", 2 ],
+                    "destination": [ "obj-8", 2 ],
                     "source": [ "obj-14", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-35", 3 ],
+                    "destination": [ "obj-49", 1 ],
+                    "source": [ "obj-15", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-49", 0 ],
                     "source": [ "obj-16", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-35", 4 ],
+                    "destination": [ "obj-8", 4 ],
                     "source": [ "obj-17", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-29", 0 ],
-                    "midpoints": [ 19.5, 293.4878537666016, 151.5, 293.4878537666016 ],
-                    "order": 0,
+                    "destination": [ "obj-49", 2 ],
+                    "midpoints": [ 19.5, 692.5581662666016, 320.92857142857144, 692.5581662666016 ],
                     "source": [ "obj-18", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-8", 2 ],
-                    "midpoints": [ 19.5, 293.1753537666016, 222.25, 293.1753537666016 ],
-                    "order": 1,
-                    "source": [ "obj-18", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-8", 6 ],
+                    "destination": [ "obj-49", 6 ],
                     "source": [ "obj-19", 0 ]
                 }
             },
@@ -583,108 +771,123 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-8", 1 ],
+                    "destination": [ "obj-11", 0 ],
+                    "source": [ "obj-20", 2 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-14", 0 ],
+                    "source": [ "obj-20", 1 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-17", 0 ],
+                    "source": [ "obj-20", 3 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-67", 0 ],
                     "source": [ "obj-20", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-11", 0 ],
+                    "destination": [ "obj-68", 0 ],
+                    "source": [ "obj-20", 4 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-32", 0 ],
                     "source": [ "obj-21", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-37", 0 ],
-                    "source": [ "obj-22", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-8", 7 ],
+                    "destination": [ "obj-15", 1 ],
                     "source": [ "obj-23", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-22", 0 ],
-                    "midpoints": [ 407.5, 431.53515625, 186.5, 431.53515625 ],
-                    "source": [ "obj-25", 0 ]
+                    "destination": [ "obj-49", 8 ],
+                    "source": [ "obj-24", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-23", 0 ],
-                    "source": [ "obj-27", 0 ]
+                    "destination": [ "obj-24", 0 ],
+                    "source": [ "obj-26", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-22", 1 ],
-                    "source": [ "obj-28", 1 ]
+                    "destination": [ "obj-15", 0 ],
+                    "source": [ "obj-29", 1 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-8", 0 ],
-                    "source": [ "obj-28", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-28", 0 ],
+                    "destination": [ "obj-16", 0 ],
                     "source": [ "obj-29", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-28", 1 ],
+                    "destination": [ "obj-20", 0 ],
+                    "midpoints": [ 787.5, 570.15625, 1004.5, 570.15625 ],
+                    "source": [ "obj-3", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-62", 0 ],
+                    "midpoints": [ 223.5, 318.4921875, 614.5, 318.4921875 ],
+                    "order": 0,
                     "source": [ "obj-30", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-25", 0 ],
+                    "destination": [ "obj-7", 0 ],
+                    "order": 1,
+                    "source": [ "obj-30", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-33", 0 ],
                     "source": [ "obj-32", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-8", 3 ],
-                    "source": [ "obj-34", 0 ]
+                    "destination": [ "obj-49", 7 ],
+                    "source": [ "obj-33", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-29", 0 ],
+                    "midpoints": [ 501.5, 569.96484375, 195.5, 569.96484375 ],
+                    "source": [ "obj-44", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-3", 0 ],
+                    "midpoints": [ 697.2142857142856, 979.0, 741.8571428571428, 979.0, 741.8571428571428, 382.0, 787.5, 382.0 ],
+                    "source": [ "obj-49", 3 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-31", 0 ],
-                    "source": [ "obj-35", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-20", 0 ],
-                    "source": [ "obj-37", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-8", 0 ],
-                    "source": [ "obj-37", 1 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-11", 0 ],
-                    "order": 0,
-                    "source": [ "obj-5", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-20", 1 ],
-                    "midpoints": [ 694.5, 480.2734375, 208.5, 480.2734375 ],
-                    "order": 1,
-                    "source": [ "obj-5", 0 ]
+                    "midpoints": [ 529.9761904761904, 989.62890625, 934.5818452380952, 989.62890625, 934.5818452380952, 386.2734375, 954.5, 386.2734375 ],
+                    "source": [ "obj-49", 2 ]
                 }
             },
             {
@@ -695,23 +898,33 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-28", 1 ],
-                    "midpoints": [ 674.5, 307.26171875, 208.5, 307.26171875 ],
-                    "order": 1,
+                    "destination": [ "obj-49", 0 ],
+                    "midpoints": [ 614.5, 637.71875, 195.5, 637.71875 ],
+                    "source": [ "obj-62", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-8", 1 ],
+                    "source": [ "obj-67", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-8", 6 ],
+                    "source": [ "obj-68", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-16", 1 ],
                     "source": [ "obj-7", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-3", 0 ],
-                    "order": 0,
-                    "source": [ "obj-7", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-21", 0 ],
-                    "source": [ "obj-8", 2 ]
+                    "destination": [ "obj-27", 0 ],
+                    "source": [ "obj-8", 0 ]
                 }
             },
             {
@@ -722,7 +935,8 @@
             }
         ],
         "parameters": {
-            "obj-19": [ "regularization", "regularization", 0 ],
+            "obj-19": [ "regularization[1]", "regularization", 0 ],
+            "obj-27::obj-2": [ "ogain[1]", "ogain", 0 ],
             "obj-2::obj-108": [ "15842-clock-type", "clock type", 0 ],
             "obj-2::obj-16": [ "15842-port", "port", 0 ],
             "obj-2::obj-179": [ "15842-sens-type", "sensor type", 0 ],
@@ -743,31 +957,30 @@
             "obj-2::obj-58": [ "live.text[19]", "live.text[3]", 0 ],
             "obj-2::obj-59": [ "live.numbox[1]", "id", 0 ],
             "obj-2::obj-60": [ "live.text[2]", "live.text[3]", 0 ],
-            "obj-31::obj-2": [ "ogain", "ogain", 0 ],
-            "obj-35::obj-2": [ "ogain[1]", "ogain", 0 ],
-            "obj-35::obj-20": [ "harmonicity[1]", "harmonicity", 0 ],
-            "obj-35::obj-21": [ "carrier[1]", "carrier", 0 ],
-            "obj-35::obj-24": [ "duration[1]", "duration", 1 ],
-            "obj-35::obj-32": [ "index[1]", "index", 0 ],
-            "obj-35::obj-33": [ "env", "env", 0 ],
-            "obj-35::obj-42": [ "live.button[4]", "live.button", 0 ],
-            "obj-35::obj-88": [ "ConstAmp[1]", "ConstAmp", 0 ],
+            "obj-49::obj-11": [ "total", "total", 0 ],
+            "obj-49::obj-29": [ "regularization", "regularization", 0 ],
+            "obj-49::obj-59": [ "live.text[17]", "live.text", 0 ],
+            "obj-49::obj-64": [ "live.text[8]", "live.text", 0 ],
+            "obj-49::obj-66": [ "live.text[7]", "live.text", 0 ],
+            "obj-49::obj-7": [ "auto+", "auto+", 0 ],
+            "obj-49::obj-70": [ "live.text[16]", "live.text", 0 ],
+            "obj-49::obj-73": [ "live.toggle[3]", "live.toggle", 0 ],
+            "obj-49::obj-74": [ "label", "label", 0 ],
             "obj-6::obj-11": [ "live.text[3]", "live.text", 0 ],
-            "obj-6::obj-5::obj-17": [ "15815-sens-type", "out-sens-type", 0 ],
-            "obj-6::obj-5::obj-179": [ "15815-sens-type[1]", "in-sens-type", 0 ],
+            "obj-6::obj-5::obj-17": [ "out-sens-type[1]", "out-sens-type", 0 ],
+            "obj-6::obj-5::obj-179": [ "in-sens-type[1]", "in-sens-type", 0 ],
             "obj-6::obj-5::obj-34": [ "maxMonitor", "maxMonitor", 0 ],
             "obj-6::obj-5::obj-37": [ "minMonitor", "minMonitor", 0 ],
             "obj-6::obj-5::obj-42": [ "frame-rate", "framerate", 0 ],
             "obj-6::obj-5::obj-48": [ "gyroweight", "maveragewindow", 0 ],
-            "obj-8::obj-11": [ "total", "total", 0 ],
-            "obj-8::obj-29": [ "regularization[1]", "regularization", 0 ],
-            "obj-8::obj-59": [ "live.text[6]", "live.text", 0 ],
-            "obj-8::obj-64": [ "live.text[5]", "live.text", 0 ],
-            "obj-8::obj-66": [ "live.text[8]", "live.text", 0 ],
-            "obj-8::obj-7": [ "auto+", "auto+", 0 ],
-            "obj-8::obj-70": [ "live.text[7]", "live.text", 0 ],
-            "obj-8::obj-73": [ "live.toggle", "live.toggle", 0 ],
-            "obj-8::obj-74": [ "label", "label", 0 ],
+            "obj-8::obj-2": [ "ogain", "ogain", 0 ],
+            "obj-8::obj-20": [ "harmonicity", "harmonicity", 0 ],
+            "obj-8::obj-21": [ "carrier", "carrier", 0 ],
+            "obj-8::obj-24": [ "duration", "duration", 1 ],
+            "obj-8::obj-32": [ "index", "index", 0 ],
+            "obj-8::obj-33": [ "env", "env", 0 ],
+            "obj-8::obj-42": [ "live.button", "live.button", 0 ],
+            "obj-8::obj-88": [ "ConstAmp", "ConstAmp", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
@@ -777,6 +990,9 @@
                 }
             },
             "parameter_overrides": {
+                "obj-27::obj-2": {
+                    "parameter_longname": "ogain[1]"
+                },
                 "obj-2::obj-108": {
                     "parameter_longname": "15842-clock-type"
                 },
@@ -807,50 +1023,17 @@
                 "obj-2::obj-60": {
                     "parameter_longname": "live.text[2]"
                 },
-                "obj-35::obj-2": {
-                    "parameter_longname": "ogain[1]"
-                },
-                "obj-35::obj-20": {
-                    "parameter_longname": "harmonicity[1]"
-                },
-                "obj-35::obj-21": {
-                    "parameter_longname": "carrier[1]"
-                },
-                "obj-35::obj-24": {
-                    "parameter_longname": "duration[1]"
-                },
-                "obj-35::obj-32": {
-                    "parameter_longname": "index[1]"
-                },
-                "obj-35::obj-42": {
-                    "parameter_longname": "live.button[4]"
-                },
-                "obj-35::obj-88": {
-                    "parameter_longname": "ConstAmp[1]"
-                },
-                "obj-6::obj-5::obj-17": {
-                    "parameter_longname": "15815-sens-type"
-                },
-                "obj-6::obj-5::obj-179": {
-                    "parameter_longname": "15815-sens-type[1]"
-                },
-                "obj-8::obj-29": {
-                    "parameter_longname": "regularization[1]"
-                },
-                "obj-8::obj-59": {
-                    "parameter_longname": "live.text[6]"
-                },
-                "obj-8::obj-64": {
-                    "parameter_longname": "live.text[5]"
-                },
-                "obj-8::obj-66": {
+                "obj-49::obj-64": {
                     "parameter_longname": "live.text[8]"
                 },
-                "obj-8::obj-70": {
+                "obj-49::obj-66": {
                     "parameter_longname": "live.text[7]"
                 },
-                "obj-8::obj-73": {
-                    "parameter_longname": "live.toggle"
+                "obj-6::obj-5::obj-17": {
+                    "parameter_longname": "out-sens-type[1]"
+                },
+                "obj-6::obj-5::obj-179": {
+                    "parameter_longname": "in-sens-type[1]"
                 }
             },
             "inherited_shortname": 1

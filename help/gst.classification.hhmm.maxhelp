@@ -4,12 +4,12 @@
         "appversion": {
             "major": 9,
             "minor": 1,
-            "revision": 5,
+            "revision": 4,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 51.0, 100.0, 520.0, 995.0 ],
+        "rect": [ 51.0, 100.0, 832.0, 983.0 ],
         "showrootpatcherontab": 0,
         "showontab": 0,
         "boxes": [
@@ -24,12 +24,12 @@
                         "appversion": {
                             "major": 9,
                             "minor": 1,
-                            "revision": 5,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 51.0, 126.0, 520.0, 969.0 ],
+                        "rect": [ 51.0, 126.0, 832.0, 957.0 ],
                         "default_fontsize": 13.0,
                         "gridsize": [ 5.0, 5.0 ],
                         "showontab": 1,
@@ -103,7 +103,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 52.0, 551.0, 355.0, 23.0 ],
-                                    "text": "0.000002 0.9946 0.004965 0.00001 0.000424"
+                                    "text": "0. 0.335626 0.654091 0.000013 0.01027"
                                 }
                             },
                             {
@@ -124,12 +124,13 @@
                                     "fontsize": 9.0,
                                     "hidden": 1,
                                     "id": "obj-21",
+                                    "linecount": 2,
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 512.0, 462.0, 162.0, 19.0 ],
-                                    "text": "loadmess readall gmm-overview.mubu"
+                                    "patching_rect": [ 512.0, 462.0, 162.0, 29.0 ],
+                                    "text": "loadmess readall hhmm-overview.mubu"
                                 }
                             },
                             {
@@ -199,7 +200,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 1,
-                                            "revision": 5,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -366,7 +367,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 1,
-                                            "revision": 5,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -736,12 +737,12 @@
                         "appversion": {
                             "major": 9,
                             "minor": 1,
-                            "revision": 5,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 520.0, 969.0 ],
+                        "rect": [ 0.0, 26.0, 832.0, 957.0 ],
                         "default_fontsize": 13.0,
                         "gridsize": [ 5.0, 5.0 ],
                         "showontab": 1,
@@ -778,7 +779,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 9.0, 708.0, 355.0, 23.0 ],
-                                    "text": "0.000002 0.994241 0.005327 0.00001 0.00042"
+                                    "text": "0. 0.99787 0.000491 0. 0.001639"
                                 }
                             },
                             {
@@ -803,8 +804,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 512.0, 481.0, 162.0, 19.0 ],
-                                    "text": "loadmess readall gmm-overview.mubu"
+                                    "patching_rect": [ 512.0, 481.0, 170.0, 19.0 ],
+                                    "text": "loadmess readall hhmm-overview.mubu"
                                 }
                             },
                             {
@@ -883,7 +884,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 1,
-                                            "revision": 5,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1050,7 +1051,7 @@
                                         "appversion": {
                                             "major": 9,
                                             "minor": 1,
-                                            "revision": 5,
+                                            "revision": 4,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1412,12 +1413,12 @@
                         "appversion": {
                             "major": 9,
                             "minor": 1,
-                            "revision": 5,
+                            "revision": 4,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 520.0, 969.0 ],
+                        "rect": [ 0.0, 26.0, 832.0, 957.0 ],
                         "showontab": 1,
                         "boxes": [],
                         "lines": [],
