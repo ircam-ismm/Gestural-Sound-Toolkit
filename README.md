@@ -3,7 +3,10 @@
 Toolkit in Max/MSP for gesture-to-sound scenario prototyping. 
 [General documentation and article](https://ircam-ismm.github.io/max-msp/gst.html)
 
-## Install
+Gestural Sound Toolkit depends on MuBuForMax package, which is available via the Max PackageManager.
+
+
+## Install From Git repository
 
 Clone the repo:
 ```
@@ -34,10 +37,10 @@ a Max library for the design of Embodied Sonic Interactions
 
 > V2 Contributors: 
 > - STMS Lab IRCAM CNRS Sorbonne Université (Frédéric Bevilacqua,  Riccardo Borghesi, Diemo Schwarz, Victor Paredes)
-> - ISIR Sorbonne Université (Baptiste Caramiaux,)
+< - IRCAM (Sébastien Naves) 
+> - ISIR Sorbonne Université (Baptiste Caramiaux)
 > - LIMSI CNRS (Jules Françoise)
 > - University of York (Alessandro Altavilla)
-
 
 
 > V1 Contributors:
