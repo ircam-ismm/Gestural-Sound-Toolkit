@@ -2,28 +2,25 @@
 	"name" : "Gestural-Sound-Toolkit-V2",
 	"displayname" : "",
 	"version" : "2.1",
-	"author" : "",
+	"author" : "ISMM Team @ Ircam",
 	"authors" : ["Baptiste Caramiaux", "Alessandro Altavilla", "Frederic Bevilacqua", "Sébastien Naves"],
 	"description" : "Toolkit in Max/MSP for gesture-to-sound scenario prototyping",
 	"tags" : [ "machine learning", "gesture recognition", "visualization", "gesture", "filtering", "mapping", "data"],
 	"website" : "https://ircam-ismm.github.io/max-msp/mubu.html",
 	"extends" : "",
 	"extensible" : 0,
-	"max_version_min" : "7.0",
+	"max_version_min" : "8.0",
 	"max_version_max" : "none",
 	"os" : 	{
 		"macintosh" : 		{
-			"min_version" : "10.11.x",
+			"min_version" : "11.0.x",
 			"platform" : [ "x64", "aarch64" ]
-		}
-,
+		},
 		"windows" : 		{
-			"min_version" : "7",
+			"min_version" : "10",
 			"platform" : [ "x64" ]
 		}
-
-	}
-,
+	},
 	"homepatcher" : "overview_gst_v2.maxpat",
 	"filelist" : 	{
 		"examples" : [
