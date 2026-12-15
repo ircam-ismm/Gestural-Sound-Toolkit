@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 94.0, 162.0, 169.0 ],
+        "rect": [ 34.0, 102.0, 162.0, 169.0 ],
         "openinpresentation": 1,
         "gridsize": [ 5.0, 5.0 ],
         "boxes": [
@@ -974,8 +974,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -983,6 +983,30 @@
                         "rect": [ 867.0, 106.0, 1150.0, 1060.0 ],
                         "title": "B-scalenorm",
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-6",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "", "", "", "" ],
+                                    "patching_rect": [ 792.0, 122.94999999999999, 56.0, 22.0 ],
+                                    "restore": {
+                                        "B-SclMax": [ 0.0 ],
+                                        "B-SclMin": [ 0.0 ]
+                                    },
+                                    "restore_extra": {
+                                        "B-SclMax": {
+                                            "id": "obj-33"
+                                        },
+                                        "B-SclMin": {
+                                            "id": "obj-32"
+                                        }
+                                    },
+                                    "text": "autopattr",
+                                    "varname": "u504006920"
+                                }
+                            },
                             {
                                 "box": {
                                     "comment": "",
@@ -1073,8 +1097,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1610,22 +1634,6 @@
                             },
                             {
                                 "box": {
-                                    "id": "obj-6",
-                                    "maxclass": "newobj",
-                                    "numinlets": 1,
-                                    "numoutlets": 4,
-                                    "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 787.0, 122.94999999999999, 56.0, 22.0 ],
-                                    "restore": {
-                                        "B-SclMax": [ 32.2902946472168 ],
-                                        "B-SclMin": [ -34.00004577636719 ]
-                                    },
-                                    "text": "autopattr",
-                                    "varname": "u414003394"
-                                }
-                            },
-                            {
-                                "box": {
                                     "id": "obj-27",
                                     "maxclass": "newobj",
                                     "numinlets": 2,
@@ -1866,8 +1874,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2104,8 +2112,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3052,7 +3060,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ 369.0, 317.0, 161.0, 22.0 ],
                     "text": "p gst.scalenorme -1 1 0 B",
@@ -3263,8 +3271,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -3272,6 +3280,30 @@
                         "rect": [ 867.0, 106.0, 1150.0, 1060.0 ],
                         "title": "A-scalenorm",
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-6",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 4,
+                                    "outlettype": [ "", "", "", "" ],
+                                    "patching_rect": [ 792.0, 122.94999999999999, 56.0, 22.0 ],
+                                    "restore": {
+                                        "A-SclMax": [ 0.0 ],
+                                        "A-SclMin": [ 0.0 ]
+                                    },
+                                    "restore_extra": {
+                                        "A-SclMax": {
+                                            "id": "obj-33"
+                                        },
+                                        "A-SclMin": {
+                                            "id": "obj-32"
+                                        }
+                                    },
+                                    "text": "autopattr",
+                                    "varname": "u504006920"
+                                }
+                            },
                             {
                                 "box": {
                                     "comment": "",
@@ -3362,8 +3394,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3899,22 +3931,6 @@
                             },
                             {
                                 "box": {
-                                    "id": "obj-6",
-                                    "maxclass": "newobj",
-                                    "numinlets": 1,
-                                    "numoutlets": 4,
-                                    "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 787.0, 122.94999999999999, 56.0, 22.0 ],
-                                    "restore": {
-                                        "A-SclMax": [ 13.625401496887207 ],
-                                        "A-SclMin": [ -12.107478141784668 ]
-                                    },
-                                    "text": "autopattr",
-                                    "varname": "u414003394"
-                                }
-                            },
-                            {
-                                "box": {
                                     "id": "obj-27",
                                     "maxclass": "newobj",
                                     "numinlets": 2,
@@ -4155,8 +4171,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -4393,8 +4409,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -5341,7 +5357,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
                     },
                     "patching_rect": [ 68.0, 317.0, 161.0, 22.0 ],
                     "text": "p gst.scalenorme -1 1 0 A",
@@ -5405,13 +5421,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 268.0, 102.0, 216.0, 335.0 ],
+                        "rect": [ 265.0, 102.0, 219.0, 338.0 ],
                         "openinpresentation": 1,
                         "boxes": [
                             {
@@ -6039,13 +6055,30 @@
                                     "numinlets": 1,
                                     "numoutlets": 4,
                                     "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 883.0, 28.0, 56.0, 22.0 ],
+                                    "patching_rect": [ 921.0, 28.0, 56.0, 22.0 ],
                                     "restore": {
                                         "bypass": [ 0.0 ],
                                         "clip": [ 0.0 ],
                                         "maxMonitor": [ 1.0 ],
                                         "minMonitor": [ -1.0 ],
                                         "mode": [ 1.0 ]
+                                    },
+                                    "restore_extra": {
+                                        "bypass": {
+                                            "id": "obj-39"
+                                        },
+                                        "clip": {
+                                            "id": "obj-33"
+                                        },
+                                        "maxMonitor": {
+                                            "id": "obj-14"
+                                        },
+                                        "minMonitor": {
+                                            "id": "obj-13"
+                                        },
+                                        "mode": {
+                                            "id": "obj-64"
+                                        }
                                     },
                                     "text": "autopattr",
                                     "varname": "u933006469"
@@ -6431,7 +6464,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ],
                         "saved_attribute_attributes": {
                             "editing_bgcolor": {
                                 "expression": "themecolor.theme_editing_bgcolor"
@@ -7336,6 +7369,6 @@
             "inherited_shortname": 1
         },
         "autosave": 0,
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }

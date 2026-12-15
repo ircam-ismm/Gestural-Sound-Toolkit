@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 93.0, 161.0, 144.0 ],
+        "rect": [ 34.0, 102.0, 161.0, 144.0 ],
         "openinpresentation": 1,
         "gridsize": [ 5.0, 5.0 ],
         "boxes": [
@@ -58,7 +58,7 @@
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 978.0, 268.5, 48.0, 21.0 ],
+                    "patching_rect": [ 894.0, 274.0, 48.0, 21.0 ],
                     "text": "r #0-clip"
                 }
             },
@@ -85,7 +85,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "parameter_enable": 1,
-                    "patching_rect": [ 955.5, 269.5, 19.0, 19.0 ],
+                    "patching_rect": [ 955.5, 282.0, 19.0, 19.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 90.30363047122955, 4.936708763241768, 15.0, 15.0 ],
                     "saved_attribute_attributes": {
@@ -361,8 +361,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -460,8 +460,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1007,6 +1007,14 @@
                                         "B-SclMax": [ 1.0 ],
                                         "B-SclMin": [ -1.0 ]
                                     },
+                                    "restore_extra": {
+                                        "B-SclMax": {
+                                            "id": "obj-33"
+                                        },
+                                        "B-SclMin": {
+                                            "id": "obj-32"
+                                        }
+                                    },
                                     "text": "autopattr",
                                     "varname": "u414003394"
                                 }
@@ -1254,8 +1262,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1492,8 +1500,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -2651,8 +2659,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -2750,8 +2758,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3297,6 +3305,14 @@
                                         "A-SclMax": [ 1.0 ],
                                         "A-SclMin": [ -1.0 ]
                                     },
+                                    "restore_extra": {
+                                        "A-SclMax": {
+                                            "id": "obj-33"
+                                        },
+                                        "A-SclMin": {
+                                            "id": "obj-32"
+                                        }
+                                    },
                                     "text": "autopattr",
                                     "varname": "u414003394"
                                 }
@@ -3544,8 +3560,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -3782,8 +3798,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 5,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -4794,8 +4810,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 5,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -5270,6 +5286,23 @@
                                         "minMonitor": [ -1.0 ],
                                         "mode": [ 1.0 ]
                                     },
+                                    "restore_extra": {
+                                        "bypass": {
+                                            "id": "obj-39"
+                                        },
+                                        "clip": {
+                                            "id": "obj-33"
+                                        },
+                                        "maxMonitor": {
+                                            "id": "obj-14"
+                                        },
+                                        "minMonitor": {
+                                            "id": "obj-13"
+                                        },
+                                        "mode": {
+                                            "id": "obj-29"
+                                        }
+                                    },
                                     "text": "autopattr",
                                     "varname": "u933006469"
                                 }
@@ -5601,7 +5634,7 @@
                                 }
                             }
                         ],
-                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ],
+                        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ],
                         "saved_attribute_attributes": {
                             "editing_bgcolor": {
                                 "expression": "themecolor.theme_editing_bgcolor"
@@ -5878,6 +5911,12 @@
                 "patchline": {
                     "destination": [ "obj-7", 0 ],
                     "source": [ "obj-195", 2 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-9", 0 ],
+                    "source": [ "obj-195", 1 ]
                 }
             },
             {
@@ -6165,6 +6204,6 @@
             "inherited_shortname": 1
         },
         "autosave": 0,
-        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit" ]
+        "toolbaradditions": [ "s2n", "Modalys", "Gestural-Sound-Toolkit", "cursus" ]
     }
 }
