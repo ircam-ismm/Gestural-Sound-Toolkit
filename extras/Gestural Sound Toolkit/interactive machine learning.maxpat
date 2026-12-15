@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 2,
-            "revision": 1,
+            "minor": 1,
+            "revision": 4,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 93.0, 1040.0, 729.0 ],
+        "rect": [ 170.0, 220.0, 1040.0, 729.0 ],
         "boxes": [
             {
                 "box": {
@@ -38,7 +38,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 619.7471923828125, 152.0, 197.0, 20.0 ],
-                    "presentation_linecount": 2,
                     "text": "<bpatcher gst.classification.hhmm>"
                 }
             },
@@ -146,10 +145,10 @@
                     "maxclass": "bpatcher",
                     "name": "gst.regression.xmm.maxpat",
                     "numinlets": 9,
-                    "numoutlets": 3,
+                    "numoutlets": 4,
                     "offset": [ 0.0, 0.0 ],
-                    "outlettype": [ "", "", "" ],
-                    "patching_rect": [ 561.0, 456.0, 311.0, 188.0 ],
+                    "outlettype": [ "", "", "", "" ],
+                    "patching_rect": [ 561.0, 456.0, 307.494384765625, 188.0 ],
                     "varname": "gst.regression.xmm",
                     "viewvisibility": 1
                 }
@@ -167,10 +166,10 @@
                     "maxclass": "bpatcher",
                     "name": "gst.regression.gmr.maxpat",
                     "numinlets": 9,
-                    "numoutlets": 3,
+                    "numoutlets": 4,
                     "offset": [ 0.0, 1.0 ],
-                    "outlettype": [ "", "", "" ],
-                    "patching_rect": [ 233.0, 456.0, 303.85999298095703, 188.0 ],
+                    "outlettype": [ "", "", "", "" ],
+                    "patching_rect": [ 233.0, 456.0, 298.0, 188.0 ],
                     "varname": "gst.regression.gmr",
                     "viewvisibility": 1
                 }

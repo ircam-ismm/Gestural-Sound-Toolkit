@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 212.0, 167.0, 1163.0, 839.0 ],
+        "rect": [ 443.0, 100.0, 1163.0, 839.0 ],
         "openinpresentation": 1,
         "boxes": [
             {
@@ -483,8 +483,8 @@
                     "patching_rect": [ 446.0, 38.0, 134.0, 22.0 ],
                     "restore": {
                         "auto+": [ 1.0 ],
-                        "label": [ 6.0 ],
-                        "regularization": [ 0.09539370078740157 ],
+                        "label": [ 1.0 ],
+                        "regularization": [ 0.1 ],
                         "total": [ 6.0 ]
                     },
                     "text": "autopattr",
@@ -1148,6 +1148,7 @@
                     "cursor_circlewidth": 3.0,
                     "cursor_color": [ 1.0, 0.0, 0.0, 1.0 ],
                     "cursor_crossheight": -1.0,
+                    "cursor_crosssizeunit": 0,
                     "cursor_crosswidth": -1.0,
                     "cursor_followmouse": 0,
                     "cursor_label": "",
@@ -1170,10 +1171,11 @@
                     "cursor_symbolfillcolor": [ 1.0, 0.0, 0.0, 1.0 ],
                     "cursor_symbolfilled": 1,
                     "cursor_symbolheight": 3.0,
+                    "cursor_symbolsizeunit": 0,
                     "cursor_symbolwidth": 3.0,
                     "cursor_visible": 1,
                     "dirtypatcher": 1,
-                    "domain_bounds": [ 0.624380985355161, 48.73775967016241 ],
+                    "domain_bounds": [ 0.0, 1.0 ],
                     "domainruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                     "domainruler_bgcolordefault": 0,
                     "domainruler_fgcolor": [ 0.129412, 0.129412, 0.129412, 1.0 ],
@@ -1217,7 +1219,7 @@
                     "parameter_enable": 0,
                     "patching_rect": [ 564.0, 724.0, 10.0, 10.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 64.84475924021471, 78.07141612599946, 452.0, 166.0 ],
+                    "presentation_rect": [ 65.0, 78.0, 231.0, 100.0 ],
                     "rangeruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                     "rangeruler_bgcolordefault": 0,
                     "rangeruler_fgcolor": [ 0.129412, 0.129412, 0.129412, 1.0 ],
@@ -1230,6 +1232,7 @@
                     "region_visible": 1,
                     "resamplefiles": 0,
                     "ringmaster": -1,
+                    "scrollabledomain": 0,
                     "snaprate": 1000.0,
                     "splitbars_color": [ 1.0, 1.0, 1.0, 1.0 ],
                     "splitbars_size": 2,
@@ -1453,7 +1456,7 @@
                         "valueof": {
                             "parameter_enum": [ "val1", "val2" ],
                             "parameter_invisible": 4,
-                            "parameter_longname": "live.text[14]",
+                            "parameter_longname": "live.text[11]",
                             "parameter_mmax": 1,
                             "parameter_modmode": 0,
                             "parameter_shortname": "live.text",
@@ -1554,7 +1557,7 @@
                         "valueof": {
                             "parameter_enum": [ "val1", "val2" ],
                             "parameter_invisible": 4,
-                            "parameter_longname": "live.toggle[3]",
+                            "parameter_longname": "live.toggle[1]",
                             "parameter_mmax": 1,
                             "parameter_modmode": 0,
                             "parameter_shortname": "live.toggle",
@@ -2138,7 +2141,7 @@
                             "parameter_enum": [ "off", "on" ],
                             "parameter_initial": [ 1 ],
                             "parameter_linknames": 1,
-                            "parameter_longname": "auto+",
+                            "parameter_longname": "auto+[1]",
                             "parameter_mmax": 1,
                             "parameter_modmode": 0,
                             "parameter_shortname": "auto+",
@@ -2177,7 +2180,7 @@
                         "valueof": {
                             "parameter_initial": [ 6 ],
                             "parameter_linknames": 1,
-                            "parameter_longname": "total",
+                            "parameter_longname": "total[1]",
                             "parameter_mmin": 1.0,
                             "parameter_modmax": 2048.0,
                             "parameter_modmode": 4,
@@ -2204,7 +2207,7 @@
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_linknames": 1,
-                            "parameter_longname": "label",
+                            "parameter_longname": "label[1]",
                             "parameter_mmin": 1.0,
                             "parameter_modmode": 4,
                             "parameter_shortname": "label",
@@ -2257,7 +2260,7 @@
                         "valueof": {
                             "parameter_initial": [ 0.1 ],
                             "parameter_linknames": 1,
-                            "parameter_longname": "regularization",
+                            "parameter_longname": "regularization[1]",
                             "parameter_mmax": 1.0,
                             "parameter_mmin": 0.001,
                             "parameter_modmode": 3,
@@ -2287,7 +2290,7 @@
                         "valueof": {
                             "parameter_enum": [ "val1", "val2" ],
                             "parameter_invisible": 4,
-                            "parameter_longname": "live.text[16]",
+                            "parameter_longname": "live.text[9]",
                             "parameter_mmax": 1,
                             "parameter_modmode": 0,
                             "parameter_shortname": "live.text",
@@ -2316,7 +2319,7 @@
                         "valueof": {
                             "parameter_enum": [ "val1", "val2" ],
                             "parameter_invisible": 4,
-                            "parameter_longname": "live.text[15]",
+                            "parameter_longname": "live.text[10]",
                             "parameter_mmax": 1,
                             "parameter_modmode": 0,
                             "parameter_shortname": "live.text",
@@ -2345,7 +2348,7 @@
                         "valueof": {
                             "parameter_enum": [ "val1", "val2" ],
                             "parameter_invisible": 4,
-                            "parameter_longname": "live.text[17]",
+                            "parameter_longname": "live.text[12]",
                             "parameter_mmax": 1,
                             "parameter_modmode": 0,
                             "parameter_shortname": "live.text",

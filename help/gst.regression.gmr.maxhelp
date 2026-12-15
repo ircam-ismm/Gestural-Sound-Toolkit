@@ -9,9 +9,20 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 480.0, 100.0, 1411.0, 974.0 ],
+        "rect": [ 344.0, 100.0, 1411.0, 974.0 ],
         "bglocked": 1,
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-2",
+                    "maxclass": "newobj",
+                    "numinlets": 2,
+                    "numoutlets": 3,
+                    "outlettype": [ "bang", "bang", "int" ],
+                    "patching_rect": [ 324.0, 405.0, 47.0, 22.0 ],
+                    "text": "uzi 5"
+                }
+            },
             {
                 "box": {
                     "fontname": "Helvetica Neue Light",
@@ -36,7 +47,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 617.0, 273.0, 129.0, 66.0 ],
-                    "presentation_linecount": 2,
                     "text": "inferred output\ninterpolated"
                 }
             },
@@ -386,7 +396,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 828.0, 562.0, 114.0, 22.0 ],
-                    "text": "scale 0. 1. 40. 500."
+                    "text": "scale 0. 1. 40. 60."
                 }
             },
             {
@@ -567,7 +577,7 @@
                     "numinlets": 2,
                     "numoutlets": 0,
                     "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 835.0, 828.0, 184.0, 85.0 ],
+                    "patching_rect": [ 835.0, 826.0, 184.0, 85.0 ],
                     "varname": "_gstmcoutput",
                     "viewvisibility": 1
                 }
@@ -649,7 +659,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 1183.0, 562.0, 94.0, 22.0 ],
-                    "text": "scale 0. 1. 1 10"
+                    "text": "scale 0. 1. 0. 4."
                 }
             },
             {
@@ -660,7 +670,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 1065.0, 562.0, 97.0, 22.0 ],
-                    "text": "scale 0. 1. 1. 10"
+                    "text": "scale 0. 1. 0.5 2"
                 }
             },
             {
@@ -890,12 +900,6 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-5", 2 ],
-                    "source": [ "obj-14", 0 ]
-                }
-            },
-            {
-                "patchline": {
                     "destination": [ "obj-49", 1 ],
                     "source": [ "obj-15", 0 ]
                 }
@@ -923,6 +927,13 @@
                 "patchline": {
                     "destination": [ "obj-49", 6 ],
                     "source": [ "obj-19", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-29", 0 ],
+                    "midpoints": [ 333.5, 487.1484375, 28.5, 487.1484375 ],
+                    "source": [ "obj-2", 0 ]
                 }
             },
             {
@@ -998,8 +1009,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-29", 0 ],
-                    "midpoints": [ 333.5, 487.1484375, 28.5, 487.1484375 ],
+                    "destination": [ "obj-2", 0 ],
                     "source": [ "obj-44", 0 ]
                 }
             },
